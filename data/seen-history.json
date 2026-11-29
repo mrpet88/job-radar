@@ -20,9 +20,6 @@
   "agile team manager vmware cloud::leaseweb": [
     "2026-11-17"
   ],
-  "ai automation engineer::gismart": [
-    "2026-08-31"
-  ],
   "ai automation engineer::magnetforensics": [
     "2026-09-10",
     "2026-09-24"
@@ -72,9 +69,6 @@
   ],
   "associate ii product operations::kraken.com": [
     "2026-09-14"
-  ],
-  "associate quality engineer::jobgether": [
-    "2026-08-31"
   ],
   "associate quality engineer::veeva": [
     "2026-09-11"
@@ -237,7 +231,6 @@
     "2026-09-01"
   ],
   "data quality engineer::wellnecity": [
-    "2026-08-31",
     "2026-09-14"
   ],
   "data science engineering manager::netflix": [
@@ -528,11 +521,9 @@
     "2026-09-10"
   ],
   "engineering manager data::xero": [
-    "2026-08-31",
     "2026-09-14"
   ],
   "engineering manager database::auctane": [
-    "2026-08-31",
     "2026-09-14"
   ],
   "engineering manager dedicated integrations::gitlab": [
@@ -592,7 +583,6 @@
     "2026-10-01"
   ],
   "engineering manager frontend consumer::kraken.com": [
-    "2026-08-31",
     "2026-09-14"
   ],
   "engineering manager frontend krak::kraken.com": [
@@ -835,7 +825,6 @@
     "2026-09-11"
   ],
   "engineering manager subscriptions::strava": [
-    "2026-08-31",
     "2026-09-14"
   ],
   "engineering manager switchboard::gitlab": [
@@ -1037,9 +1026,6 @@
   ],
   "engineering manager::thought machine": [
     "2026-09-05"
-  ],
-  "engineering manager::topdesk": [
-    "2026-08-31"
   ],
   "engineering manager::tremendous": [
     "2026-09-09"
@@ -1291,7 +1277,6 @@
     "2026-11-25"
   ],
   "key account manager::smiths group": [
-    "2026-08-31",
     "2026-09-14"
   ],
   "lead ai quality engineer::jobgether": [
@@ -1320,7 +1305,6 @@
     "2026-09-16"
   ],
   "lead growth product manager::maximustribe": [
-    "2026-08-31",
     "2026-09-14"
   ],
   "lead healthcare coding quality auditor::sutherland": [
@@ -1375,9 +1359,6 @@
   ],
   "lead salesforce developer::toast": [
     "2026-09-05"
-  ],
-  "lead security operations engineer::pleo": [
-    "2026-08-31"
   ],
   "lead test automation tools::moniepoint": [
     "2026-09-16"
@@ -1573,9 +1554,6 @@
   "manager qp quality assurance::jj": [
     "2026-09-17",
     "2026-11-12"
-  ],
-  "manager quality assurance tcr::jobgether": [
-    "2026-08-31"
   ],
   "manager quality assurance::availity": [
     "2026-09-06",
@@ -1945,7 +1923,6 @@
     "2026-09-17"
   ],
   "product design manager::sitemate": [
-    "2026-08-31",
     "2026-09-14"
   ],
   "product manager agent platform::siena": [
@@ -2011,7 +1988,6 @@
     "2026-09-11"
   ],
   "product manager::caseware": [
-    "2026-08-31",
     "2026-09-14"
   ],
   "product manager::platform.sh": [
@@ -2085,9 +2061,6 @@
   "project manager::criticalloop": [
     "2026-09-16"
   ],
-  "project manager::mactores": [
-    "2026-08-31"
-  ],
   "python automation test engineer::jobgether": [
     "2026-09-30"
   ],
@@ -2145,6 +2118,9 @@
   ],
   "qa automation lead gn data intelligence::actian": [
     "2026-09-13"
+  ],
+  "qa automation manager::deephealth": [
+    "2026-11-29"
   ],
   "qa automation pipeline engineer::aquablu b.v": [
     "2026-11-16"
@@ -2354,7 +2330,6 @@
     "2026-09-17"
   ],
   "quality assurance engineer::caseware": [
-    "2026-08-31",
     "2026-09-14"
   ],
   "quality assurance engineer::publicinput": [
@@ -2557,9 +2532,6 @@
     "2026-09-10",
     "2026-09-24"
   ],
-  "senior application security manager::pleo": [
-    "2026-08-31"
-  ],
   "senior associate test automation tools development engineer::moniepoint": [
     "2026-09-22"
   ],
@@ -2658,7 +2630,6 @@
     "2026-09-05"
   ],
   "senior engineering manager community engagement::strava": [
-    "2026-08-31",
     "2026-09-14"
   ],
   "senior engineering manager core::channable": [
@@ -2847,9 +2818,6 @@
     "2026-09-05",
     "2026-09-19"
   ],
-  "senior manager data platform engineering::jobgether": [
-    "2026-08-31"
-  ],
   "senior manager electrical engineering data center design::rowan": [
     "2026-09-17"
   ],
@@ -2866,9 +2834,6 @@
   "senior manager engineering::webflow": [
     "2026-09-05",
     "2026-09-19"
-  ],
-  "senior manager enterprise security::strava": [
-    "2026-08-31"
   ],
   "senior manager federal pre sales system engineering::everpure": [
     "2026-09-18"
@@ -3050,9 +3015,6 @@
   "senior net developer saas manager::1password": [
     "2026-09-08",
     "2026-09-22"
-  ],
-  "senior network automation engineer::jobgether": [
-    "2026-08-31"
   ],
   "senior platform manager community experience platform products::airbnb": [
     "2026-09-11"
@@ -3325,7 +3287,6 @@
     "2026-10-09"
   ],
   "senior quality assurance engineer::jobgether": [
-    "2026-08-31",
     "2026-09-15"
   ],
   "senior quality assurance engineer::moniepoint": [
@@ -3428,17 +3389,11 @@
   "senior software engineer quality engineering::alpaca": [
     "2026-10-21"
   ],
-  "senior software engineer quality engineering::jobgether": [
-    "2026-08-31"
-  ],
   "senior software engineer quality::camunda": [
     "2026-09-29"
   ],
   "senior software engineer quality::jobgether": [
     "2026-09-30"
-  ],
-  "senior software engineer test::jobgether": [
-    "2026-08-31"
   ],
   "senior software engineer tooling automation::vultr": [
     "2026-09-22"
@@ -3603,9 +3558,6 @@
   ],
   "service engineer::veolia environnement sa": [
     "2026-09-01"
-  ],
-  "service sales installed base manager::syntegon": [
-    "2026-08-31"
   ],
   "servicemonteur elektrotechnische installaties::veolia environnement sa": [
     "2026-09-24"
@@ -4070,9 +4022,6 @@
   "staff quality engineer exploratory test lead::bestow": [
     "2026-09-02"
   ],
-  "staff reliability engineer::servicenow": [
-    "2026-08-31"
-  ],
   "staff risk management engineer quality::dexcom": [
     "2026-09-15"
   ],
@@ -4355,9 +4304,6 @@
   ],
   "testmanager::cpu consulting & software gmbh": [
     "2026-09-24"
-  ],
-  "testmanager::dura vermeer": [
-    "2026-08-31"
   ],
   "trial success manager central region::motive": [
     "2026-09-05",

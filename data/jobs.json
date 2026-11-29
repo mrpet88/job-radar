@@ -19,6 +19,25 @@
     "isNew": false
   },
   {
+    "id": "355b0061e07e51e1",
+    "source": "recruitee",
+    "vendor": "recruitee",
+    "title": "QA Automation Manager",
+    "company": "DeepHealth",
+    "location": "Amsterdam / Rotterdam, Noord-Holland, Netherlands",
+    "remote": false,
+    "url": "https://deephealth.recruitee.com/o/qa-automation-manager",
+    "tags": [
+      "R&D",
+      "fulltime_permanent",
+      "internet"
+    ],
+    "postedAt": "2026-11-18T21:22:56.000Z",
+    "tier": "lead",
+    "score": 10,
+    "isNew": true
+  },
+  {
     "id": "1e02facb06d98775",
     "source": "recruitee",
     "vendor": "recruitee",
@@ -91,23 +110,6 @@
     "tier": "adjacent",
     "score": 5,
     "repostCount": 2,
-    "isNew": false
-  },
-  {
-    "id": "d94bde5aed947d44",
-    "source": "arbeitnow",
-    "title": "Sr. Engineering Manager",
-    "company": "Mytomorrows",
-    "location": "Amsterdam HQ",
-    "remote": false,
-    "url": "https://www.arbeitnow.nl/jobs/companies/mytomorrows/sr-engineering-manager-amsterdam-167050",
-    "tags": [
-      "Engineering",
-      "Full Time"
-    ],
-    "postedAt": "2026-11-21T18:40:33.000Z",
-    "tier": "adjacent",
-    "score": 5,
     "isNew": false
   },
   {
@@ -257,24 +259,6 @@
     "isNew": false
   },
   {
-    "id": "14768e1b8b242a07",
-    "source": "recruitee",
-    "vendor": "recruitee",
-    "title": "Hands-on Engineering Manager - DevOps (GCP/Kubernetes)",
-    "company": "Miaplaza",
-    "location": "Remote job",
-    "remote": true,
-    "url": "https://miaplaza.recruitee.com/o/hands-on-engineering-manager-devops-gcpkubernetes",
-    "tags": [
-      "fulltime_permanent",
-      "technical"
-    ],
-    "postedAt": "2026-11-09T19:52:16.000Z",
-    "tier": "adjacent",
-    "score": 5,
-    "isNew": false
-  },
-  {
     "id": "fb0e92fccb70a0a0",
     "source": "greenhouse",
     "vendor": "greenhouse",
@@ -329,7 +313,7 @@
     "tier": "ic",
     "score": 1,
     "repostCount": 3,
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "10b4c01fdb2c8f49",
@@ -346,6 +330,7 @@
       "FullTime"
     ],
     "postedAt": "2026-11-27T17:35:52.819+00:00",
+    "otherLocations": 1,
     "tier": "ic",
     "score": 1,
     "repostCount": 5,
@@ -524,5 +509,41 @@
     "score": 1,
     "repostCount": 3,
     "isNew": false
+  },
+  {
+    "id": "a32962d0970114ea",
+    "source": "lever",
+    "vendor": "lever",
+    "title": "Manual QA Specialist",
+    "company": "Jobgether",
+    "location": "Netherlands",
+    "remote": true,
+    "url": "https://jobs.lever.co/jobgether/8ea2dd4d-fb5c-4ffe-a3e2-99767bc5a64e",
+    "tags": [
+      "IT",
+      "Full-time"
+    ],
+    "postedAt": "2026-11-27T08:09:30.302Z",
+    "tier": "ic",
+    "score": 0.5,
+    "isNew": true
+  },
+  {
+    "id": "65ed85b32a0f2949",
+    "source": "lever",
+    "vendor": "lever",
+    "title": "Principal Software Development Engineer in Test (AI-Driven Quality Engineering)",
+    "company": "Jobgether",
+    "location": "Netherlands",
+    "remote": true,
+    "url": "https://jobs.lever.co/jobgether/644465b1-1876-4854-be0d-d9885c852546",
+    "tags": [
+      "IT",
+      "Full-time"
+    ],
+    "postedAt": "2026-11-26T05:59:37.766Z",
+    "tier": "ic",
+    "score": 0.5,
+    "isNew": true
   }
 ]
