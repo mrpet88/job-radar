@@ -19,25 +19,6 @@
     "isNew": false
   },
   {
-    "id": "355b0061e07e51e1",
-    "source": "recruitee",
-    "vendor": "recruitee",
-    "title": "QA Automation Manager",
-    "company": "DeepHealth",
-    "location": "Amsterdam / Rotterdam, Noord-Holland, Netherlands",
-    "remote": false,
-    "url": "https://deephealth.recruitee.com/o/qa-automation-manager",
-    "tags": [
-      "R&D",
-      "fulltime_permanent",
-      "internet"
-    ],
-    "postedAt": "2026-11-18T21:22:56.000Z",
-    "tier": "lead",
-    "score": 10,
-    "isNew": true
-  },
-  {
     "id": "1e02facb06d98775",
     "source": "recruitee",
     "vendor": "recruitee",
@@ -54,44 +35,6 @@
     "postedAt": "2026-11-11T18:48:35.000Z",
     "tier": "lead",
     "score": 10,
-    "isNew": false
-  },
-  {
-    "id": "8558d09a3a2ebf11",
-    "source": "arbeitnow",
-    "title": "Engineering Manager EU/UK (m/f/x)",
-    "company": "Makersite GmbH",
-    "location": "Remote job",
-    "remote": true,
-    "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-engineering-manager-eu-uk-berlin-132274",
-    "tags": [
-      "Technology",
-      "Remote",
-      "Senior manager",
-      "fulltime permanent"
-    ],
-    "postedAt": "2026-11-27T15:31:28.000Z",
-    "tier": "adjacent",
-    "score": 5,
-    "isNew": false
-  },
-  {
-    "id": "5b1bd9980b171429",
-    "source": "ashby",
-    "vendor": "ashby",
-    "title": "Expert Talent Pool, Data Operations (Expert, 5+ Years)",
-    "company": "Clera",
-    "location": "remote",
-    "remote": true,
-    "url": "https://jobs.ashbyhq.com/Clera/d6fdbda6-ddff-4ab0-8c06-c36816fc4bd3",
-    "tags": [
-      "Engineering",
-      "Engineering",
-      "FullTime"
-    ],
-    "postedAt": "2026-11-23T17:21:40.825+00:00",
-    "tier": "adjacent",
-    "score": 5,
     "isNew": false
   },
   {
@@ -236,7 +179,7 @@
     "postedAt": "2026-11-17T14:21:39.213+00:00",
     "tier": "adjacent",
     "score": 5,
-    "repostCount": 5,
+    "repostCount": 6,
     "isNew": false
   },
   {
@@ -296,6 +239,27 @@
     "isNew": false
   },
   {
+    "id": "818fc069c41d9c68",
+    "source": "smartrecruiters",
+    "vendor": "smartrecruiters",
+    "title": "Senior Agentic Quality Engineer ",
+    "company": "TOPdesk",
+    "location": "Delft, ZH, Netherlands",
+    "remote": false,
+    "url": "https://jobs.smartrecruiters.com/TOPdesk/744000164325462",
+    "tags": [
+      "Product Engineering",
+      "Engineering",
+      "Full-time",
+      "Information Technology And Services"
+    ],
+    "postedAt": "2026-11-30T15:06:09.524Z",
+    "tier": "ic",
+    "score": 1,
+    "repostCount": 2,
+    "isNew": true
+  },
+  {
     "id": "4ee2bd8735d92409",
     "source": "adzuna",
     "title": "Quality Assurance Automation Engineer",
@@ -330,7 +294,6 @@
       "FullTime"
     ],
     "postedAt": "2026-11-27T17:35:52.819+00:00",
-    "otherLocations": 1,
     "tier": "ic",
     "score": 1,
     "repostCount": 5,
@@ -350,11 +313,45 @@
       "fulltime permanent"
     ],
     "postedAt": "2026-11-27T15:31:26.000Z",
-    "otherLocations": 1,
+    "otherLocations": 2,
     "tier": "ic",
     "score": 1,
     "repostCount": 2,
     "isNew": false
+  },
+  {
+    "id": "d204cf93f4d0c0de",
+    "source": "adzuna",
+    "title": "Test Automation Engineer Horizon",
+    "company": "Lely",
+    "location": "Maassluis, Zuid-Holland",
+    "remote": false,
+    "url": "https://www.adzuna.nl/details/5979997468?utm_medium=api&utm_source=9b7a3075",
+    "currency": "EUR",
+    "tags": [
+      "Bouwkunde vacatures"
+    ],
+    "postedAt": "2026-11-26T20:29:59Z",
+    "tier": "ic",
+    "score": 1,
+    "isNew": true
+  },
+  {
+    "id": "f01fe9980cb0a9ba",
+    "source": "adzuna",
+    "title": "Senior QA Automation Engineer",
+    "company": "Context Labs",
+    "location": "Oud Zuid, Amsterdam",
+    "remote": false,
+    "url": "https://www.adzuna.nl/details/5979905437?utm_medium=api&utm_source=9b7a3075",
+    "currency": "EUR",
+    "tags": [
+      "IT ICT vacatures"
+    ],
+    "postedAt": "2026-11-26T18:18:58Z",
+    "tier": "ic",
+    "score": 1,
+    "isNew": true
   },
   {
     "id": "093e98525d2c4442",
@@ -376,6 +373,23 @@
     "tier": "ic",
     "score": 1,
     "isNew": false
+  },
+  {
+    "id": "e462fef5bb71f27d",
+    "source": "adzuna",
+    "title": "Testing Specialist",
+    "company": "Lely",
+    "location": "Maassluis, Zuid-Holland",
+    "remote": false,
+    "url": "https://www.adzuna.nl/details/5978757898?utm_medium=api&utm_source=9b7a3075",
+    "currency": "EUR",
+    "tags": [
+      "Vacatures Ander of Algemeen"
+    ],
+    "postedAt": "2026-11-25T20:38:02Z",
+    "tier": "ic",
+    "score": 1,
+    "isNew": true
   },
   {
     "id": "206541dddb90a37c",
@@ -433,6 +447,7 @@
     "postedAt": "2026-11-13T15:05:29.000Z",
     "tier": "ic",
     "score": 1,
+    "repostCount": 2,
     "isNew": false
   },
   {
@@ -452,6 +467,7 @@
     "postedAt": "2026-11-13T11:28:38.000Z",
     "tier": "ic",
     "score": 1,
+    "repostCount": 2,
     "isNew": false
   },
   {
@@ -471,6 +487,7 @@
     "postedAt": "2026-11-12T16:21:31.000Z",
     "tier": "ic",
     "score": 1,
+    "repostCount": 2,
     "isNew": false
   },
   {
@@ -493,6 +510,24 @@
     "isNew": false
   },
   {
+    "id": "6638627b59cbeb61",
+    "source": "adzuna",
+    "title": "Quality Engineering Architect [Financial Services]",
+    "company": "CGI",
+    "location": "Nederland",
+    "remote": false,
+    "url": "https://www.adzuna.nl/details/5960551017?utm_medium=api&utm_source=9b7a3075",
+    "currency": "EUR",
+    "tags": [
+      "Creatieve Design vacatures"
+    ],
+    "postedAt": "2026-11-10T18:08:02Z",
+    "tier": "ic",
+    "score": 1,
+    "repostCount": 2,
+    "isNew": true
+  },
+  {
     "id": "2b6ac38eee923a49",
     "source": "greenhouse",
     "vendor": "greenhouse",
@@ -511,6 +546,42 @@
     "isNew": false
   },
   {
+    "id": "a27f1905a37b65a6",
+    "source": "adzuna",
+    "title": "Senior Engineer, QA",
+    "company": "ASM",
+    "location": "Nederland",
+    "remote": false,
+    "url": "https://www.adzuna.nl/details/5954537199?utm_medium=api&utm_source=9b7a3075",
+    "currency": "EUR",
+    "tags": [
+      "Unknown"
+    ],
+    "postedAt": "2026-11-05T17:53:43Z",
+    "tier": "ic",
+    "score": 1,
+    "repostCount": 2,
+    "isNew": true
+  },
+  {
+    "id": "e9ec988cc100a7c5",
+    "source": "adzuna",
+    "title": "Software Test Engineer",
+    "company": "Optics11",
+    "location": "Zuidoost, Amsterdam",
+    "remote": false,
+    "url": "https://www.adzuna.nl/details/5951444419?utm_medium=api&utm_source=9b7a3075",
+    "currency": "EUR",
+    "tags": [
+      "Vacatures Ander of Algemeen"
+    ],
+    "postedAt": "2026-11-03T07:25:02Z",
+    "tier": "ic",
+    "score": 1,
+    "repostCount": 6,
+    "isNew": true
+  },
+  {
     "id": "a32962d0970114ea",
     "source": "lever",
     "vendor": "lever",
@@ -526,7 +597,7 @@
     "postedAt": "2026-11-27T08:09:30.302Z",
     "tier": "ic",
     "score": 0.5,
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "65ed85b32a0f2949",
@@ -544,6 +615,6 @@
     "postedAt": "2026-11-26T05:59:37.766Z",
     "tier": "ic",
     "score": 0.5,
-    "isNew": true
+    "isNew": false
   }
 ]

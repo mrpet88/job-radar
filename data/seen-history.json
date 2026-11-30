@@ -1,6 +1,5 @@
 {
   "4503 manager business analytics::innovaccer analytics": [
-    "2026-09-01",
     "2026-09-15"
   ],
   "4554 customer engineering manager::innovaccer analytics": [
@@ -178,7 +177,6 @@
     "2026-09-11"
   ],
   "construction administration project manager data center::olsson": [
-    "2026-09-01",
     "2026-09-15"
   ],
   "controls engineer ii customer support::beumer group": [
@@ -226,9 +224,6 @@
   "data qa engineer::jobgether": [
     "2026-10-19",
     "2026-11-13"
-  ],
-  "data quality engineer::jobgether": [
-    "2026-09-01"
   ],
   "data quality engineer::wellnecity": [
     "2026-09-14"
@@ -319,7 +314,8 @@
     "2026-09-08"
   ],
   "embedded firmware qa engineer::aquablu b.v": [
-    "2026-11-16"
+    "2026-11-16",
+    "2026-11-30"
   ],
   "embedded python data automation engineer::pavago": [
     "2026-09-04",
@@ -349,7 +345,8 @@
     "2026-09-16",
     "2026-10-19",
     "2026-11-02",
-    "2026-11-16"
+    "2026-11-16",
+    "2026-11-30"
   ],
   "engineering director building automation::priva": [
     "2026-10-29"
@@ -373,7 +370,6 @@
     "2026-11-26"
   ],
   "engineering manager agent foundations agent execution::gitlab": [
-    "2026-09-01",
     "2026-09-15"
   ],
   "engineering manager agentic integrations::constructor": [
@@ -426,9 +422,6 @@
   ],
   "engineering manager artifacts::openai": [
     "2026-09-10"
-  ],
-  "engineering manager asset personalization platform::netflix": [
-    "2026-09-01"
   ],
   "engineering manager automation intelligence::jobgether": [
     "2026-10-19"
@@ -483,7 +476,6 @@
     "2026-09-18"
   ],
   "engineering manager credential governance::1password": [
-    "2026-09-01",
     "2026-09-15"
   ],
   "engineering manager crm systems::human interest": [
@@ -499,7 +491,6 @@
     "2026-11-17"
   ],
   "engineering manager data delivery platform::adyen": [
-    "2026-09-01",
     "2026-09-15",
     "2026-09-29"
   ],
@@ -675,9 +666,6 @@
   "engineering manager notifications platform::reddit": [
     "2026-09-21"
   ],
-  "engineering manager openaev::filigran": [
-    "2026-09-01"
-  ],
   "engineering manager partner proposition::utility warehouse": [
     "2026-09-08",
     "2026-09-22"
@@ -771,9 +759,6 @@
   ],
   "engineering manager scrum master with development background::jobgether": [
     "2026-09-10"
-  ],
-  "engineering manager search engine::distribusion technologies": [
-    "2026-09-01"
   ],
   "engineering manager search platform::ezcater, inc": [
     "2026-09-05",
@@ -964,9 +949,6 @@
     "2026-10-15",
     "2026-11-19"
   ],
-  "engineering manager::kier group": [
-    "2026-09-01"
-  ],
   "engineering manager::loancrate": [
     "2026-09-10",
     "2026-09-24"
@@ -984,11 +966,7 @@
   "engineering manager::opswat": [
     "2026-09-05"
   ],
-  "engineering manager::parity": [
-    "2026-09-01"
-  ],
   "engineering manager::permitflow": [
-    "2026-09-01",
     "2026-09-15"
   ],
   "engineering manager::pragmatike": [
@@ -1311,9 +1289,6 @@
     "2026-09-10",
     "2026-09-24"
   ],
-  "lead master trainer director of training quality::jobgether": [
-    "2026-09-01"
-  ],
   "lead mobile qa automation engineer::unanet": [
     "2026-11-06"
   ],
@@ -1443,7 +1418,6 @@
     "2026-09-05"
   ],
   "manager engineering support::bestow": [
-    "2026-09-01",
     "2026-09-15"
   ],
   "manager engineering::hollandia infra": [
@@ -1734,14 +1708,12 @@
     "2026-09-02"
   ],
   "network automation noc engineer::onhires": [
-    "2026-09-01",
     "2026-09-15"
   ],
   "network devops engineer rdma fabric automation multiple openings::vultr": [
     "2026-09-05"
   ],
   "network engineering manager backbone and cloud::crowdstrike": [
-    "2026-09-01",
     "2026-09-15"
   ],
   "network security automation engineer::wypoon": [
@@ -2055,7 +2027,6 @@
     "2026-09-09"
   ],
   "project manager platform::amplify": [
-    "2026-09-01",
     "2026-09-15"
   ],
   "project manager::criticalloop": [
@@ -2123,7 +2094,8 @@
     "2026-11-29"
   ],
   "qa automation pipeline engineer::aquablu b.v": [
-    "2026-11-16"
+    "2026-11-16",
+    "2026-11-30"
   ],
   "qa automation test engineer::aretum": [
     "2026-09-17"
@@ -2234,14 +2206,8 @@
     "2026-11-06",
     "2026-11-27"
   ],
-  "qa engineer::your software supplier": [
-    "2026-09-01"
-  ],
   "qa integration engineer::master-works": [
     "2026-09-14"
-  ],
-  "qa lead space engineers 1::kswh": [
-    "2026-09-01"
   ],
   "qa lead::trust wallet": [
     "2026-11-25"
@@ -2259,9 +2225,6 @@
     "2026-09-25",
     "2026-10-09",
     "2026-10-23"
-  ],
-  "qa software test automation engineers::xm": [
-    "2026-09-01"
   ],
   "qa specialist ii::gilead": [
     "2026-10-26",
@@ -2439,9 +2402,6 @@
   "quality review and audit lead analyst individual dental operations cigna healthcare::cigna": [
     "2026-09-18"
   ],
-  "quality systems engineer::adient": [
-    "2026-09-01"
-  ],
   "quality systems manager::jobgether": [
     "2026-10-05"
   ],
@@ -2522,7 +2482,8 @@
     "2026-11-05"
   ],
   "senior agentic quality engineer::topdesk": [
-    "2026-10-16"
+    "2026-10-16",
+    "2026-11-30"
   ],
   "senior ai automation engineer::later": [
     "2026-09-05",
@@ -2575,7 +2536,6 @@
     "2026-09-24"
   ],
   "senior design manager land development::rowan": [
-    "2026-09-01",
     "2026-09-15"
   ],
   "senior digital automation engineer rocks team::globalhr": [
@@ -2694,7 +2654,6 @@
     "2026-11-06"
   ],
   "senior engineering manager treatments platform::twin health": [
-    "2026-09-01",
     "2026-09-15"
   ],
   "senior engineering manager twilio s conversational agents::twilio": [
@@ -2845,11 +2804,7 @@
     "2026-09-16"
   ],
   "senior manager iga engineering::experian": [
-    "2026-09-01",
     "2026-09-15"
-  ],
-  "senior manager iga engineering::jobgether": [
-    "2026-09-01"
   ],
   "senior manager it platform engineering fixed term::ōura": [
     "2026-09-06"
@@ -2938,19 +2893,15 @@
     "2026-09-16"
   ],
   "senior manager sales engineering majors mid atlantic::zscaler": [
-    "2026-09-01",
     "2026-09-15"
   ],
   "senior manager sales engineering majors new england::zscaler": [
-    "2026-09-01",
     "2026-09-15"
   ],
   "senior manager sales engineering majors ny nj::zscaler": [
-    "2026-09-01",
     "2026-09-15"
   ],
   "senior manager sales engineering majors pacnw::zscaler": [
-    "2026-09-01",
     "2026-09-15"
   ],
   "senior manager sales engineering majors tola::zscaler": [
@@ -3199,7 +3150,6 @@
     "2026-09-24"
   ],
   "senior qa automation engineer::ocho": [
-    "2026-09-01",
     "2026-09-15"
   ],
   "senior qa automation engineer::playson": [
@@ -3307,7 +3257,6 @@
     "2026-11-19"
   ],
   "senior quality engineer::jobgether": [
-    "2026-09-01",
     "2026-09-17"
   ],
   "senior quality engineer::the%20zebra": [
@@ -3340,7 +3289,6 @@
     "2026-09-25"
   ],
   "senior service engineer::veolia environnement sa": [
-    "2026-09-01",
     "2026-09-22"
   ],
   "senior site reliability engineer::nebius": [
@@ -3454,7 +3402,6 @@
     "2026-09-10"
   ],
   "senior staff outbound product manager employeeworks gtm::servicenow": [
-    "2026-09-01",
     "2026-09-15"
   ],
   "senior staff outbound product manager::servicenow": [
@@ -3468,7 +3415,6 @@
     "2026-09-19"
   ],
   "senior staff technical program manager search signals::pinterest": [
-    "2026-09-01",
     "2026-09-15"
   ],
   "senior supplier industrialization engineer electrical::anduril industries": [
@@ -3555,9 +3501,6 @@
   "server engineering manager member experience::raya": [
     "2026-09-06",
     "2026-09-20"
-  ],
-  "service engineer::veolia environnement sa": [
-    "2026-09-01"
   ],
   "servicemonteur elektrotechnische installaties::veolia environnement sa": [
     "2026-09-24"
@@ -3691,7 +3634,6 @@
     "2026-11-08"
   ],
   "software engineering manager::coder": [
-    "2026-09-01",
     "2026-09-15"
   ],
   "software engineering manager::draftkings": [
@@ -3704,7 +3646,8 @@
     "2026-09-05"
   ],
   "software full stack qa engineer::aquablu b.v": [
-    "2026-11-16"
+    "2026-11-16",
+    "2026-11-30"
   ],
   "software product manager engineering development associate director::globalhr": [
     "2026-09-19"
@@ -3993,7 +3936,6 @@
     "2026-09-23"
   ],
   "staff product manager embedded finance::airwallex": [
-    "2026-09-01",
     "2026-09-15"
   ],
   "staff product manager gtpn::airwallex": [
@@ -4056,7 +3998,6 @@
     "2026-09-17"
   ],
   "staff technical program manager identity and product safety::pinterest": [
-    "2026-09-01",
     "2026-09-15"
   ],
   "staff technical program manager monetization data science::pinterest": [
@@ -4124,9 +4065,6 @@
   ],
   "tax quality lead::check technologies": [
     "2026-11-12"
-  ],
-  "team lead identity and access management okta operations engineering::unisys": [
-    "2026-09-01"
   ],
   "team lead software testing::lely": [
     "2026-10-08"
@@ -4229,7 +4167,6 @@
     "2026-09-18"
   ],
   "technical project manager::platform.sh": [
-    "2026-09-01",
     "2026-09-15"
   ],
   "technical qa engineer eu based candidates only::wise integration": [
