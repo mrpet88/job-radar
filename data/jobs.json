@@ -1,5 +1,21 @@
 [
   {
+    "id": "e75c587aaab62a55",
+    "source": "arbeitnow",
+    "title": "Engineering Manager",
+    "company": "Suitsupply",
+    "location": "Amsterdam",
+    "remote": false,
+    "url": "https://www.arbeitnow.nl/jobs/companies/suitsupply/engineering-manager-amsterdam-180372",
+    "tags": [
+      "IT Development"
+    ],
+    "postedAt": "2026-12-02T03:55:19.000Z",
+    "tier": "lead",
+    "score": 10,
+    "isNew": true
+  },
+  {
     "id": "c650941c60599fe1",
     "source": "ashby",
     "vendor": "ashby",
@@ -38,22 +54,21 @@
     "isNew": false
   },
   {
-    "id": "78e1b0e60182e554",
+    "id": "4b080905489ab2b6",
     "source": "greenhouse",
     "vendor": "greenhouse",
-    "title": "Engineering Manager, Ads Product Catalogs",
-    "company": "Reddit",
-    "location": "Remote - The Netherlands",
-    "remote": true,
-    "url": "https://job-boards.greenhouse.io/reddit/jobs/8330469",
+    "title": "Senior Engagement Manager, Forward Deployed Engineering",
+    "company": "Databricks",
+    "location": "Amsterdam, Netherlands",
+    "remote": false,
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8910866002",
     "tags": [
-      "Ads Product & Engineering"
+      "Professional Services Operations"
     ],
-    "postedAt": "2026-11-23T11:30:54-05:00",
+    "postedAt": "2026-12-01T08:27:30-05:00",
     "tier": "adjacent",
     "score": 5,
-    "repostCount": 2,
-    "isNew": false
+    "isNew": true
   },
   {
     "id": "23845a353e0650cb",
@@ -160,6 +175,7 @@
     "postedAt": "2026-11-18T11:55:09-05:00",
     "tier": "adjacent",
     "score": 5,
+    "repostCount": 2,
     "isNew": false
   },
   {
@@ -179,7 +195,7 @@
     "postedAt": "2026-11-17T14:21:39.213+00:00",
     "tier": "adjacent",
     "score": 5,
-    "repostCount": 6,
+    "repostCount": 5,
     "isNew": false
   },
   {
@@ -202,22 +218,24 @@
     "isNew": false
   },
   {
-    "id": "fb0e92fccb70a0a0",
-    "source": "greenhouse",
-    "vendor": "greenhouse",
-    "title": " Engineering Manager, EMEA (Platform)",
-    "company": "Testlio",
-    "location": "Remote in EMEA",
+    "id": "14768e1b8b242a07",
+    "source": "recruitee",
+    "vendor": "recruitee",
+    "title": "Hands-on Engineering Manager - DevOps (GCP/Kubernetes)",
+    "company": "Miaplaza",
+    "location": "Remote job",
     "remote": true,
-    "url": "https://job-boards.greenhouse.io/testlio/jobs/8179579",
+    "url": "https://miaplaza.recruitee.com/o/hands-on-engineering-manager-devops-gcpkubernetes",
     "tags": [
-      "620- Engineering"
+      "Infrastructure",
+      "fulltime_permanent",
+      "technical"
     ],
-    "postedAt": "2026-11-09T08:51:25-05:00",
+    "postedAt": "2026-11-09T19:52:16.000Z",
     "tier": "adjacent",
     "score": 5,
-    "repostCount": 3,
-    "isNew": false
+    "repostCount": 2,
+    "isNew": true
   },
   {
     "id": "702d3ed29661bb37",
@@ -239,6 +257,24 @@
     "isNew": false
   },
   {
+    "id": "c01628e5a3017ef2",
+    "source": "lever",
+    "vendor": "lever",
+    "title": "Product Manager for Graph Intelligence Platform Security",
+    "company": "Jobgether",
+    "location": "Netherlands",
+    "remote": true,
+    "url": "https://jobs.lever.co/jobgether/3ff719af-fe98-441f-9ea1-5a38373ff0bf",
+    "tags": [
+      "Product",
+      "Full-time"
+    ],
+    "postedAt": "2026-12-02T06:30:51.444Z",
+    "tier": "adjacent",
+    "score": 2.5,
+    "isNew": true
+  },
+  {
     "id": "818fc069c41d9c68",
     "source": "smartrecruiters",
     "vendor": "smartrecruiters",
@@ -257,7 +293,7 @@
     "tier": "ic",
     "score": 1,
     "repostCount": 2,
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "4ee2bd8735d92409",
@@ -280,46 +316,6 @@
     "isNew": false
   },
   {
-    "id": "10b4c01fdb2c8f49",
-    "source": "ashby",
-    "vendor": "ashby",
-    "title": "Manual QA Engineer (Game Client)",
-    "company": "Playson",
-    "location": "European Union",
-    "remote": true,
-    "url": "https://jobs.ashbyhq.com/playson/10588b28-7e0b-4881-8dcc-712cde713e70",
-    "tags": [
-      "Game Tribe",
-      "Game Tribe",
-      "FullTime"
-    ],
-    "postedAt": "2026-11-27T17:35:52.819+00:00",
-    "tier": "ic",
-    "score": 1,
-    "repostCount": 5,
-    "isNew": false
-  },
-  {
-    "id": "19a1bf54a9aa8f32",
-    "source": "arbeitnow",
-    "title": "QA Engineer (EN)",
-    "company": "YoungOnes",
-    "location": "Breda, Noord-Brabant, Netherlands",
-    "remote": false,
-    "url": "https://www.arbeitnow.nl/jobs/companies/youngones/qa-engineer-en-breda-216701",
-    "tags": [
-      "Development",
-      "Entry",
-      "fulltime permanent"
-    ],
-    "postedAt": "2026-11-27T15:31:26.000Z",
-    "otherLocations": 2,
-    "tier": "ic",
-    "score": 1,
-    "repostCount": 2,
-    "isNew": false
-  },
-  {
     "id": "d204cf93f4d0c0de",
     "source": "adzuna",
     "title": "Test Automation Engineer Horizon",
@@ -334,7 +330,7 @@
     "postedAt": "2026-11-26T20:29:59Z",
     "tier": "ic",
     "score": 1,
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "f01fe9980cb0a9ba",
@@ -351,7 +347,7 @@
     "postedAt": "2026-11-26T18:18:58Z",
     "tier": "ic",
     "score": 1,
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "093e98525d2c4442",
@@ -373,23 +369,6 @@
     "tier": "ic",
     "score": 1,
     "isNew": false
-  },
-  {
-    "id": "e462fef5bb71f27d",
-    "source": "adzuna",
-    "title": "Testing Specialist",
-    "company": "Lely",
-    "location": "Maassluis, Zuid-Holland",
-    "remote": false,
-    "url": "https://www.adzuna.nl/details/5978757898?utm_medium=api&utm_source=9b7a3075",
-    "currency": "EUR",
-    "tags": [
-      "Vacatures Ander of Algemeen"
-    ],
-    "postedAt": "2026-11-25T20:38:02Z",
-    "tier": "ic",
-    "score": 1,
-    "isNew": true
   },
   {
     "id": "206541dddb90a37c",
@@ -525,7 +504,7 @@
     "tier": "ic",
     "score": 1,
     "repostCount": 2,
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "2b6ac38eee923a49",
@@ -561,7 +540,7 @@
     "tier": "ic",
     "score": 1,
     "repostCount": 2,
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "e9ec988cc100a7c5",
@@ -579,6 +558,24 @@
     "tier": "ic",
     "score": 1,
     "repostCount": 6,
+    "isNew": false
+  },
+  {
+    "id": "937cb7bc0a8d40d4",
+    "source": "lever",
+    "vendor": "lever",
+    "title": "Senior Automation Quality Engineer (Web)",
+    "company": "Jobgether",
+    "location": "Netherlands",
+    "remote": true,
+    "url": "https://jobs.lever.co/jobgether/58d13d45-9c3f-4762-9ec3-218550791ae0",
+    "tags": [
+      "IT",
+      "Full-time"
+    ],
+    "postedAt": "2026-12-02T05:18:45.469Z",
+    "tier": "ic",
+    "score": 0.5,
     "isNew": true
   },
   {
