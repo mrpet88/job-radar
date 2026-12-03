@@ -1,21 +1,5 @@
 [
   {
-    "id": "e75c587aaab62a55",
-    "source": "arbeitnow",
-    "title": "Engineering Manager",
-    "company": "Suitsupply",
-    "location": "Amsterdam",
-    "remote": false,
-    "url": "https://www.arbeitnow.nl/jobs/companies/suitsupply/engineering-manager-amsterdam-180372",
-    "tags": [
-      "IT Development"
-    ],
-    "postedAt": "2026-12-02T03:55:19.000Z",
-    "tier": "lead",
-    "score": 10,
-    "isNew": true
-  },
-  {
     "id": "c650941c60599fe1",
     "source": "ashby",
     "vendor": "ashby",
@@ -51,7 +35,64 @@
     "postedAt": "2026-11-11T18:48:35.000Z",
     "tier": "lead",
     "score": 10,
+    "repostCount": 2,
     "isNew": false
+  },
+  {
+    "id": "4e784bdb9a288a95",
+    "source": "arbeitnow",
+    "title": "(Senior) Engineering Manager, Infrastructure (all genders)",
+    "company": "Distribusion Technologies",
+    "location": "Remote job",
+    "remote": true,
+    "url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/remote-senior-engineering-manager-infrastructure-all-genders-berlin-185616",
+    "tags": [
+      "Technology",
+      "Remote",
+      "Manager",
+      "fulltime permanent"
+    ],
+    "postedAt": "2026-12-03T09:31:05.000Z",
+    "tier": "adjacent",
+    "score": 5,
+    "isNew": true
+  },
+  {
+    "id": "8558d09a3a2ebf11",
+    "source": "arbeitnow",
+    "title": "Engineering Manager EU/UK (m/f/x)",
+    "company": "Makersite GmbH",
+    "location": "Remote job",
+    "remote": true,
+    "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-engineering-manager-eu-uk-berlin-146821",
+    "tags": [
+      "Technology",
+      "Remote",
+      "Senior manager",
+      "fulltime permanent"
+    ],
+    "postedAt": "2026-12-02T15:31:43.000Z",
+    "tier": "adjacent",
+    "score": 5,
+    "isNew": true
+  },
+  {
+    "id": "b7a9bdf29c7c6b19",
+    "source": "lever",
+    "vendor": "lever",
+    "title": "QA Manager (Hands-on Test Automation)",
+    "company": "Jobgether",
+    "location": "Netherlands",
+    "remote": true,
+    "url": "https://jobs.lever.co/jobgether/095c067d-7d1b-435d-a775-65942234458a",
+    "tags": [
+      "IT",
+      "Full-time"
+    ],
+    "postedAt": "2026-12-02T11:47:54.550Z",
+    "tier": "lead",
+    "score": 5,
+    "isNew": true
   },
   {
     "id": "4b080905489ab2b6",
@@ -66,8 +107,27 @@
       "Professional Services Operations"
     ],
     "postedAt": "2026-12-01T08:27:30-05:00",
+    "otherLocations": 1,
     "tier": "adjacent",
     "score": 5,
+    "isNew": false
+  },
+  {
+    "id": "78e1b0e60182e554",
+    "source": "greenhouse",
+    "vendor": "greenhouse",
+    "title": "Engineering Manager, Ads Product Catalogs",
+    "company": "Reddit",
+    "location": "Remote - The Netherlands",
+    "remote": true,
+    "url": "https://job-boards.greenhouse.io/reddit/jobs/8330469",
+    "tags": [
+      "Ads Product & Engineering"
+    ],
+    "postedAt": "2026-11-23T11:30:54-05:00",
+    "tier": "adjacent",
+    "score": 5,
+    "repostCount": 2,
     "isNew": true
   },
   {
@@ -122,6 +182,7 @@
     "postedAt": "2026-11-19T16:47:39-05:00",
     "tier": "adjacent",
     "score": 5,
+    "repostCount": 2,
     "isNew": false
   },
   {
@@ -141,6 +202,7 @@
     "postedAt": "2026-11-18T20:10:48.988+00:00",
     "tier": "adjacent",
     "score": 5,
+    "repostCount": 2,
     "isNew": false
   },
   {
@@ -158,6 +220,7 @@
     "postedAt": "2026-11-18T15:57:34-05:00",
     "tier": "adjacent",
     "score": 5,
+    "repostCount": 2,
     "isNew": false
   },
   {
@@ -214,47 +277,62 @@
     "otherLocations": 1,
     "tier": "adjacent",
     "score": 5,
-    "repostCount": 4,
+    "repostCount": 5,
     "isNew": false
   },
   {
-    "id": "14768e1b8b242a07",
-    "source": "recruitee",
-    "vendor": "recruitee",
-    "title": "Hands-on Engineering Manager - DevOps (GCP/Kubernetes)",
-    "company": "Miaplaza",
-    "location": "Remote job",
+    "id": "fb0e92fccb70a0a0",
+    "source": "greenhouse",
+    "vendor": "greenhouse",
+    "title": " Engineering Manager, EMEA (Platform)",
+    "company": "Testlio",
+    "location": "Remote in EMEA",
     "remote": true,
-    "url": "https://miaplaza.recruitee.com/o/hands-on-engineering-manager-devops-gcpkubernetes",
+    "url": "https://job-boards.greenhouse.io/testlio/jobs/8179579",
     "tags": [
-      "Infrastructure",
-      "fulltime_permanent",
-      "technical"
+      "620- Engineering"
     ],
-    "postedAt": "2026-11-09T19:52:16.000Z",
+    "postedAt": "2026-11-09T08:51:25-05:00",
     "tier": "adjacent",
     "score": 5,
     "repostCount": 2,
     "isNew": true
   },
   {
-    "id": "702d3ed29661bb37",
-    "source": "ashby",
-    "vendor": "ashby",
-    "title": "Join Our Non-Engineering Talent Network",
-    "company": "Trust Wallet",
-    "location": "Remote - Global",
+    "id": "ae0b6e723c54d5ad",
+    "source": "lever",
+    "vendor": "lever",
+    "title": "Engineering Manager - Data API",
+    "company": "Jobgether",
+    "location": "Netherlands",
     "remote": true,
-    "url": "https://jobs.ashbyhq.com/trust-wallet/8d3ea320-6696-43e3-9f0d-befab6e9867e",
+    "url": "https://jobs.lever.co/jobgether/7f0976ef-7cc8-47a2-9770-15c823addf08",
     "tags": [
-      "Operations",
-      "Operations",
-      "FullTime"
+      "IT",
+      "Full-time"
     ],
-    "postedAt": "2026-11-03T07:00:54.072+00:00",
+    "postedAt": "2026-12-03T09:39:06.249Z",
     "tier": "adjacent",
-    "score": 5,
-    "isNew": false
+    "score": 2.5,
+    "isNew": true
+  },
+  {
+    "id": "82bc894de8b4e324",
+    "source": "lever",
+    "vendor": "lever",
+    "title": "Engineering Manager - Warehouse",
+    "company": "Jobgether",
+    "location": "Netherlands",
+    "remote": true,
+    "url": "https://jobs.lever.co/jobgether/3c2a0d80-51cf-4f18-8408-d223d10739d0",
+    "tags": [
+      "IT",
+      "Full-time"
+    ],
+    "postedAt": "2026-12-03T09:21:28.241Z",
+    "tier": "adjacent",
+    "score": 2.5,
+    "isNew": true
   },
   {
     "id": "c01628e5a3017ef2",
@@ -272,6 +350,45 @@
     "postedAt": "2026-12-02T06:30:51.444Z",
     "tier": "adjacent",
     "score": 2.5,
+    "isNew": false
+  },
+  {
+    "id": "10b4c01fdb2c8f49",
+    "source": "ashby",
+    "vendor": "ashby",
+    "title": "Manual QA Engineer (Game Client)",
+    "company": "Playson",
+    "location": "European Union",
+    "remote": true,
+    "url": "https://jobs.ashbyhq.com/playson/10588b28-7e0b-4881-8dcc-712cde713e70",
+    "tags": [
+      "Game Tribe",
+      "Game Tribe",
+      "FullTime"
+    ],
+    "postedAt": "2026-12-02T15:34:25.652+00:00",
+    "otherLocations": 1,
+    "tier": "ic",
+    "score": 1,
+    "repostCount": 5,
+    "isNew": true
+  },
+  {
+    "id": "d2535e99ce8dd6cf",
+    "source": "arbeitnow",
+    "title": "QA Engineer",
+    "company": "S4D",
+    "location": "Amsterdam, Noord-Holland, Netherlands",
+    "remote": false,
+    "url": "https://www.arbeitnow.nl/jobs/companies/s4d/qa-engineer-amsterdam-142173",
+    "tags": [
+      "Development",
+      "Experienced",
+      "fulltime fixed term"
+    ],
+    "postedAt": "2026-12-02T09:31:40.000Z",
+    "tier": "ic",
+    "score": 1,
     "isNew": true
   },
   {
@@ -316,23 +433,6 @@
     "isNew": false
   },
   {
-    "id": "d204cf93f4d0c0de",
-    "source": "adzuna",
-    "title": "Test Automation Engineer Horizon",
-    "company": "Lely",
-    "location": "Maassluis, Zuid-Holland",
-    "remote": false,
-    "url": "https://www.adzuna.nl/details/5979997468?utm_medium=api&utm_source=9b7a3075",
-    "currency": "EUR",
-    "tags": [
-      "Bouwkunde vacatures"
-    ],
-    "postedAt": "2026-11-26T20:29:59Z",
-    "tier": "ic",
-    "score": 1,
-    "isNew": false
-  },
-  {
     "id": "f01fe9980cb0a9ba",
     "source": "adzuna",
     "title": "Senior QA Automation Engineer",
@@ -369,6 +469,45 @@
     "tier": "ic",
     "score": 1,
     "isNew": false
+  },
+  {
+    "id": "9e89a7e6e4f15444",
+    "source": "smartrecruiters",
+    "vendor": "smartrecruiters",
+    "title": "Test Automation Engineer Horizon",
+    "company": "Lely",
+    "location": "Maassluis, ZH, Netherlands",
+    "remote": false,
+    "url": "https://jobs.smartrecruiters.com/Lely1/744000163868069",
+    "tags": [
+      "Engineering",
+      "Full-time",
+      "Dairy"
+    ],
+    "postedAt": "2026-11-26T12:51:11.763Z",
+    "otherLocations": 1,
+    "tier": "ic",
+    "score": 1,
+    "isNew": true
+  },
+  {
+    "id": "256238534ae25b70",
+    "source": "smartrecruiters",
+    "vendor": "smartrecruiters",
+    "title": "Testing Specialist",
+    "company": "Lely",
+    "location": "Maassluis, ZH, Netherlands",
+    "remote": false,
+    "url": "https://jobs.smartrecruiters.com/Lely1/744000163634909",
+    "tags": [
+      "Other",
+      "Full-time",
+      "Dairy"
+    ],
+    "postedAt": "2026-11-25T09:11:07.665Z",
+    "tier": "ic",
+    "score": 1,
+    "isNew": true
   },
   {
     "id": "206541dddb90a37c",
@@ -486,6 +625,7 @@
     "postedAt": "2026-11-11T19:02:01.000Z",
     "tier": "ic",
     "score": 1,
+    "repostCount": 2,
     "isNew": false
   },
   {
@@ -543,22 +683,22 @@
     "isNew": false
   },
   {
-    "id": "e9ec988cc100a7c5",
-    "source": "adzuna",
-    "title": "Software Test Engineer",
-    "company": "Optics11",
-    "location": "Zuidoost, Amsterdam",
-    "remote": false,
-    "url": "https://www.adzuna.nl/details/5951444419?utm_medium=api&utm_source=9b7a3075",
-    "currency": "EUR",
+    "id": "02ac6b1f840786e3",
+    "source": "lever",
+    "vendor": "lever",
+    "title": "Test Automation Engineer (Cypress Specialist)",
+    "company": "Jobgether",
+    "location": "Netherlands",
+    "remote": true,
+    "url": "https://jobs.lever.co/jobgether/b62d9cb6-2d90-410b-a7a2-0d16104201cf",
     "tags": [
-      "Vacatures Ander of Algemeen"
+      "IT",
+      "Full-time"
     ],
-    "postedAt": "2026-11-03T07:25:02Z",
+    "postedAt": "2026-12-02T11:42:10.161Z",
     "tier": "ic",
-    "score": 1,
-    "repostCount": 6,
-    "isNew": false
+    "score": 0.5,
+    "isNew": true
   },
   {
     "id": "937cb7bc0a8d40d4",
@@ -576,7 +716,7 @@
     "postedAt": "2026-12-02T05:18:45.469Z",
     "tier": "ic",
     "score": 0.5,
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "a32962d0970114ea",
