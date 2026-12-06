@@ -35,6 +35,25 @@
     "isNew": false
   },
   {
+    "id": "355b0061e07e51e1",
+    "source": "recruitee",
+    "vendor": "recruitee",
+    "title": "QA Automation Manager",
+    "company": "DeepHealth",
+    "location": "Amsterdam / Rotterdam, Noord-Holland, Netherlands",
+    "remote": false,
+    "url": "https://deephealth.recruitee.com/o/qa-automation-manager",
+    "tags": [
+      "R&D",
+      "fulltime_permanent",
+      "internet"
+    ],
+    "postedAt": "2026-11-18T21:22:56.000Z",
+    "tier": "lead",
+    "score": 10,
+    "isNew": true
+  },
+  {
     "id": "1e02facb06d98775",
     "source": "recruitee",
     "vendor": "recruitee",
@@ -69,7 +88,7 @@
     "tier": "adjacent",
     "score": 5,
     "repostCount": 2,
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "4fa34b951a9665ef",
@@ -637,6 +656,20 @@
     "score": 1,
     "repostCount": 4,
     "isNew": false
+  },
+  {
+    "id": "4759934c7fe76aff",
+    "source": "workday",
+    "vendor": "workday",
+    "title": "Quality Assurance Engineer",
+    "company": "Insulet",
+    "location": "Waalwijk, Netherlands",
+    "remote": false,
+    "url": "https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/Waalwijk-Netherlands/Quality-Assurance-Engineer_REQ-2026-19257",
+    "tags": [],
+    "tier": "ic",
+    "score": 1,
+    "isNew": true
   },
   {
     "id": "02ac6b1f840786e3",
