@@ -10,7 +10,6 @@
     "2026-11-05"
   ],
   "after sales installed base manager::syntegon": [
-    "2026-09-08",
     "2026-09-22"
   ],
   "agentic automation test engineer::12build": [
@@ -27,7 +26,6 @@
     "2026-11-02"
   ],
   "ai engineering manager::inpost": [
-    "2026-09-08",
     "2026-09-22"
   ],
   "ai inference core sdet technical lead release integration testing::cerebras": [
@@ -35,6 +33,9 @@
   ],
   "ai platform engineer enablement and governance operations::kraken.com": [
     "2026-09-18"
+  ],
+  "ai quality engineering architect::cognizant": [
+    "2026-12-07"
   ],
   "ai systems automation engineer::roompricegenie": [
     "2026-09-18"
@@ -141,9 +142,6 @@
   ],
   "cloud infrastructure automation engineer::guidehouse": [
     "2026-09-15"
-  ],
-  "cluster operations software engineer::cerebras": [
-    "2026-09-08"
   ],
   "codesign automation engineer::matx": [
     "2026-09-22"
@@ -259,9 +257,6 @@
   "electrical construction manager ams 1246::winthrop technologies": [
     "2026-11-11"
   ],
-  "email automation qa specialist::imprint": [
-    "2026-09-08"
-  ],
   "embedded firmware qa engineer::aquablu b.v": [
     "2026-11-16",
     "2026-11-30"
@@ -276,7 +271,6 @@
     "2026-09-29"
   ],
   "embedded software test engineer::yer": [
-    "2026-09-08",
     "2026-09-22"
   ],
   "engineer ii data::bellese": [
@@ -405,9 +399,6 @@
   "engineering manager core devops::gitlab": [
     "2026-09-18"
   ],
-  "engineering manager core infrastructure::crowdstrike": [
-    "2026-09-08"
-  ],
   "engineering manager core infrastructure::jobgether": [
     "2026-09-09"
   ],
@@ -526,9 +517,6 @@
   "engineering manager ii media rendering::pinterest": [
     "2026-09-19"
   ],
-  "engineering manager in datatech::spd technology": [
-    "2026-09-08"
-  ],
   "engineering manager infrastructure::camunda": [
     "2026-09-11",
     "2026-11-12"
@@ -567,23 +555,16 @@
   "engineering manager maps search us::luxury presence": [
     "2026-09-20"
   ],
-  "engineering manager ml ai::xero": [
-    "2026-09-08"
-  ],
   "engineering manager mlops analytics::canonical": [
     "2026-09-24"
   ],
   "engineering manager money and risk::yuno": [
     "2026-09-24"
   ],
-  "engineering manager nordlayer::nord security": [
-    "2026-09-08"
-  ],
   "engineering manager notifications platform::reddit": [
     "2026-09-21"
   ],
   "engineering manager partner proposition::utility warehouse": [
-    "2026-09-08",
     "2026-09-22"
   ],
   "engineering manager payments integrations::jobgether": [
@@ -649,9 +630,6 @@
   "engineering manager regulatory reporting data::adyen": [
     "2026-09-11",
     "2026-09-25"
-  ],
-  "engineering manager release configuration management::torc robotics": [
-    "2026-09-08"
   ],
   "engineering manager rep experience::apollo.io": [
     "2026-09-10",
@@ -864,7 +842,6 @@
     "2026-09-23"
   ],
   "engineering manager::sitemate": [
-    "2026-09-08",
     "2026-09-22"
   ],
   "engineering manager::sotheby's": [
@@ -998,7 +975,8 @@
   ],
   "group engineering manager::justmarkets": [
     "2026-11-09",
-    "2026-11-23"
+    "2026-11-23",
+    "2026-12-07"
   ],
   "group product manager commercial risk platform fraud::adyen": [
     "2026-09-18"
@@ -1010,11 +988,7 @@
     "2026-09-22"
   ],
   "growth marketing manager cloud native::percona": [
-    "2026-09-08",
     "2026-09-22"
-  ],
-  "growth marketing manager lgc quality management tools::lgc group": [
-    "2026-09-08"
   ],
   "gsi project quality engineer::gevernova": [
     "2026-11-12"
@@ -1114,7 +1088,6 @@
     "2026-09-23"
   ],
   "lead engineer test automation tools development::moniepoint": [
-    "2026-09-08",
     "2026-09-22"
   ],
   "lead engineering manager::justmarkets": [
@@ -1230,9 +1203,6 @@
   ],
   "manager engineering managed services mainframe::jobgether": [
     "2026-09-17"
-  ],
-  "manager engineering offline perception::torc robotics": [
-    "2026-09-08"
   ],
   "manager engineering support::bestow": [
     "2026-09-15"
@@ -1368,9 +1338,6 @@
   ],
   "manager software engineering product engineering unit::fygi": [
     "2026-10-16"
-  ],
-  "manager software engineering::affirm": [
-    "2026-09-08"
   ],
   "manager software engineering::delinea": [
     "2026-09-16"
@@ -1621,14 +1588,12 @@
     "2026-11-08"
   ],
   "product manager ai::getwingapp": [
-    "2026-09-08",
     "2026-09-22"
   ],
   "product manager core products platform::fundraise up": [
     "2026-09-19"
   ],
   "product manager data platform::inpost": [
-    "2026-09-08",
     "2026-09-22"
   ],
   "product manager enterprise imaging::deephealth": [
@@ -1663,7 +1628,6 @@
     "2026-09-16"
   ],
   "product manager service::syntegon": [
-    "2026-09-08",
     "2026-09-22"
   ],
   "product manager spdm::alten": [
@@ -1682,7 +1646,6 @@
     "2026-09-16"
   ],
   "product marketing manager gtm owner::percona": [
-    "2026-09-08",
     "2026-09-22"
   ],
   "product operations associate::vetcove": [
@@ -1723,7 +1686,6 @@
     "2026-11-03"
   ],
   "project manager nts optel::nts": [
-    "2026-09-08",
     "2026-09-22"
   ],
   "project manager overhead lines::egis group": [
@@ -1873,9 +1835,6 @@
     "2026-10-20",
     "2026-11-03"
   ],
-  "qa engineer::talentmanagementsolution": [
-    "2026-09-08"
-  ],
   "qa engineer::workwize": [
     "2026-09-28"
   ],
@@ -1924,7 +1883,6 @@
     "2026-09-23"
   ],
   "qa test automation engineer::pingwind": [
-    "2026-09-08",
     "2026-09-22"
   ],
   "qa test engineer::ubiminds": [
@@ -1980,6 +1938,9 @@
     "2026-09-10",
     "2026-09-24"
   ],
+  "quality assurance engineer::ssc space": [
+    "2026-12-07"
+  ],
   "quality assurance engineer::terrapower llc.": [
     "2026-11-06"
   ],
@@ -2012,7 +1973,6 @@
     "2026-10-27"
   ],
   "quality cluster lead computerized systems::santen": [
-    "2026-09-08",
     "2026-09-22"
   ],
   "quality engineer rack infrastructure site operations::openai": [
@@ -2020,9 +1980,6 @@
   ],
   "quality engineer::clarios": [
     "2026-11-13"
-  ],
-  "quality engineer::disher": [
-    "2026-09-08"
   ],
   "quality engineer::jacobs douwe egberts": [
     "2026-11-07"
@@ -2321,7 +2278,6 @@
     "2026-09-18"
   ],
   "senior engineering manager work environment::alan": [
-    "2026-09-08",
     "2026-09-22"
   ],
   "senior engineering manager::atticus": [
@@ -2405,9 +2361,6 @@
     "2026-09-10",
     "2026-09-24"
   ],
-  "senior manager ai corporate engineering::vanta": [
-    "2026-09-08"
-  ],
   "senior manager ai forward deployed engineering::databricks": [
     "2026-11-19",
     "2026-12-03"
@@ -2483,7 +2436,6 @@
     "2026-11-05"
   ],
   "senior manager qa engineering::camunda": [
-    "2026-09-08",
     "2026-09-22",
     "2026-10-13"
   ],
@@ -2551,9 +2503,6 @@
   "senior manager software engineering::r1rcm": [
     "2026-09-15"
   ],
-  "senior manager software engineering::socure": [
-    "2026-09-08"
-  ],
   "senior manager solutions engineering launch team readiness west::skydio": [
     "2026-09-19"
   ],
@@ -2566,9 +2515,6 @@
   "senior manager solutions engineering state local educational small cities::skydio": [
     "2026-09-19"
   ],
-  "senior manager systems engineering::vanta": [
-    "2026-09-08"
-  ],
   "senior manager technical support engineering::motive": [
     "2026-09-19"
   ],
@@ -2576,7 +2522,6 @@
     "2026-09-15"
   ],
   "senior net developer saas manager::1password": [
-    "2026-09-08",
     "2026-09-22"
   ],
   "senior platform manager community experience platform products::airbnb": [
@@ -2623,17 +2568,8 @@
     "2026-09-10",
     "2026-09-24"
   ],
-  "senior product manager engineering integrity::adyen": [
-    "2026-09-08"
-  ],
-  "senior product manager funnels workflow::revenuecat": [
-    "2026-09-08"
-  ],
   "senior product manager funnels::revenuecat": [
     "2026-09-12"
-  ],
-  "senior product manager identity graph platform products::socure": [
-    "2026-09-08"
   ],
   "senior product manager learner platform experience::codepath": [
     "2026-09-11"
@@ -2665,9 +2601,6 @@
   ],
   "senior product manager platform::vultr": [
     "2026-09-22"
-  ],
-  "senior product manager profiles platform::klaviyo": [
-    "2026-09-08"
   ],
   "senior product manager retailer platform::instacart": [
     "2026-09-19"
@@ -2754,9 +2687,6 @@
   ],
   "senior qa engineer margin::binance": [
     "2026-09-22"
-  ],
-  "senior qa engineer::contabo": [
-    "2026-09-08"
   ],
   "senior qa engineer::distribusion technologies": [
     "2026-10-11"
@@ -2988,11 +2918,9 @@
     "2026-09-18"
   ],
   "senior technical product manager ai agents evals reliability::bjakcareer": [
-    "2026-09-08",
     "2026-09-22"
   ],
   "senior technical product manager ai agents systems::bjakcareer": [
-    "2026-09-08",
     "2026-09-22"
   ],
   "senior technical product manager internal developer platform::adyen": [
@@ -3167,9 +3095,6 @@
   "software qa and support engineer::solvenergy": [
     "2026-11-14"
   ],
-  "software qa engineer 2::dexcom": [
-    "2026-09-08"
-  ],
   "software quality assurance engineer::thermo fisher scientific": [
     "2026-11-06"
   ],
@@ -3271,7 +3196,6 @@
     "2026-09-22"
   ],
   "sr manager direct procurement::oklo": [
-    "2026-09-08",
     "2026-09-22"
   ],
   "sr manager documentation::payabli": [
@@ -3283,9 +3207,6 @@
   "sr manager engineering::databricks": [
     "2026-09-22",
     "2026-10-06"
-  ],
-  "sr manager engineering::pinterest": [
-    "2026-09-08"
   ],
   "sr manager field engineering digital native business::databricks": [
     "2026-09-19"
@@ -3448,7 +3369,6 @@
     "2026-09-19"
   ],
   "staff technical program manager security::pinterest": [
-    "2026-09-08",
     "2026-09-22"
   ],
   "staff technical program manager::hims and hers": [
