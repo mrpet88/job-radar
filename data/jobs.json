@@ -1,5 +1,24 @@
 [
   {
+    "id": "61c0c275d3538a72",
+    "source": "adzuna",
+    "title": "Test Lead",
+    "company": "NN Group",
+    "location": "Nederland",
+    "remote": false,
+    "url": "https://www.adzuna.nl/details/5994838193?utm_medium=api&utm_source=9b7a3075",
+    "salaryMin": 324,
+    "salaryMax": 324,
+    "currency": "EUR",
+    "tags": [
+      "Unknown"
+    ],
+    "postedAt": "2026-12-08T18:24:59Z",
+    "tier": "lead",
+    "score": 10,
+    "isNew": true
+  },
+  {
     "id": "f5c1cdd232994ee9",
     "source": "greenhouse",
     "vendor": "greenhouse",
@@ -35,6 +54,25 @@
     "isNew": false
   },
   {
+    "id": "355b0061e07e51e1",
+    "source": "recruitee",
+    "vendor": "recruitee",
+    "title": "QA Automation Manager",
+    "company": "DeepHealth",
+    "location": "Amsterdam / Rotterdam, Noord-Holland, Netherlands",
+    "remote": false,
+    "url": "https://deephealth.recruitee.com/o/qa-automation-manager",
+    "tags": [
+      "R&D",
+      "fulltime_permanent",
+      "internet"
+    ],
+    "postedAt": "2026-11-18T21:22:56.000Z",
+    "tier": "lead",
+    "score": 10,
+    "isNew": true
+  },
+  {
     "id": "1e02facb06d98775",
     "source": "recruitee",
     "vendor": "recruitee",
@@ -55,6 +93,23 @@
     "isNew": false
   },
   {
+    "id": "8dceb3c6672e447d",
+    "source": "greenhouse",
+    "vendor": "greenhouse",
+    "title": "Engineering Manager, Rewards",
+    "company": "MetaMask",
+    "location": "EMEA - Remote, UNITED STATES - Remote",
+    "remote": true,
+    "url": "https://job-boards.greenhouse.io/consensys/jobs/8440271",
+    "tags": [
+      "Product"
+    ],
+    "postedAt": "2026-12-08T14:22:48-05:00",
+    "tier": "adjacent",
+    "score": 5,
+    "isNew": true
+  },
+  {
     "id": "42b0a7a89f98afc7",
     "source": "greenhouse",
     "vendor": "greenhouse",
@@ -66,7 +121,7 @@
     "tags": [
       "Development"
     ],
-    "postedAt": "2026-12-07T04:23:56-05:00",
+    "postedAt": "2026-12-08T07:04:12-05:00",
     "tier": "adjacent",
     "score": 5,
     "repostCount": 4,
@@ -84,24 +139,6 @@
       "Engineering"
     ],
     "postedAt": "2026-12-05T00:55:22.000Z",
-    "tier": "adjacent",
-    "score": 5,
-    "repostCount": 2,
-    "isNew": false
-  },
-  {
-    "id": "4fa34b951a9665ef",
-    "source": "greenhouse",
-    "vendor": "greenhouse",
-    "title": "Senior Manager, AI Forward Deployed Engineering",
-    "company": "Databricks",
-    "location": "Amsterdam, Netherlands",
-    "remote": false,
-    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8937360002",
-    "tags": [
-      "Professional Services Operations"
-    ],
-    "postedAt": "2026-12-04T14:08:43-05:00",
     "tier": "adjacent",
     "score": 5,
     "repostCount": 2,
@@ -257,76 +294,22 @@
     "isNew": false
   },
   {
-    "id": "14768e1b8b242a07",
-    "source": "recruitee",
-    "vendor": "recruitee",
-    "title": "Hands-on Engineering Manager - DevOps (GCP/Kubernetes)",
-    "company": "Miaplaza",
-    "location": "Remote job",
+    "id": "3541b5d541e0284f",
+    "source": "lever",
+    "vendor": "lever",
+    "title": "Group Engineering Manager (Data Science)",
+    "company": "Jobgether",
+    "location": "Netherlands",
     "remote": true,
-    "url": "https://miaplaza.recruitee.com/o/hands-on-engineering-manager-devops-gcpkubernetes",
+    "url": "https://jobs.lever.co/jobgether/847d43ee-98b3-45f6-b5a2-c880b1461cca",
     "tags": [
-      "Infrastructure",
-      "fulltime_permanent",
-      "technical"
+      "IT",
+      "Full-time"
     ],
-    "postedAt": "2026-11-09T19:52:16.000Z",
+    "postedAt": "2026-12-08T06:48:25.350Z",
     "tier": "adjacent",
-    "score": 5,
+    "score": 2.5,
     "repostCount": 2,
-    "isNew": false
-  },
-  {
-    "id": "ae0b6e723c54d5ad",
-    "source": "lever",
-    "vendor": "lever",
-    "title": "Engineering Manager - Data API",
-    "company": "Jobgether",
-    "location": "Netherlands",
-    "remote": true,
-    "url": "https://jobs.lever.co/jobgether/7f0976ef-7cc8-47a2-9770-15c823addf08",
-    "tags": [
-      "IT",
-      "Full-time"
-    ],
-    "postedAt": "2026-12-03T09:39:06.249Z",
-    "tier": "adjacent",
-    "score": 2.5,
-    "isNew": false
-  },
-  {
-    "id": "82bc894de8b4e324",
-    "source": "lever",
-    "vendor": "lever",
-    "title": "Engineering Manager - Warehouse",
-    "company": "Jobgether",
-    "location": "Netherlands",
-    "remote": true,
-    "url": "https://jobs.lever.co/jobgether/3c2a0d80-51cf-4f18-8408-d223d10739d0",
-    "tags": [
-      "IT",
-      "Full-time"
-    ],
-    "postedAt": "2026-12-03T09:21:28.241Z",
-    "tier": "adjacent",
-    "score": 2.5,
-    "isNew": false
-  },
-  {
-    "id": "612951333fa0bcc1",
-    "source": "adzuna",
-    "title": "Quality Assurance Engineer",
-    "company": "SSC Space",
-    "location": "Nederland",
-    "remote": false,
-    "url": "https://www.adzuna.nl/details/5991375368?utm_medium=api&utm_source=9b7a3075",
-    "currency": "EUR",
-    "tags": [
-      "Unknown"
-    ],
-    "postedAt": "2026-12-05T18:21:24Z",
-    "tier": "ic",
-    "score": 1,
     "isNew": true
   },
   {
@@ -344,7 +327,7 @@
     "postedAt": "2026-12-05T08:11:30Z",
     "tier": "ic",
     "score": 1,
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "e56ab95e7958cb55",
@@ -462,7 +445,7 @@
     "tier": "ic",
     "score": 1,
     "repostCount": 3,
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "093e98525d2c4442",
@@ -619,7 +602,7 @@
     "tier": "ic",
     "score": 1,
     "repostCount": 2,
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "2b6ac38eee923a49",
