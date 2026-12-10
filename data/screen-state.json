@@ -5,6 +5,10 @@
       "reason": "off-profile",
       "at": "2026-11-24"
     },
+    "01b15d2bc18429ad": {
+      "reason": "dutch-required",
+      "at": "2026-12-10"
+    },
     "02ac6b1f840786e3": {
       "reason": "fit",
       "at": "2026-12-03"
@@ -49,6 +53,10 @@
       "reason": "location-restricted",
       "at": "2026-12-08"
     },
+    "0689829c71f23680": {
+      "reason": "location-restricted",
+      "at": "2026-12-10"
+    },
     "0704098c5976e22c": {
       "reason": "fit",
       "at": "2026-11-18"
@@ -80,10 +88,6 @@
     "0a18b23d7f45b5ee": {
       "reason": "off-profile",
       "at": "2026-12-04"
-    },
-    "0bd63607a0640844": {
-      "reason": "dutch-required",
-      "at": "2026-10-11"
     },
     "0becc89f0c64ed9a": {
       "reason": "dutch-required",
@@ -208,6 +212,10 @@
     "1af3d19df3511b30": {
       "reason": "location-restricted",
       "at": "2026-11-18"
+    },
+    "1c683e0dd3878909": {
+      "reason": "off-profile",
+      "at": "2026-12-10"
     },
     "1cead87839ed59d6": {
       "reason": "off-profile",
@@ -337,9 +345,17 @@
       "reason": "off-profile",
       "at": "2026-10-27"
     },
+    "2b3d64ee402492c9": {
+      "reason": "fit",
+      "at": "2026-12-10"
+    },
     "2b6ac38eee923a49": {
       "reason": "fit",
       "at": "2026-10-23"
+    },
+    "2c87f056d85e7abb": {
+      "reason": "off-profile",
+      "at": "2026-12-10"
     },
     "2cec7ced53e3481d": {
       "reason": "location-restricted",
@@ -364,6 +380,10 @@
     "3108896e62b4288a": {
       "reason": "off-profile",
       "at": "2026-10-15"
+    },
+    "31459c53130a4e1a": {
+      "reason": "fit",
+      "at": "2026-12-10"
     },
     "31624460d8a3b474": {
       "reason": "fit",
@@ -476,10 +496,6 @@
     "42fd07f61e1fb756": {
       "reason": "location-restricted",
       "at": "2026-12-04"
-    },
-    "430ee3a339f9b1bf": {
-      "reason": "off-profile",
-      "at": "2026-10-11"
     },
     "43221bf02dcfa585": {
       "reason": "location-restricted",
@@ -1101,10 +1117,6 @@
       "reason": "off-profile",
       "at": "2026-10-13"
     },
-    "8d846bb6c08daa0f": {
-      "reason": "location-restricted",
-      "at": "2026-10-10"
-    },
     "8d8ce3fec96d51a0": {
       "reason": "off-profile",
       "at": "2026-11-17"
@@ -1116,6 +1128,10 @@
     "8e6618ae0122ab52": {
       "reason": "off-profile",
       "at": "2026-10-15"
+    },
+    "8eab12db728fb25f": {
+      "reason": "fit",
+      "at": "2026-12-10"
     },
     "9148a3142ab920df": {
       "reason": "off-profile",
@@ -1140,6 +1156,10 @@
     "938e3c038f92c3b9": {
       "reason": "off-profile",
       "at": "2026-11-18"
+    },
+    "93ee0687530d0d71": {
+      "reason": "fit",
+      "at": "2026-12-10"
     },
     "963dfe9fc7e33790": {
       "reason": "off-profile",
@@ -1181,6 +1201,10 @@
       "reason": "fit",
       "at": "2026-10-16"
     },
+    "9ab3867afd25f8dc": {
+      "reason": "location-restricted",
+      "at": "2026-12-10"
+    },
     "9b11f84020ada3a8": {
       "reason": "location-restricted",
       "at": "2026-11-17"
@@ -1220,6 +1244,10 @@
     "a0e9598e3c15b0df": {
       "reason": "location-restricted",
       "at": "2026-12-03"
+    },
+    "a1133f377eb69a86": {
+      "reason": "fit",
+      "at": "2026-12-10"
     },
     "a18b971c5d63e917": {
       "reason": "off-profile",
@@ -1308,10 +1336,6 @@
     "a98e586173c9a2d6": {
       "reason": "fit",
       "at": "2026-11-25"
-    },
-    "a9e7df4bc44122cc": {
-      "reason": "off-profile",
-      "at": "2026-10-10"
     },
     "a9ecd39e42e3dd7f": {
       "reason": "location-restricted",
@@ -1629,10 +1653,6 @@
       "reason": "location-restricted",
       "at": "2026-10-24"
     },
-    "d456ac1f1db3eae9": {
-      "reason": "fit",
-      "at": "2026-10-11"
-    },
     "d4ac74051c872581": {
       "reason": "fit",
       "at": "2026-10-26"
@@ -1808,6 +1828,10 @@
     "fa02a978370d35c2": {
       "reason": "off-profile",
       "at": "2026-10-29"
+    },
+    "fa895170c13ae3f9": {
+      "reason": "off-profile",
+      "at": "2026-12-10"
     },
     "faa929cec949e5c5": {
       "reason": "off-profile",

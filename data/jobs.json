@@ -1,24 +1,5 @@
 [
   {
-    "id": "61c0c275d3538a72",
-    "source": "adzuna",
-    "title": "Test Lead",
-    "company": "NN Group",
-    "location": "Nederland",
-    "remote": false,
-    "url": "https://www.adzuna.nl/details/5994838193?utm_medium=api&utm_source=9b7a3075",
-    "salaryMin": 324,
-    "salaryMax": 324,
-    "currency": "EUR",
-    "tags": [
-      "Unknown"
-    ],
-    "postedAt": "2026-12-08T18:24:59Z",
-    "tier": "lead",
-    "score": 10,
-    "isNew": true
-  },
-  {
     "id": "f5c1cdd232994ee9",
     "source": "greenhouse",
     "vendor": "greenhouse",
@@ -34,43 +15,6 @@
     "tier": "lead",
     "score": 10,
     "isNew": false
-  },
-  {
-    "id": "846bbc9c8d7f7c95",
-    "source": "arbeitnow",
-    "title": "Quality Platform Lead",
-    "company": "Vio",
-    "location": "Remote",
-    "remote": true,
-    "url": "https://www.arbeitnow.nl/jobs/companies/vio/remote-quality-platform-lead-439167",
-    "tags": [
-      "Engineering & Technology",
-      "Full Time"
-    ],
-    "postedAt": "2026-12-04T06:40:09.000Z",
-    "tier": "lead",
-    "score": 10,
-    "repostCount": 3,
-    "isNew": false
-  },
-  {
-    "id": "355b0061e07e51e1",
-    "source": "recruitee",
-    "vendor": "recruitee",
-    "title": "QA Automation Manager",
-    "company": "DeepHealth",
-    "location": "Amsterdam / Rotterdam, Noord-Holland, Netherlands",
-    "remote": false,
-    "url": "https://deephealth.recruitee.com/o/qa-automation-manager",
-    "tags": [
-      "R&D",
-      "fulltime_permanent",
-      "internet"
-    ],
-    "postedAt": "2026-11-18T21:22:56.000Z",
-    "tier": "lead",
-    "score": 10,
-    "isNew": true
   },
   {
     "id": "1e02facb06d98775",
@@ -93,18 +37,20 @@
     "isNew": false
   },
   {
-    "id": "8dceb3c6672e447d",
-    "source": "greenhouse",
-    "vendor": "greenhouse",
-    "title": "Engineering Manager, Rewards",
-    "company": "MetaMask",
-    "location": "EMEA - Remote, UNITED STATES - Remote",
+    "id": "8eab12db728fb25f",
+    "source": "arbeitnow",
+    "title": "Data Engineering Manager",
+    "company": "All Your BI",
+    "location": "Remote job",
     "remote": true,
-    "url": "https://job-boards.greenhouse.io/consensys/jobs/8440271",
+    "url": "https://www.arbeitnow.nl/jobs/companies/all-your-bi/remote-data-engineering-manager-rotterdam-130261",
     "tags": [
-      "Product"
+      "Delivery",
+      "Remote",
+      "Mid",
+      "fulltime permanent"
     ],
-    "postedAt": "2026-12-08T14:22:48-05:00",
+    "postedAt": "2026-12-09T15:31:26.000Z",
     "tier": "adjacent",
     "score": 5,
     "isNew": true
@@ -121,10 +67,44 @@
     "tags": [
       "Development"
     ],
-    "postedAt": "2026-12-08T07:04:12-05:00",
+    "postedAt": "2026-12-09T09:02:07-05:00",
     "tier": "adjacent",
     "score": 5,
     "repostCount": 4,
+    "isNew": false
+  },
+  {
+    "id": "31459c53130a4e1a",
+    "source": "greenhouse",
+    "vendor": "greenhouse",
+    "title": "Product Operations Manager ",
+    "company": "Backbase",
+    "location": "Amsterdam",
+    "remote": false,
+    "url": "https://job-boards.greenhouse.io/workatbackbase/jobs/8418384",
+    "tags": [
+      "Agentic Platform "
+    ],
+    "postedAt": "2026-12-09T07:50:17-05:00",
+    "tier": "adjacent",
+    "score": 5,
+    "isNew": true
+  },
+  {
+    "id": "8dceb3c6672e447d",
+    "source": "greenhouse",
+    "vendor": "greenhouse",
+    "title": "Engineering Manager, Rewards",
+    "company": "MetaMask",
+    "location": "EMEA - Remote, UNITED STATES - Remote",
+    "remote": true,
+    "url": "https://job-boards.greenhouse.io/consensys/jobs/8440271",
+    "tags": [
+      "Product"
+    ],
+    "postedAt": "2026-12-08T14:22:48-05:00",
+    "tier": "adjacent",
+    "score": 5,
     "isNew": false
   },
   {
@@ -162,24 +142,6 @@
     "isNew": false
   },
   {
-    "id": "b7a9bdf29c7c6b19",
-    "source": "lever",
-    "vendor": "lever",
-    "title": "QA Manager (Hands-on Test Automation)",
-    "company": "Jobgether",
-    "location": "Netherlands",
-    "remote": true,
-    "url": "https://jobs.lever.co/jobgether/095c067d-7d1b-435d-a775-65942234458a",
-    "tags": [
-      "IT",
-      "Full-time"
-    ],
-    "postedAt": "2026-12-02T11:47:54.550Z",
-    "tier": "lead",
-    "score": 5,
-    "isNew": false
-  },
-  {
     "id": "78e1b0e60182e554",
     "source": "greenhouse",
     "vendor": "greenhouse",
@@ -194,7 +156,7 @@
     "postedAt": "2026-11-23T11:30:54-05:00",
     "tier": "adjacent",
     "score": 5,
-    "repostCount": 2,
+    "repostCount": 3,
     "isNew": false
   },
   {
@@ -287,11 +249,48 @@
       "Data and AI"
     ],
     "postedAt": "2026-11-17T08:22:27-05:00",
-    "otherLocations": 1,
+    "otherLocations": 2,
     "tier": "adjacent",
     "score": 5,
     "repostCount": 4,
     "isNew": false
+  },
+  {
+    "id": "a1133f377eb69a86",
+    "source": "lever",
+    "vendor": "lever",
+    "title": "[Contractor] Software Engineering Manager",
+    "company": "Jobgether",
+    "location": "Netherlands",
+    "remote": true,
+    "url": "https://jobs.lever.co/jobgether/ef8a447b-26bd-4a1d-aee9-dd7db5a6fe14",
+    "tags": [
+      "IT",
+      "Contract"
+    ],
+    "postedAt": "2026-12-09T08:36:39.337Z",
+    "tier": "adjacent",
+    "score": 2.5,
+    "isNew": true
+  },
+  {
+    "id": "2b3d64ee402492c9",
+    "source": "lever",
+    "vendor": "lever",
+    "title": "Engineering Manager",
+    "company": "Jobgether",
+    "location": "Netherlands",
+    "remote": true,
+    "url": "https://jobs.lever.co/jobgether/76b69de9-e82e-4eb9-a259-18af45457b73",
+    "tags": [
+      "IT",
+      "Full-time"
+    ],
+    "postedAt": "2026-12-09T07:46:54.308Z",
+    "tier": "adjacent",
+    "score": 2.5,
+    "repostCount": 3,
+    "isNew": true
   },
   {
     "id": "3541b5d541e0284f",
@@ -310,62 +309,23 @@
     "tier": "adjacent",
     "score": 2.5,
     "repostCount": 2,
+    "isNew": false
+  },
+  {
+    "id": "93ee0687530d0d71",
+    "source": "arbeitnow",
+    "title": "Ecommerce Automation Engineer",
+    "company": "Suitsupply",
+    "location": "Amsterdam",
+    "remote": false,
+    "url": "https://www.arbeitnow.nl/jobs/companies/suitsupply/ecommerce-automation-engineer-amsterdam-382395",
+    "tags": [
+      "E-Commerce"
+    ],
+    "postedAt": "2026-12-09T18:55:24.000Z",
+    "tier": "ic",
+    "score": 1,
     "isNew": true
-  },
-  {
-    "id": "6e75b7d32e2daba4",
-    "source": "adzuna",
-    "title": "AI Quality Engineering Architect (Agentic QA)",
-    "company": "Cognizant",
-    "location": "Nederland",
-    "remote": false,
-    "url": "https://www.adzuna.nl/details/5990724359?utm_medium=api&utm_source=9b7a3075",
-    "currency": "EUR",
-    "tags": [
-      "Unknown"
-    ],
-    "postedAt": "2026-12-05T08:11:30Z",
-    "tier": "ic",
-    "score": 1,
-    "isNew": false
-  },
-  {
-    "id": "e56ab95e7958cb55",
-    "source": "arbeitnow",
-    "title": "Software Test Engineer",
-    "company": "Optics11",
-    "location": "Amsterdam, Noord-Holland, Netherlands",
-    "remote": false,
-    "url": "https://www.arbeitnow.nl/jobs/companies/optics11/software-test-engineer-amsterdam-269154",
-    "tags": [
-      "R&D",
-      "Mid",
-      "fulltime permanent"
-    ],
-    "postedAt": "2026-12-04T06:31:12.000Z",
-    "tier": "ic",
-    "score": 1,
-    "repostCount": 6,
-    "isNew": false
-  },
-  {
-    "id": "62e5401bcb73c650",
-    "source": "arbeitnow",
-    "title": "Senior Embedded Software Test Engineer",
-    "company": "Optics11",
-    "location": "Amsterdam, Noord-Holland, Netherlands",
-    "remote": false,
-    "url": "https://www.arbeitnow.nl/jobs/companies/optics11/senior-embedded-software-test-engineer-amsterdam-367324",
-    "tags": [
-      "R&D",
-      "Mid",
-      "fulltime permanent"
-    ],
-    "postedAt": "2026-12-04T06:31:12.000Z",
-    "tier": "ic",
-    "score": 1,
-    "repostCount": 3,
-    "isNew": false
   },
   {
     "id": "a98e586173c9a2d6",
@@ -384,6 +344,7 @@
     "postedAt": "2026-12-04T02:56:52.945+00:00",
     "tier": "ic",
     "score": 1,
+    "repostCount": 2,
     "isNew": false
   },
   {
@@ -428,26 +389,6 @@
     "isNew": false
   },
   {
-    "id": "4ee2bd8735d92409",
-    "source": "adzuna",
-    "title": "Quality Assurance Automation Engineer",
-    "company": "Fairphone",
-    "location": "Noord west, Amsterdam",
-    "remote": false,
-    "url": "https://www.adzuna.nl/details/5981991265?utm_medium=api&utm_source=9b7a3075",
-    "salaryMin": 3000,
-    "salaryMax": 3000,
-    "currency": "EUR",
-    "tags": [
-      "Unknown"
-    ],
-    "postedAt": "2026-11-28T18:28:22Z",
-    "tier": "ic",
-    "score": 1,
-    "repostCount": 3,
-    "isNew": false
-  },
-  {
     "id": "093e98525d2c4442",
     "source": "lever",
     "vendor": "lever",
@@ -466,6 +407,7 @@
     "postedAt": "2026-11-26T13:27:26.838Z",
     "tier": "ic",
     "score": 1,
+    "repostCount": 2,
     "isNew": false
   },
   {
@@ -504,6 +446,7 @@
     "postedAt": "2026-11-25T09:11:07.665Z",
     "tier": "ic",
     "score": 1,
+    "repostCount": 2,
     "isNew": false
   },
   {
@@ -523,7 +466,7 @@
     "postedAt": "2026-11-18T09:06:17.478Z",
     "tier": "ic",
     "score": 1,
-    "repostCount": 2,
+    "repostCount": 3,
     "isNew": false
   },
   {
@@ -581,24 +524,6 @@
       "internet"
     ],
     "postedAt": "2026-11-11T19:02:01.000Z",
-    "tier": "ic",
-    "score": 1,
-    "repostCount": 2,
-    "isNew": false
-  },
-  {
-    "id": "6638627b59cbeb61",
-    "source": "adzuna",
-    "title": "Quality Engineering Architect [Financial Services]",
-    "company": "CGI",
-    "location": "Nederland",
-    "remote": false,
-    "url": "https://www.adzuna.nl/details/5960551017?utm_medium=api&utm_source=9b7a3075",
-    "currency": "EUR",
-    "tags": [
-      "Accounting en Financiële vacatures"
-    ],
-    "postedAt": "2026-11-10T18:08:02Z",
     "tier": "ic",
     "score": 1,
     "repostCount": 2,
