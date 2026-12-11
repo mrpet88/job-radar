@@ -1,5 +1,41 @@
 [
   {
+    "id": "8c92b3858bb6ad70",
+    "source": "adzuna",
+    "title": "Software Quality Lead - FX Engineering",
+    "company": "ABN AMRO International Services B.V.",
+    "location": "Amstelveen, Noord-Holland",
+    "remote": false,
+    "url": "https://www.adzuna.nl/details/5998195605?utm_medium=api&utm_source=9b7a3075",
+    "currency": "EUR",
+    "tags": [
+      "Unknown"
+    ],
+    "postedAt": "2026-12-10T18:19:36Z",
+    "tier": "lead",
+    "score": 10,
+    "isNew": true
+  },
+  {
+    "id": "61c0c275d3538a72",
+    "source": "adzuna",
+    "title": "Test Lead",
+    "company": "NN Group",
+    "location": "Nederland",
+    "remote": false,
+    "url": "https://www.adzuna.nl/details/5994838193?utm_medium=api&utm_source=9b7a3075",
+    "salaryMin": 324,
+    "salaryMax": 324,
+    "currency": "EUR",
+    "tags": [
+      "Unknown"
+    ],
+    "postedAt": "2026-12-08T18:24:59Z",
+    "tier": "lead",
+    "score": 10,
+    "isNew": true
+  },
+  {
     "id": "f5c1cdd232994ee9",
     "source": "greenhouse",
     "vendor": "greenhouse",
@@ -37,6 +73,59 @@
     "isNew": false
   },
   {
+    "id": "4512f5e62dfe776e",
+    "source": "arbeitnow",
+    "title": "Engineering Manager, Switchboard",
+    "company": "gitlab",
+    "location": "Remote",
+    "remote": true,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-engineering-manager-switchboard-161742",
+    "tags": [
+      "Platforms Engineering"
+    ],
+    "postedAt": "2026-12-10T18:55:22.000Z",
+    "tier": "adjacent",
+    "score": 5,
+    "repostCount": 3,
+    "isNew": true
+  },
+  {
+    "id": "ef3c428016f8e648",
+    "source": "jobicy",
+    "title": "Engineering Manager, Rewards",
+    "company": "Consensys",
+    "location": "EMEA,  USA",
+    "remote": true,
+    "url": "https://jobicy.com/jobs/168393-engineering-manager-rewards",
+    "currency": "USD",
+    "tags": [
+      "Software Engineering",
+      "Full-Time",
+      "Senior"
+    ],
+    "postedAt": "2026-12-10T16:00:21+00:00",
+    "tier": "adjacent",
+    "score": 5,
+    "isNew": true
+  },
+  {
+    "id": "8dceb3c6672e447d",
+    "source": "greenhouse",
+    "vendor": "greenhouse",
+    "title": "Engineering Manager, Rewards",
+    "company": "MetaMask",
+    "location": "EMEA - Remote, UNITED STATES - Remote",
+    "remote": true,
+    "url": "https://job-boards.greenhouse.io/consensys/jobs/8440271",
+    "tags": [
+      "Product"
+    ],
+    "postedAt": "2026-12-10T04:58:38-05:00",
+    "tier": "adjacent",
+    "score": 5,
+    "isNew": false
+  },
+  {
     "id": "8eab12db728fb25f",
     "source": "arbeitnow",
     "title": "Data Engineering Manager",
@@ -53,7 +142,7 @@
     "postedAt": "2026-12-09T15:31:26.000Z",
     "tier": "adjacent",
     "score": 5,
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "42b0a7a89f98afc7",
@@ -88,40 +177,6 @@
     "postedAt": "2026-12-09T07:50:17-05:00",
     "tier": "adjacent",
     "score": 5,
-    "isNew": true
-  },
-  {
-    "id": "8dceb3c6672e447d",
-    "source": "greenhouse",
-    "vendor": "greenhouse",
-    "title": "Engineering Manager, Rewards",
-    "company": "MetaMask",
-    "location": "EMEA - Remote, UNITED STATES - Remote",
-    "remote": true,
-    "url": "https://job-boards.greenhouse.io/consensys/jobs/8440271",
-    "tags": [
-      "Product"
-    ],
-    "postedAt": "2026-12-08T14:22:48-05:00",
-    "tier": "adjacent",
-    "score": 5,
-    "isNew": false
-  },
-  {
-    "id": "4d6224d476f0b4f7",
-    "source": "arbeitnow",
-    "title": "Engineering Manager",
-    "company": "housinganywhere",
-    "location": "Rotterdam",
-    "remote": false,
-    "url": "https://www.arbeitnow.nl/jobs/companies/housinganywhere/engineering-manager-rotterdam-369818",
-    "tags": [
-      "Engineering"
-    ],
-    "postedAt": "2026-12-05T00:55:22.000Z",
-    "tier": "adjacent",
-    "score": 5,
-    "repostCount": 2,
     "isNew": false
   },
   {
@@ -139,24 +194,6 @@
     "postedAt": "2026-12-04T04:21:30-05:00",
     "tier": "adjacent",
     "score": 5,
-    "isNew": false
-  },
-  {
-    "id": "78e1b0e60182e554",
-    "source": "greenhouse",
-    "vendor": "greenhouse",
-    "title": "Engineering Manager, Ads Product Catalogs",
-    "company": "Reddit",
-    "location": "Remote - The Netherlands",
-    "remote": true,
-    "url": "https://job-boards.greenhouse.io/reddit/jobs/8330469",
-    "tags": [
-      "Ads Product & Engineering"
-    ],
-    "postedAt": "2026-11-23T11:30:54-05:00",
-    "tier": "adjacent",
-    "score": 5,
-    "repostCount": 3,
     "isNew": false
   },
   {
@@ -271,7 +308,7 @@
     "postedAt": "2026-12-09T08:36:39.337Z",
     "tier": "adjacent",
     "score": 2.5,
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "2b3d64ee402492c9",
@@ -287,10 +324,11 @@
       "Full-time"
     ],
     "postedAt": "2026-12-09T07:46:54.308Z",
+    "otherLocations": 1,
     "tier": "adjacent",
     "score": 2.5,
     "repostCount": 3,
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "3541b5d541e0284f",
@@ -312,17 +350,56 @@
     "isNew": false
   },
   {
-    "id": "93ee0687530d0d71",
-    "source": "arbeitnow",
+    "id": "e80c9aa4f9eacd56",
+    "source": "greenhouse",
+    "vendor": "greenhouse",
     "title": "Ecommerce Automation Engineer",
     "company": "Suitsupply",
-    "location": "Amsterdam",
+    "location": "Amsterdam, Noord-Holland, The Netherlands",
     "remote": false,
-    "url": "https://www.arbeitnow.nl/jobs/companies/suitsupply/ecommerce-automation-engineer-amsterdam-382395",
+    "url": "https://careersatsuitsupply.com/en-us/vacancies/8441490?gh_jid=8441490",
     "tags": [
       "E-Commerce"
     ],
-    "postedAt": "2026-12-09T18:55:24.000Z",
+    "postedAt": "2026-12-09T09:36:13-05:00",
+    "otherLocations": 1,
+    "tier": "ic",
+    "score": 1,
+    "isNew": true
+  },
+  {
+    "id": "67fc6beb1ea85662",
+    "source": "ashby",
+    "vendor": "ashby",
+    "title": "Senior Quality Engineer",
+    "company": "Gridunity",
+    "location": "Remote",
+    "remote": true,
+    "url": "https://jobs.ashbyhq.com/gridunity/f6426d1e-dc65-499b-a03e-c04a6aaaca7d",
+    "tags": [
+      "Engineering",
+      "Engineering",
+      "FullTime",
+      "$105K – $145.5K • Offers Bonus • Multiple Ranges"
+    ],
+    "postedAt": "2026-12-07T23:06:37.948+00:00",
+    "tier": "ic",
+    "score": 1,
+    "isNew": true
+  },
+  {
+    "id": "6e75b7d32e2daba4",
+    "source": "adzuna",
+    "title": "AI Quality Engineering Architect (Agentic QA)",
+    "company": "Cognizant",
+    "location": "Nederland",
+    "remote": false,
+    "url": "https://www.adzuna.nl/details/5990724359?utm_medium=api&utm_source=9b7a3075",
+    "currency": "EUR",
+    "tags": [
+      "Unknown"
+    ],
+    "postedAt": "2026-12-05T08:11:30Z",
     "tier": "ic",
     "score": 1,
     "isNew": true
@@ -364,7 +441,7 @@
     "postedAt": "2026-12-02T15:34:25.652+00:00",
     "tier": "ic",
     "score": 1,
-    "repostCount": 5,
+    "repostCount": 6,
     "isNew": false
   },
   {
@@ -387,6 +464,26 @@
     "score": 1,
     "repostCount": 2,
     "isNew": false
+  },
+  {
+    "id": "4ee2bd8735d92409",
+    "source": "adzuna",
+    "title": "Quality Assurance Automation Engineer",
+    "company": "Fairphone",
+    "location": "Noord west, Amsterdam",
+    "remote": false,
+    "url": "https://www.adzuna.nl/details/5981991265?utm_medium=api&utm_source=9b7a3075",
+    "salaryMin": 3000,
+    "salaryMax": 3000,
+    "currency": "EUR",
+    "tags": [
+      "Unknown"
+    ],
+    "postedAt": "2026-11-28T18:28:22Z",
+    "tier": "ic",
+    "score": 1,
+    "repostCount": 3,
+    "isNew": true
   },
   {
     "id": "093e98525d2c4442",
@@ -427,6 +524,7 @@
     "postedAt": "2026-11-26T12:51:11.763Z",
     "tier": "ic",
     "score": 1,
+    "repostCount": 2,
     "isNew": false
   },
   {
@@ -530,21 +628,17 @@
     "isNew": false
   },
   {
-    "id": "2b6ac38eee923a49",
-    "source": "greenhouse",
-    "vendor": "greenhouse",
-    "title": "Senior QA Data Engineer",
-    "company": "Gradient AI",
+    "id": "e7603eb5f4fdaa48",
+    "source": "workday",
+    "vendor": "workday",
+    "title": "Senior Quality Assurance Engineer",
+    "company": "Recar",
     "location": "Remote",
     "remote": true,
-    "url": "https://job-boards.greenhouse.io/gradientai/jobs/8038980003",
-    "tags": [
-      "Tech & Development"
-    ],
-    "postedAt": "2026-11-10T15:48:15-05:00",
+    "url": "https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Remote/Senior-Quality-Assurance-Engineer_JR101417",
+    "tags": [],
     "tier": "ic",
     "score": 1,
-    "repostCount": 4,
-    "isNew": false
+    "isNew": true
   }
 ]
