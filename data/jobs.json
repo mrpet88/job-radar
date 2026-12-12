@@ -14,7 +14,7 @@
     "postedAt": "2026-12-10T18:19:36Z",
     "tier": "lead",
     "score": 10,
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "61c0c275d3538a72",
@@ -33,7 +33,7 @@
     "postedAt": "2026-12-08T18:24:59Z",
     "tier": "lead",
     "score": 10,
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "f5c1cdd232994ee9",
@@ -53,59 +53,22 @@
     "isNew": false
   },
   {
-    "id": "1e02facb06d98775",
+    "id": "355b0061e07e51e1",
     "source": "recruitee",
     "vendor": "recruitee",
-    "title": "Lead Quality Engineer (Test Automation & Transformation)",
-    "company": "8 West Consulting",
-    "location": "Remote job",
-    "remote": true,
-    "url": "https://8westconsulting.recruitee.com/o/lead-quality-engineer-test-automation-transformation",
+    "title": "QA Automation Manager",
+    "company": "DeepHealth",
+    "location": "Amsterdam / Rotterdam, Noord-Holland, Netherlands",
+    "remote": false,
+    "url": "https://deephealth.recruitee.com/o/qa-automation-manager",
     "tags": [
-      "eCommerce",
-      "contract",
+      "R&D",
+      "fulltime_permanent",
       "internet"
     ],
-    "postedAt": "2026-11-11T18:48:35.000Z",
+    "postedAt": "2026-11-18T21:22:56.000Z",
     "tier": "lead",
     "score": 10,
-    "repostCount": 2,
-    "isNew": false
-  },
-  {
-    "id": "4512f5e62dfe776e",
-    "source": "arbeitnow",
-    "title": "Engineering Manager, Switchboard",
-    "company": "gitlab",
-    "location": "Remote",
-    "remote": true,
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-engineering-manager-switchboard-161742",
-    "tags": [
-      "Platforms Engineering"
-    ],
-    "postedAt": "2026-12-10T18:55:22.000Z",
-    "tier": "adjacent",
-    "score": 5,
-    "repostCount": 3,
-    "isNew": true
-  },
-  {
-    "id": "ef3c428016f8e648",
-    "source": "jobicy",
-    "title": "Engineering Manager, Rewards",
-    "company": "Consensys",
-    "location": "EMEA,  USA",
-    "remote": true,
-    "url": "https://jobicy.com/jobs/168393-engineering-manager-rewards",
-    "currency": "USD",
-    "tags": [
-      "Software Engineering",
-      "Full-Time",
-      "Senior"
-    ],
-    "postedAt": "2026-12-10T16:00:21+00:00",
-    "tier": "adjacent",
-    "score": 5,
     "isNew": true
   },
   {
@@ -195,6 +158,24 @@
     "tier": "adjacent",
     "score": 5,
     "isNew": false
+  },
+  {
+    "id": "78e1b0e60182e554",
+    "source": "greenhouse",
+    "vendor": "greenhouse",
+    "title": "Engineering Manager, Ads Product Catalogs",
+    "company": "Reddit",
+    "location": "Remote - The Netherlands",
+    "remote": true,
+    "url": "https://job-boards.greenhouse.io/reddit/jobs/8330469",
+    "tags": [
+      "Ads Product & Engineering"
+    ],
+    "postedAt": "2026-11-23T11:30:54-05:00",
+    "tier": "adjacent",
+    "score": 5,
+    "repostCount": 3,
+    "isNew": true
   },
   {
     "id": "23845a353e0650cb",
@@ -306,6 +287,7 @@
       "Contract"
     ],
     "postedAt": "2026-12-09T08:36:39.337Z",
+    "otherLocations": 1,
     "tier": "adjacent",
     "score": 2.5,
     "isNew": false
@@ -350,6 +332,24 @@
     "isNew": false
   },
   {
+    "id": "2b6ac38eee923a49",
+    "source": "greenhouse",
+    "vendor": "greenhouse",
+    "title": "Senior QA Data Engineer",
+    "company": "Gradient AI",
+    "location": "Remote",
+    "remote": true,
+    "url": "https://job-boards.greenhouse.io/gradientai/jobs/8038980003",
+    "tags": [
+      "Tech & Development"
+    ],
+    "postedAt": "2026-12-11T14:30:53-05:00",
+    "tier": "ic",
+    "score": 1,
+    "repostCount": 4,
+    "isNew": true
+  },
+  {
     "id": "e80c9aa4f9eacd56",
     "source": "greenhouse",
     "vendor": "greenhouse",
@@ -365,7 +365,7 @@
     "otherLocations": 1,
     "tier": "ic",
     "score": 1,
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "67fc6beb1ea85662",
@@ -385,7 +385,7 @@
     "postedAt": "2026-12-07T23:06:37.948+00:00",
     "tier": "ic",
     "score": 1,
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "6e75b7d32e2daba4",
@@ -402,7 +402,7 @@
     "postedAt": "2026-12-05T08:11:30Z",
     "tier": "ic",
     "score": 1,
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "a98e586173c9a2d6",
@@ -482,8 +482,8 @@
     "postedAt": "2026-11-28T18:28:22Z",
     "tier": "ic",
     "score": 1,
-    "repostCount": 3,
-    "isNew": true
+    "repostCount": 4,
+    "isNew": false
   },
   {
     "id": "093e98525d2c4442",
@@ -608,26 +608,6 @@
     "isNew": false
   },
   {
-    "id": "e36e5b0f6dd6e051",
-    "source": "recruitee",
-    "vendor": "recruitee",
-    "title": "Senior Quality Engineer (Test Automation & Transformation)",
-    "company": "8 West Consulting",
-    "location": "Remote job",
-    "remote": true,
-    "url": "https://8westconsulting.recruitee.com/o/senior-quality-engineer-test-automation-transformation",
-    "tags": [
-      "eCommerce",
-      "contract",
-      "internet"
-    ],
-    "postedAt": "2026-11-11T19:02:01.000Z",
-    "tier": "ic",
-    "score": 1,
-    "repostCount": 2,
-    "isNew": false
-  },
-  {
     "id": "e7603eb5f4fdaa48",
     "source": "workday",
     "vendor": "workday",
@@ -639,6 +619,6 @@
     "tags": [],
     "tier": "ic",
     "score": 1,
-    "isNew": true
+    "isNew": false
   }
 ]
