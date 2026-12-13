@@ -56,9 +56,6 @@
   "associate director of qa computer systems::jobgether": [
     "2026-09-21"
   ],
-  "associate ii product operations::kraken.com": [
-    "2026-09-14"
-  ],
   "ato automation engineer::skyepoint decisions": [
     "2026-09-23"
   ],
@@ -68,6 +65,9 @@
   ],
   "automation engineer advanced manufacturing::wabtec": [
     "2026-09-22"
+  ],
+  "automation engineer billing platform::lemonade": [
+    "2026-12-13"
   ],
   "automation engineer::jobgether": [
     "2026-10-02"
@@ -185,9 +185,6 @@
     "2026-10-19",
     "2026-11-13"
   ],
-  "data quality engineer::wellnecity": [
-    "2026-09-14"
-  ],
   "dce design construction program manager::flexential corp.": [
     "2026-09-19"
   ],
@@ -196,6 +193,9 @@
   ],
   "dedicated support engineering lead::openai": [
     "2026-09-18"
+  ],
+  "delivery manager quality engineering::resillion": [
+    "2026-12-13"
   ],
   "deployed engineering manager northern europe dach::langchain": [
     "2026-11-11"
@@ -216,9 +216,6 @@
   ],
   "digital automation engineer rocks team us locations::globalhr": [
     "2026-09-17"
-  ],
-  "digital control systems engineering manager::gevernova": [
-    "2026-09-14"
   ],
   "digital product manager::jobgether": [
     "2026-09-24"
@@ -378,12 +375,6 @@
   "engineering manager data platform::canonical": [
     "2026-09-23"
   ],
-  "engineering manager data::xero": [
-    "2026-09-14"
-  ],
-  "engineering manager database::auctane": [
-    "2026-09-14"
-  ],
   "engineering manager dedicated integrations::gitlab": [
     "2026-09-21"
   ],
@@ -425,9 +416,6 @@
   ],
   "engineering manager foundations enablement::jobgether": [
     "2026-10-01"
-  ],
-  "engineering manager frontend consumer::kraken.com": [
-    "2026-09-14"
   ],
   "engineering manager frontend krak::kraken.com": [
     "2026-09-19"
@@ -553,7 +541,6 @@
     "2026-09-24"
   ],
   "engineering manager revenue management azure::doit": [
-    "2026-09-14",
     "2026-09-28"
   ],
   "engineering manager rewards::consensys": [
@@ -586,9 +573,6 @@
   ],
   "engineering manager sscs supply chain::gitlab": [
     "2026-10-30"
-  ],
-  "engineering manager subscriptions::strava": [
-    "2026-09-14"
   ],
   "engineering manager switchboard::gitlab": [
     "2026-09-19",
@@ -647,7 +631,8 @@
     "2026-11-01"
   ],
   "engineering manager::greenflux": [
-    "2026-10-23"
+    "2026-10-23",
+    "2026-12-13"
   ],
   "engineering manager::group1001wd": [
     "2026-09-19"
@@ -861,6 +846,9 @@
   "hands on engineering manager infrastructure::miaplaza": [
     "2026-11-09"
   ],
+  "hands on test automation lead healthcare platforms::deephealth": [
+    "2026-12-13"
+  ],
   "hcm test automation quality engineer::jobgether": [
     "2026-09-15"
   ],
@@ -916,9 +904,6 @@
   "join our non engineering talent network::trust wallet": [
     "2026-11-25"
   ],
-  "key account manager::smiths group": [
-    "2026-09-14"
-  ],
   "lead consultant project manager quality cloud::veeva": [
     "2026-09-23"
   ],
@@ -937,9 +922,6 @@
   ],
   "lead global quality regulatory intelligence::lonza": [
     "2026-09-16"
-  ],
-  "lead growth product manager::maximustribe": [
-    "2026-09-14"
   ],
   "lead healthcare coding quality auditor::sutherland": [
     "2026-09-24"
@@ -1081,9 +1063,6 @@
   "manager or senior manager product design admin and enterprise platform::harvey": [
     "2026-09-23"
   ],
-  "manager or senior manager product design platform::harvey": [
-    "2026-09-14"
-  ],
   "manager ota vehicle engineering::rivianvw.tech": [
     "2026-09-21"
   ],
@@ -1140,7 +1119,6 @@
     "2026-11-21"
   ],
   "manual qa engineer::playson": [
-    "2026-09-14",
     "2026-10-09",
     "2026-10-23",
     "2026-11-06",
@@ -1276,9 +1254,6 @@
   "principal product manager enterprise admin experience::alphasense": [
     "2026-09-19"
   ],
-  "principal product manager industrial ai aerospace and defense::ifs": [
-    "2026-09-14"
-  ],
   "principal product manager security and identity platform::alphasense": [
     "2026-09-15"
   ],
@@ -1308,9 +1283,6 @@
   ],
   "principal technical program manager toast iq::toast": [
     "2026-09-17"
-  ],
-  "product design manager::sitemate": [
-    "2026-09-14"
   ],
   "product manager agent platform::siena": [
     "2026-11-08"
@@ -1350,9 +1322,6 @@
   ],
   "product manager service::syntegon": [
     "2026-09-22"
-  ],
-  "product manager::caseware": [
-    "2026-09-14"
   ],
   "product manager::platform.sh": [
     "2026-09-21"
@@ -1438,7 +1407,6 @@
     "2026-11-11"
   ],
   "qa automation engineer::novacard": [
-    "2026-09-14",
     "2026-09-28"
   ],
   "qa automation engineer::pavago": [
@@ -1451,7 +1419,8 @@
     "2026-09-18"
   ],
   "qa automation manager::deephealth": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-12-13"
   ],
   "qa automation pipeline engineer::aquablu b.v": [
     "2026-11-16",
@@ -1506,14 +1475,17 @@
   "qa engineer::jobgether": [
     "2026-09-24"
   ],
-  "qa engineer::quindar": [
-    "2026-09-14"
+  "qa engineer::nice": [
+    "2026-12-13"
   ],
   "qa engineer::remotejobsone": [
     "2026-09-28"
   ],
   "qa engineer::s4d": [
     "2026-12-03"
+  ],
+  "qa engineer::scor group": [
+    "2026-12-13"
   ],
   "qa engineer::splitmetrics": [
     "2026-10-20",
@@ -1526,8 +1498,8 @@
     "2026-11-06",
     "2026-11-27"
   ],
-  "qa integration engineer::master-works": [
-    "2026-09-14"
+  "qa lead lending quality test strategy::akkuro": [
+    "2026-12-13"
   ],
   "qa lead space engineers franchise::kswh": [
     "2026-12-04"
@@ -1572,7 +1544,6 @@
     "2026-09-20"
   ],
   "quality assurance automation engineer::fairphone": [
-    "2026-09-14",
     "2026-10-02",
     "2026-11-28",
     "2026-12-12"
@@ -1594,9 +1565,6 @@
   ],
   "quality assurance engineer::airalo": [
     "2026-09-17"
-  ],
-  "quality assurance engineer::caseware": [
-    "2026-09-14"
   ],
   "quality assurance engineer::insulet": [
     "2026-12-06"
@@ -1727,9 +1695,6 @@
   "security compliance manager us based::collectlyinc": [
     "2026-09-17"
   ],
-  "security engineering manager cybersecurity iam::crowdstrike": [
-    "2026-09-14"
-  ],
   "security engineering manager::jobgether": [
     "2026-09-18"
   ],
@@ -1825,9 +1790,6 @@
   ],
   "senior engineering manager alan clinic::alan": [
     "2026-09-15"
-  ],
-  "senior engineering manager community engagement::strava": [
-    "2026-09-14"
   ],
   "senior engineering manager core::channable": [
     "2026-10-24"
@@ -2183,6 +2145,9 @@
     "2026-10-23",
     "2026-11-06"
   ],
+  "senior qa automation engineer gui api testing::european dynamics": [
+    "2026-12-13"
+  ],
   "senior qa automation engineer::codest ltd. company no. 12590542, vat number: gb363431020": [
     "2026-09-18",
     "2026-10-02",
@@ -2229,9 +2194,6 @@
   "senior qa engineer::lemon.io": [
     "2026-09-25"
   ],
-  "senior qa engineer::novacard": [
-    "2026-09-14"
-  ],
   "senior qa engineer::sporty group": [
     "2026-09-19",
     "2026-10-20",
@@ -2263,6 +2225,12 @@
   "senior qa test engineer 12 weeks::ubiminds": [
     "2026-09-25",
     "2026-10-09"
+  ],
+  "senior quality assurance engineer::bux": [
+    "2026-12-13"
+  ],
+  "senior quality assurance engineer::fancom": [
+    "2026-12-13"
   ],
   "senior quality assurance engineer::jobgether": [
     "2026-09-15"
@@ -2306,6 +2274,9 @@
   ],
   "senior sdet data us::quanata": [
     "2026-09-22"
+  ],
+  "senior sdet engineer build scalable test automation::dropbox, inc.": [
+    "2026-12-13"
   ],
   "senior security qa lead 12 weeks::ubiminds": [
     "2026-09-25"
@@ -2435,6 +2406,9 @@
     "2026-10-16",
     "2026-10-30"
   ],
+  "senior test automation engineer::ndus3": [
+    "2026-12-13"
+  ],
   "senior test automation engineer::sigma software": [
     "2026-09-24"
   ],
@@ -2492,11 +2466,23 @@
   "software development engineer in test with a performance focus::cayuse": [
     "2026-09-16"
   ],
+  "software development engineer in test::dropbox, inc.": [
+    "2026-12-13"
+  ],
+  "software development engineer in test::forescout": [
+    "2026-12-13"
+  ],
   "software development engineer in test::jobgether": [
     "2026-11-13"
   ],
   "software development engineer in test::payter b.v.": [
     "2026-09-23"
+  ],
+  "software development engineer in test::topic embedded systems": [
+    "2026-12-13"
+  ],
+  "software development engineer in test::werkenbijtopic": [
+    "2026-12-13"
   ],
   "software development manager platform engineering::autodesk": [
     "2026-09-24"
@@ -2588,6 +2574,9 @@
     "2026-10-03",
     "2026-10-17"
   ],
+  "software test engineer::alten": [
+    "2026-12-13"
+  ],
   "software test engineer::deepgram": [
     "2026-09-24"
   ],
@@ -2596,7 +2585,11 @@
     "2026-10-13",
     "2026-10-27",
     "2026-11-10",
-    "2026-11-25"
+    "2026-11-25",
+    "2026-12-13"
+  ],
+  "software test engineer::optics11 life": [
+    "2026-12-13"
   ],
   "software test engineer::pivoton": [
     "2026-11-06"
@@ -2912,6 +2905,9 @@
   ],
   "telecoms qa director::netcracker": [
     "2026-10-03"
+  ],
+  "telecoms qa director::netcracker technology": [
+    "2026-12-13"
   ],
   "test automation data engineer::abn amro international services b.v.": [
     "2026-11-15"
