@@ -1,106 +1,17 @@
 [
   {
-    "id": "5f2610c273107f5f",
+    "id": "e3da83b5cae3cac3",
     "source": "adzuna",
-    "title": "Quality Platform Lead",
-    "company": "VIO",
+    "title": "Senior QA Lead — IoT Automation & Playwright",
+    "company": "Fancom",
     "location": "Nederland",
     "remote": false,
-    "url": "https://www.adzuna.nl/land/ad/6001782385?se=5GS7DpT28RGNWIgWsrgiBg&utm_medium=api&utm_source=9b7a3075&v=522F253F6339D96BF76F209BD9A0E8643C0F9A75",
+    "url": "https://www.adzuna.nl/land/ad/5997420458?se=Dsg-1lv38RG8CpFds0HJiQ&utm_medium=api&utm_source=9b7a3075&v=6D922A5617403361ECD7D5423AAA66005BD9CB8F",
     "currency": "EUR",
     "tags": [
       "Unknown"
     ],
-    "postedAt": "2026-12-13T00:29:42Z",
-    "tier": "lead",
-    "score": 10,
-    "repostCount": 3,
-    "isNew": true
-  },
-  {
-    "id": "7fcf790dd957e210",
-    "source": "adzuna",
-    "title": "Hands-On Test Automation Lead, Healthcare Platforms",
-    "company": "DeepHealth",
-    "location": "Nederland",
-    "remote": false,
-    "url": "https://www.adzuna.nl/land/ad/6001710466?se=gDI9D5T28RGUvKVakxsBMA&utm_medium=api&utm_source=9b7a3075&v=CB1A6BA595A23E3935A74BA2BDE36BEB62240881",
-    "currency": "EUR",
-    "tags": [
-      "Unknown"
-    ],
-    "postedAt": "2026-12-13T00:07:24Z",
-    "tier": "lead",
-    "score": 10,
-    "isNew": true
-  },
-  {
-    "id": "d3d28a2974c5d62c",
-    "source": "adzuna",
-    "title": "Delivery Manager - Quality Engineering (Software Testing)",
-    "company": "Resillion",
-    "location": "Nederland",
-    "remote": false,
-    "url": "https://www.adzuna.nl/land/ad/6001707587?se=5GS7DpT28RGNWIgWsrgiBg&utm_medium=api&utm_source=9b7a3075&v=9409D4DF7E3CD8842E28D13EC2A534596DCC0B08",
-    "currency": "EUR",
-    "tags": [
-      "Unknown"
-    ],
-    "postedAt": "2026-12-13T00:04:06Z",
-    "tier": "lead",
-    "score": 10,
-    "isNew": true
-  },
-  {
-    "id": "cf2bd999ed24e05a",
-    "source": "adzuna",
-    "title": "Telecoms QA Director",
-    "company": "Netcracker Technology",
-    "location": "Nederland",
-    "remote": false,
-    "url": "https://www.adzuna.nl/land/ad/6001676769?se=gDI9D5T28RGUvKVakxsBMA&utm_medium=api&utm_source=9b7a3075&v=ED7B253E8D30B5DD60C506F51DE96A5C41D26ADE",
-    "currency": "EUR",
-    "tags": [
-      "Unknown"
-    ],
-    "postedAt": "2026-12-12T23:53:45Z",
-    "tier": "lead",
-    "score": 10,
-    "isNew": true
-  },
-  {
-    "id": "6e85c8a00a4a7c16",
-    "source": "adzuna",
-    "title": "QA Automation Manager",
-    "company": "DeepHealth",
-    "location": "Nederland",
-    "remote": false,
-    "url": "https://www.adzuna.nl/land/ad/5997568883?se=5GS7DpT28RGNWIgWsrgiBg&utm_medium=api&utm_source=9b7a3075&v=E183523AAED501CB5B770DD5B81BA6F52EA9FFA7",
-    "salaryMin": 80000,
-    "salaryMax": 80000,
-    "currency": "EUR",
-    "tags": [
-      "Unknown"
-    ],
-    "postedAt": "2026-12-10T12:25:32Z",
-    "tier": "lead",
-    "score": 10,
-    "repostCount": 2,
-    "isNew": true
-  },
-  {
-    "id": "c7f70fe397598252",
-    "source": "adzuna",
-    "title": "QA Lead - Lending Quality & Test Strategy",
-    "company": "Akkuro",
-    "location": "Nederland",
-    "remote": false,
-    "url": "https://www.adzuna.nl/land/ad/5997561313?se=gDI9D5T28RGUvKVakxsBMA&utm_medium=api&utm_source=9b7a3075&v=AFBB59A0B062ECB662B834BEA36F2C85C55317DA",
-    "currency": "EUR",
-    "tags": [
-      "Unknown"
-    ],
-    "postedAt": "2026-12-10T12:24:12Z",
+    "postedAt": "2026-12-10T11:49:21Z",
     "tier": "lead",
     "score": 10,
     "isNew": true
@@ -123,6 +34,44 @@
     "isNew": false
   },
   {
+    "id": "355b0061e07e51e1",
+    "source": "recruitee",
+    "vendor": "recruitee",
+    "title": "QA Automation Manager",
+    "company": "DeepHealth",
+    "location": "Amsterdam / Rotterdam, Noord-Holland, Netherlands",
+    "remote": false,
+    "url": "https://deephealth.recruitee.com/o/qa-automation-manager",
+    "tags": [
+      "R&D",
+      "fulltime_permanent",
+      "internet"
+    ],
+    "postedAt": "2026-11-18T21:22:56.000Z",
+    "tier": "lead",
+    "score": 10,
+    "repostCount": 2,
+    "isNew": true
+  },
+  {
+    "id": "42b0a7a89f98afc7",
+    "source": "greenhouse",
+    "vendor": "greenhouse",
+    "title": "Engineering Manager - Android",
+    "company": "Adyen",
+    "location": "Amsterdam",
+    "remote": false,
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8416499",
+    "tags": [
+      "Development"
+    ],
+    "postedAt": "2026-12-13T17:08:50-05:00",
+    "tier": "adjacent",
+    "score": 5,
+    "repostCount": 4,
+    "isNew": false
+  },
+  {
     "id": "31624460d8a3b474",
     "source": "arbeitnow",
     "title": "Engineering Manager",
@@ -139,7 +88,7 @@
     "tier": "adjacent",
     "score": 5,
     "repostCount": 2,
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "8dceb3c6672e447d",
@@ -156,24 +105,6 @@
     "postedAt": "2026-12-10T04:58:38-05:00",
     "tier": "adjacent",
     "score": 5,
-    "isNew": false
-  },
-  {
-    "id": "42b0a7a89f98afc7",
-    "source": "greenhouse",
-    "vendor": "greenhouse",
-    "title": "Engineering Manager - Android",
-    "company": "Adyen",
-    "location": "Amsterdam",
-    "remote": false,
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8167155",
-    "tags": [
-      "Development"
-    ],
-    "postedAt": "2026-12-09T09:02:07-05:00",
-    "tier": "adjacent",
-    "score": 5,
-    "repostCount": 4,
     "isNew": false
   },
   {
@@ -302,26 +233,7 @@
     "postedAt": "2026-11-17T14:21:39.213+00:00",
     "tier": "adjacent",
     "score": 5,
-    "repostCount": 5,
-    "isNew": false
-  },
-  {
-    "id": "36f11b657d2ae173",
-    "source": "greenhouse",
-    "vendor": "greenhouse",
-    "title": "Engineering Manager (Data Direction)",
-    "company": "JustMarkets",
-    "location": "Remote, Europe",
-    "remote": true,
-    "url": "https://job-boards.eu.greenhouse.io/justmarkets/jobs/4914586101",
-    "tags": [
-      "Data and AI"
-    ],
-    "postedAt": "2026-11-17T08:22:27-05:00",
-    "otherLocations": 2,
-    "tier": "adjacent",
-    "score": 5,
-    "repostCount": 4,
+    "repostCount": 6,
     "isNew": false
   },
   {
@@ -383,138 +295,19 @@
     "isNew": false
   },
   {
-    "id": "43562c77d25a195d",
-    "source": "adzuna",
-    "title": "Senior SDET Engineer: Build Scalable Test Automation",
-    "company": "Dropbox, Inc.",
-    "location": "Nederland",
-    "remote": false,
-    "url": "https://www.adzuna.nl/land/ad/6001812355?se=5GS7DpT28RGNWIgWsrgiBg&utm_medium=api&utm_source=9b7a3075&v=03015647413221D8C39B133C90C5A4A3337184FD",
-    "currency": "EUR",
-    "tags": [
-      "Unknown"
-    ],
-    "postedAt": "2026-12-13T00:45:55Z",
-    "tier": "ic",
-    "score": 1,
-    "isNew": true
-  },
-  {
-    "id": "4d7e0e209c7c8494",
-    "source": "adzuna",
-    "title": "Software Test Engineer",
-    "company": "Optics11",
-    "location": "Nederland",
-    "remote": false,
-    "url": "https://www.adzuna.nl/land/ad/6001807568?se=gDI9D5T28RGUvKVakxsBMA&utm_medium=api&utm_source=9b7a3075&v=CEC60B1F03553F85C99855A2E7589553DDD44072",
-    "currency": "EUR",
-    "tags": [
-      "Unknown"
-    ],
-    "postedAt": "2026-12-13T00:39:05Z",
-    "tier": "ic",
-    "score": 1,
-    "repostCount": 6,
-    "isNew": true
-  },
-  {
-    "id": "f704cebf003f4055",
-    "source": "adzuna",
-    "title": "Software Test Engineer",
-    "company": "Optics11 Life",
-    "location": "Nederland",
-    "remote": false,
-    "url": "https://www.adzuna.nl/land/ad/6001787187?se=gDI9D5T28RGUvKVakxsBMA&utm_medium=api&utm_source=9b7a3075&v=EF26BAF66EE0B8521138B08D5458356AAA288684",
-    "currency": "EUR",
-    "tags": [
-      "Unknown"
-    ],
-    "postedAt": "2026-12-13T00:31:15Z",
-    "tier": "ic",
-    "score": 1,
-    "isNew": true
-  },
-  {
-    "id": "336d50d4cab6189e",
-    "source": "adzuna",
-    "title": "Automation Engineer, Billing Platform",
-    "company": "Lemonade",
-    "location": "Nederland",
-    "remote": false,
-    "url": "https://www.adzuna.nl/land/ad/6001752147?se=gDI9D5T28RGUvKVakxsBMA&utm_medium=api&utm_source=9b7a3075&v=37175E57D66F271F934E726C4DF0C9ED338B22E5",
-    "currency": "EUR",
-    "tags": [
-      "Unknown"
-    ],
-    "postedAt": "2026-12-13T00:23:16Z",
-    "tier": "ic",
-    "score": 1,
-    "isNew": true
-  },
-  {
-    "id": "339332a6ef557af9",
-    "source": "adzuna",
-    "title": "Senior QA Automation Engineer — GUI & API Testing",
-    "company": "EUROPEAN DYNAMICS",
-    "location": "Nederland",
+    "id": "03b15c4d92c475dc",
+    "source": "greenhouse",
+    "vendor": "greenhouse",
+    "title": "QA Automation Engineer (Mobile)",
+    "company": "JustMarkets",
+    "location": "Remote",
     "remote": true,
-    "url": "https://www.adzuna.nl/land/ad/6001707944?se=gDI9D5T28RGUvKVakxsBMA&utm_medium=api&utm_source=9b7a3075&v=2FBF279B664B9B56621AA63AAA2AC7A958C4908B",
-    "currency": "EUR",
+    "url": "https://job-boards.eu.greenhouse.io/justmarkets/jobs/5039505101",
     "tags": [
-      "Unknown"
+      "Product Engineering"
     ],
-    "postedAt": "2026-12-13T00:04:16Z",
-    "tier": "ic",
-    "score": 1,
-    "isNew": true
-  },
-  {
-    "id": "af05ce1f95daf2d8",
-    "source": "adzuna",
-    "title": "Software Development Engineer in Test (SDET)",
-    "company": "Forescout",
-    "location": "Nederland",
-    "remote": false,
-    "url": "https://www.adzuna.nl/land/ad/6001665993?se=5GS7DpT28RGNWIgWsrgiBg&utm_medium=api&utm_source=9b7a3075&v=E7FED9489513A365856F779287D48B60BA85A130",
-    "currency": "EUR",
-    "tags": [
-      "Unknown"
-    ],
-    "postedAt": "2026-12-12T23:47:45Z",
-    "tier": "ic",
-    "score": 1,
-    "isNew": true
-  },
-  {
-    "id": "aca76fd7e0778ff4",
-    "source": "adzuna",
-    "title": "Software Development Engineer in Test (SDET)",
-    "company": "Werkenbijtopic",
-    "location": "Nederland",
-    "remote": false,
-    "url": "https://www.adzuna.nl/land/ad/6001623976?se=5GS7DpT28RGNWIgWsrgiBg&utm_medium=api&utm_source=9b7a3075&v=0659E7F8E59ADCD3A9952BBF8A0621F404C2EB6E",
-    "currency": "EUR",
-    "tags": [
-      "Unknown"
-    ],
-    "postedAt": "2026-12-12T23:34:41Z",
-    "tier": "ic",
-    "score": 1,
-    "isNew": true
-  },
-  {
-    "id": "38f49718dafef6a2",
-    "source": "adzuna",
-    "title": "Senior Quality Assurance Engineer (Event Streaming)",
-    "company": "BUX",
-    "location": "Nederland",
-    "remote": false,
-    "url": "https://www.adzuna.nl/land/ad/6001616350?se=gDI9D5T28RGUvKVakxsBMA&utm_medium=api&utm_source=9b7a3075&v=11231D2C8A7AEC3DEA7B96E80B1C435B595CD03F",
-    "currency": "EUR",
-    "tags": [
-      "Unknown"
-    ],
-    "postedAt": "2026-12-12T23:32:09Z",
+    "postedAt": "2026-12-13T15:10:56-05:00",
+    "otherLocations": 1,
     "tier": "ic",
     "score": 1,
     "isNew": true
@@ -538,30 +331,13 @@
     "isNew": false
   },
   {
-    "id": "38b08582316122e7",
-    "source": "adzuna",
-    "title": "Senior Quality Assurance Engineer",
-    "company": "Fancom",
-    "location": "Nederland",
-    "remote": false,
-    "url": "https://www.adzuna.nl/land/ad/5999403897?se=AoBGDpT28RGNWIgWsrgiBg&utm_medium=api&utm_source=9b7a3075&v=9938AB514F1003BF16DA3DA5BE6E74EC89093849",
-    "currency": "EUR",
-    "tags": [
-      "Unknown"
-    ],
-    "postedAt": "2026-12-11T11:48:09Z",
-    "tier": "ic",
-    "score": 1,
-    "isNew": true
-  },
-  {
     "id": "1fe3ae5b2c2422a4",
     "source": "adzuna",
     "title": "Software Development Engineer in Test (SDET)",
     "company": "TOPIC Embedded Systems",
     "location": "Nederland",
     "remote": false,
-    "url": "https://www.adzuna.nl/land/ad/5997560226?se=5GS7DpT28RGNWIgWsrgiBg&utm_medium=api&utm_source=9b7a3075&v=1BC4E1D65BE364B797FEF01F1AD4FBDA766505E2",
+    "url": "https://www.adzuna.nl/land/ad/5997560226?se=Dsg-1lv38RG8CpFds0HJiQ&utm_medium=api&utm_source=9b7a3075&v=1BC4E1D65BE364B797FEF01F1AD4FBDA766505E2",
     "currency": "EUR",
     "tags": [
       "Unknown"
@@ -569,75 +345,7 @@
     "postedAt": "2026-12-10T12:24:01Z",
     "tier": "ic",
     "score": 1,
-    "isNew": true
-  },
-  {
-    "id": "c57e8f3015dedb7f",
-    "source": "adzuna",
-    "title": "Software Test Engineer",
-    "company": "ALTEN",
-    "location": "Nederland",
-    "remote": false,
-    "url": "https://www.adzuna.nl/land/ad/5997481026?se=gDI9D5T28RGUvKVakxsBMA&utm_medium=api&utm_source=9b7a3075&v=738E9444D11E5ADDF68E2BE17499FC27523181C6",
-    "currency": "EUR",
-    "tags": [
-      "Unknown"
-    ],
-    "postedAt": "2026-12-10T12:04:17Z",
-    "tier": "ic",
-    "score": 1,
-    "isNew": true
-  },
-  {
-    "id": "180b1b05aa38772a",
-    "source": "adzuna",
-    "title": "QA Engineer",
-    "company": "SCOR Group",
-    "location": "Nederland",
-    "remote": false,
-    "url": "https://www.adzuna.nl/land/ad/5997428217?se=5GS7DpT28RGNWIgWsrgiBg&utm_medium=api&utm_source=9b7a3075&v=E80727EAA61397BEAB592FFC9DC48FAEE54D5966",
-    "currency": "EUR",
-    "tags": [
-      "Unknown"
-    ],
-    "postedAt": "2026-12-10T11:51:01Z",
-    "tier": "ic",
-    "score": 1,
-    "isNew": true
-  },
-  {
-    "id": "f75fe595eedcf297",
-    "source": "adzuna",
-    "title": "Software Development Engineer in Test",
-    "company": "Dropbox, Inc.",
-    "location": "Nederland",
-    "remote": false,
-    "url": "https://www.adzuna.nl/land/ad/5997416798?se=5GS7DpT28RGNWIgWsrgiBg&utm_medium=api&utm_source=9b7a3075&v=9C1877637ACBE32840CAB812BAFD9B8F3C04F112",
-    "currency": "EUR",
-    "tags": [
-      "Unknown"
-    ],
-    "postedAt": "2026-12-10T11:48:31Z",
-    "tier": "ic",
-    "score": 1,
-    "isNew": true
-  },
-  {
-    "id": "67645bb5148a822d",
-    "source": "adzuna",
-    "title": "Senior Test Automation Engineer",
-    "company": "Ndus3",
-    "location": "Nederland",
-    "remote": false,
-    "url": "https://www.adzuna.nl/land/ad/5997381549?se=5GS7DpT28RGNWIgWsrgiBg&utm_medium=api&utm_source=9b7a3075&v=F427FEB08C5893AF7E8545B6E34B6E646157EDAB",
-    "currency": "EUR",
-    "tags": [
-      "Unknown"
-    ],
-    "postedAt": "2026-12-10T11:43:00Z",
-    "tier": "ic",
-    "score": 1,
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "3150212399466dc2",
@@ -654,7 +362,7 @@
     "postedAt": "2026-12-10T06:55:11-05:00",
     "tier": "ic",
     "score": 1,
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "e80c9aa4f9eacd56",
@@ -669,7 +377,6 @@
       "E-Commerce"
     ],
     "postedAt": "2026-12-09T09:36:13-05:00",
-    "otherLocations": 1,
     "tier": "ic",
     "score": 1,
     "isNew": false
@@ -690,23 +397,6 @@
       "$105K – $145.5K • Offers Bonus • Multiple Ranges"
     ],
     "postedAt": "2026-12-07T23:06:37.948+00:00",
-    "tier": "ic",
-    "score": 1,
-    "isNew": false
-  },
-  {
-    "id": "6e75b7d32e2daba4",
-    "source": "adzuna",
-    "title": "AI Quality Engineering Architect (Agentic QA)",
-    "company": "Cognizant",
-    "location": "Nederland",
-    "remote": false,
-    "url": "https://www.adzuna.nl/details/5990724359?utm_medium=api&utm_source=9b7a3075",
-    "currency": "EUR",
-    "tags": [
-      "Unknown"
-    ],
-    "postedAt": "2026-12-05T08:11:30Z",
     "tier": "ic",
     "score": 1,
     "isNew": false
@@ -767,26 +457,6 @@
       "Information Technology And Services"
     ],
     "postedAt": "2026-11-30T15:06:09.524Z",
-    "tier": "ic",
-    "score": 1,
-    "repostCount": 2,
-    "isNew": false
-  },
-  {
-    "id": "4ee2bd8735d92409",
-    "source": "adzuna",
-    "title": "Quality Assurance Automation Engineer",
-    "company": "Fairphone",
-    "location": "Noord west, Amsterdam",
-    "remote": false,
-    "url": "https://www.adzuna.nl/details/5981991265?utm_medium=api&utm_source=9b7a3075",
-    "salaryMin": 3000,
-    "salaryMax": 3000,
-    "currency": "EUR",
-    "tags": [
-      "Unknown"
-    ],
-    "postedAt": "2026-11-28T18:28:22Z",
     "tier": "ic",
     "score": 1,
     "repostCount": 3,
@@ -872,26 +542,6 @@
     "tier": "ic",
     "score": 1,
     "repostCount": 3,
-    "isNew": false
-  },
-  {
-    "id": "a4571b48c3064789",
-    "source": "recruitee",
-    "vendor": "recruitee",
-    "title": "Embedded & Firmware QA Engineer",
-    "company": "Aquablu B.V",
-    "location": "Amsterdam, Noord-Holland, Netherlands",
-    "remote": false,
-    "url": "https://aquablu.recruitee.com/o/embedded-firmware-qa-engineer",
-    "tags": [
-      "Product & Engineering",
-      "fulltime_fixed_term",
-      "engineering"
-    ],
-    "postedAt": "2026-11-13T15:05:29.000Z",
-    "tier": "ic",
-    "score": 1,
-    "repostCount": 2,
     "isNew": false
   },
   {
