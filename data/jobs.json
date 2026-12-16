@@ -6,7 +6,7 @@
     "company": "Akkuro",
     "location": "Nederland",
     "remote": false,
-    "url": "https://www.adzuna.nl/land/ad/5997561313?se=gI5gzAn58RGasIjh1W7pVw&utm_medium=api&utm_source=9b7a3075&v=AFBB59A0B062ECB662B834BEA36F2C85C55317DA",
+    "url": "https://www.adzuna.nl/land/ad/5997561313?se=7JaSR4j58RGnyNp6in2TQg&utm_medium=api&utm_source=9b7a3075&v=AFBB59A0B062ECB662B834BEA36F2C85C55317DA",
     "currency": "EUR",
     "tags": [
       "Unknown"
@@ -14,7 +14,7 @@
     "postedAt": "2026-12-10T12:24:12Z",
     "tier": "lead",
     "score": 10,
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "e3da83b5cae3cac3",
@@ -23,7 +23,7 @@
     "company": "Fancom",
     "location": "Nederland",
     "remote": false,
-    "url": "https://www.adzuna.nl/land/ad/5997420458?se=7vFsywn58RGasIjh1W7pVw&utm_medium=api&utm_source=9b7a3075&v=6D922A5617403361ECD7D5423AAA66005BD9CB8F",
+    "url": "https://www.adzuna.nl/land/ad/5997420458?se=TIHBRoj58RGl7Jk4ruVApA&utm_medium=api&utm_source=9b7a3075&v=6D922A5617403361ECD7D5423AAA66005BD9CB8F",
     "currency": "EUR",
     "tags": [
       "Unknown"
@@ -31,7 +31,7 @@
     "postedAt": "2026-12-10T11:49:21Z",
     "tier": "lead",
     "score": 10,
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "f5c1cdd232994ee9",
@@ -67,6 +67,24 @@
     "score": 5,
     "repostCount": 2,
     "isNew": false
+  },
+  {
+    "id": "78e1b0e60182e554",
+    "source": "greenhouse",
+    "vendor": "greenhouse",
+    "title": "Engineering Manager, Ads Product Catalogs",
+    "company": "Reddit",
+    "location": "Remote - The Netherlands",
+    "remote": true,
+    "url": "https://job-boards.greenhouse.io/reddit/jobs/8330469",
+    "tags": [
+      "Ads Product & Engineering"
+    ],
+    "postedAt": "2026-12-15T17:24:50-05:00",
+    "tier": "adjacent",
+    "score": 5,
+    "repostCount": 3,
+    "isNew": true
   },
   {
     "id": "1d4c89eba1cf8d82",
@@ -159,25 +177,6 @@
     "isNew": false
   },
   {
-    "id": "23845a353e0650cb",
-    "source": "greenhouse",
-    "vendor": "greenhouse",
-    "title": "Group Engineering Manager",
-    "company": "JustMarkets",
-    "location": "Remote, Europe",
-    "remote": true,
-    "url": "https://job-boards.eu.greenhouse.io/justmarkets/jobs/5010158101",
-    "tags": [
-      "Product Engineering"
-    ],
-    "postedAt": "2026-11-20T10:25:41-05:00",
-    "otherLocations": 2,
-    "tier": "adjacent",
-    "score": 5,
-    "repostCount": 3,
-    "isNew": false
-  },
-  {
     "id": "a3fb9cf62d89e8b5",
     "source": "ashby",
     "vendor": "ashby",
@@ -251,7 +250,7 @@
     "postedAt": "2026-12-15T13:29:35.188Z",
     "tier": "adjacent",
     "score": 2.5,
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "a1133f377eb69a86",
@@ -267,7 +266,6 @@
       "Contract"
     ],
     "postedAt": "2026-12-09T08:36:39.337Z",
-    "otherLocations": 1,
     "tier": "adjacent",
     "score": 2.5,
     "isNew": false
@@ -315,7 +313,7 @@
     "company": "Lemonade",
     "location": "Nederland",
     "remote": false,
-    "url": "https://www.adzuna.nl/land/ad/5997564718?se=gI5gzAn58RGasIjh1W7pVw&utm_medium=api&utm_source=9b7a3075&v=705B8EA9C313508D34D653F8D1ACB081B7F458B3",
+    "url": "https://www.adzuna.nl/land/ad/5997564718?se=7JaSR4j58RGnyNp6in2TQg&utm_medium=api&utm_source=9b7a3075&v=705B8EA9C313508D34D653F8D1ACB081B7F458B3",
     "currency": "EUR",
     "tags": [
       "Unknown"
@@ -323,7 +321,7 @@
     "postedAt": "2026-12-10T12:24:43Z",
     "tier": "ic",
     "score": 1,
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "1fe3ae5b2c2422a4",
@@ -332,7 +330,7 @@
     "company": "TOPIC Embedded Systems",
     "location": "Nederland",
     "remote": false,
-    "url": "https://www.adzuna.nl/land/ad/5997560226?se=7vFsywn58RGasIjh1W7pVw&utm_medium=api&utm_source=9b7a3075&v=1BC4E1D65BE364B797FEF01F1AD4FBDA766505E2",
+    "url": "https://www.adzuna.nl/land/ad/5997560226?se=TIHBRoj58RGl7Jk4ruVApA&utm_medium=api&utm_source=9b7a3075&v=1BC4E1D65BE364B797FEF01F1AD4FBDA766505E2",
     "currency": "EUR",
     "tags": [
       "Unknown"
@@ -340,7 +338,7 @@
     "postedAt": "2026-12-10T12:24:01Z",
     "tier": "ic",
     "score": 1,
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "180b1b05aa38772a",
@@ -349,12 +347,29 @@
     "company": "SCOR Group",
     "location": "Nederland",
     "remote": false,
-    "url": "https://www.adzuna.nl/land/ad/5997428217?se=gI5gzAn58RGasIjh1W7pVw&utm_medium=api&utm_source=9b7a3075&v=E80727EAA61397BEAB592FFC9DC48FAEE54D5966",
+    "url": "https://www.adzuna.nl/land/ad/5997428217?se=7JaSR4j58RGnyNp6in2TQg&utm_medium=api&utm_source=9b7a3075&v=E80727EAA61397BEAB592FFC9DC48FAEE54D5966",
     "currency": "EUR",
     "tags": [
       "Unknown"
     ],
     "postedAt": "2026-12-10T11:51:01Z",
+    "tier": "ic",
+    "score": 1,
+    "isNew": false
+  },
+  {
+    "id": "67645bb5148a822d",
+    "source": "adzuna",
+    "title": "Senior Test Automation Engineer",
+    "company": "Ndus3",
+    "location": "Nederland",
+    "remote": false,
+    "url": "https://www.adzuna.nl/land/ad/5997381549?se=TIHBRoj58RGl7Jk4ruVApA&utm_medium=api&utm_source=9b7a3075&v=F427FEB08C5893AF7E8545B6E34B6E646157EDAB",
+    "currency": "EUR",
+    "tags": [
+      "Unknown"
+    ],
+    "postedAt": "2026-12-10T11:43:00Z",
     "tier": "ic",
     "score": 1,
     "isNew": true
@@ -587,6 +602,6 @@
     "otherLocations": 1,
     "tier": "ic",
     "score": 0.5,
-    "isNew": true
+    "isNew": false
   }
 ]
