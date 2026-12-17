@@ -9,6 +9,10 @@
       "reason": "dutch-required",
       "at": "2026-12-10"
     },
+    "029fe25cdee61591": {
+      "reason": "location-restricted",
+      "at": "2026-12-17"
+    },
     "02ac6b1f840786e3": {
       "reason": "fit",
       "at": "2026-12-03"
@@ -28,6 +32,10 @@
     "03b15c4d92c475dc": {
       "reason": "fit",
       "at": "2026-12-14"
+    },
+    "03b2c7785effc986": {
+      "reason": "fit",
+      "at": "2026-12-17"
     },
     "03ebd259137769cb": {
       "reason": "fit",
@@ -77,6 +85,10 @@
       "reason": "fit",
       "at": "2026-11-18"
     },
+    "074d86cf742c00e6": {
+      "reason": "dutch-required",
+      "at": "2026-12-17"
+    },
     "07b227552e6d8a0f": {
       "reason": "off-profile",
       "at": "2026-12-12"
@@ -113,6 +125,10 @@
       "reason": "dutch-required",
       "at": "2026-12-11"
     },
+    "0b2cbbfac9931f36": {
+      "reason": "fit",
+      "at": "2026-12-17"
+    },
     "0b9a0bce5c7b8297": {
       "reason": "dutch-required",
       "at": "2026-12-11"
@@ -144,6 +160,10 @@
     "0da1d796a5c142d7": {
       "reason": "off-profile",
       "at": "2026-11-23"
+    },
+    "0e888c3423f8f421": {
+      "reason": "dutch-required",
+      "at": "2026-12-17"
     },
     "0ea44ba4e98239bf": {
       "reason": "dutch-required",
@@ -217,13 +237,13 @@
       "reason": "fit",
       "at": "2026-11-27"
     },
+    "1a42ed477d53d5ca": {
+      "reason": "dutch-required",
+      "at": "2026-12-17"
+    },
     "1a503c85259cee30": {
       "reason": "location-restricted",
       "at": "2026-12-08"
-    },
-    "1a5c2a7ca98e133d": {
-      "reason": "fit",
-      "at": "2026-10-18"
     },
     "1ab6ae41e3931571": {
       "reason": "off-profile",
@@ -313,9 +333,17 @@
       "reason": "fit",
       "at": "2026-11-19"
     },
+    "23b90c8ab3e3db5f": {
+      "reason": "off-profile",
+      "at": "2026-12-17"
+    },
     "2491771cd2bd0fa7": {
       "reason": "off-profile",
       "at": "2026-12-16"
+    },
+    "2499aadd7aaaa9f2": {
+      "reason": "dutch-required",
+      "at": "2026-12-17"
     },
     "24cf7d10f6e4a6d0": {
       "reason": "location-restricted",
@@ -409,6 +437,10 @@
       "reason": "off-profile",
       "at": "2026-11-27"
     },
+    "2e4299a5e4ae834d": {
+      "reason": "dutch-required",
+      "at": "2026-12-17"
+    },
     "2fecd784dfb4a1cf": {
       "reason": "dutch-required",
       "at": "2026-12-16"
@@ -416,6 +448,10 @@
     "3005935712bfe042": {
       "reason": "too-junior",
       "at": "2026-11-25"
+    },
+    "3056707fe358f9fa": {
+      "reason": "fit",
+      "at": "2026-12-17"
     },
     "30723b4a36bac877": {
       "reason": "off-profile",
@@ -801,10 +837,6 @@
       "reason": "location-restricted",
       "at": "2026-11-29"
     },
-    "5c76363b811aba15": {
-      "reason": "off-profile",
-      "at": "2026-10-18"
-    },
     "5cf702c2e39d0ee3": {
       "reason": "off-profile",
       "at": "2026-10-23"
@@ -1013,6 +1045,10 @@
       "reason": "dutch-required",
       "at": "2026-11-26"
     },
+    "72f6bb59013ff583": {
+      "reason": "dutch-required",
+      "at": "2026-12-17"
+    },
     "73e153ef17f09e78": {
       "reason": "location-restricted",
       "at": "2026-11-17"
@@ -1081,6 +1117,10 @@
       "reason": "location-restricted",
       "at": "2026-11-17"
     },
+    "796d0b1d2ba80f76": {
+      "reason": "location-restricted",
+      "at": "2026-12-17"
+    },
     "7999c9879aa0bdec": {
       "reason": "off-profile",
       "at": "2026-12-03"
@@ -1147,7 +1187,7 @@
     },
     "818fc069c41d9c68": {
       "reason": "fit",
-      "at": "2026-10-18"
+      "at": "2026-12-17"
     },
     "825db626e7e3079a": {
       "reason": "fit",
@@ -1160,6 +1200,10 @@
     "834935360033452f": {
       "reason": "off-profile",
       "at": "2026-10-29"
+    },
+    "84a66cc277e80b19": {
+      "reason": "off-profile",
+      "at": "2026-12-17"
     },
     "84fd13d96578fb90": {
       "reason": "off-profile",
@@ -1345,6 +1389,10 @@
       "reason": "fit",
       "at": "2026-11-17"
     },
+    "9cf23d0ff37365f6": {
+      "reason": "off-profile",
+      "at": "2026-12-17"
+    },
     "9e526081fafa54a9": {
       "reason": "location-restricted",
       "at": "2026-12-16"
@@ -1377,6 +1425,10 @@
       "reason": "fit",
       "at": "2026-12-10"
     },
+    "a16f0f37bcf329ea": {
+      "reason": "off-profile",
+      "at": "2026-12-17"
+    },
     "a18b971c5d63e917": {
       "reason": "off-profile",
       "at": "2026-11-17"
@@ -1400,10 +1452,6 @@
     "a28fc48b2b939ec9": {
       "reason": "location-restricted",
       "at": "2026-10-20"
-    },
-    "a2ca0df7af9a93df": {
-      "reason": "off-profile",
-      "at": "2026-10-18"
     },
     "a32962d0970114ea": {
       "reason": "fit",
@@ -1452,6 +1500,10 @@
     "a598aad8a8120362": {
       "reason": "location-restricted",
       "at": "2026-11-22"
+    },
+    "a60993c45aab557a": {
+      "reason": "off-profile",
+      "at": "2026-12-17"
     },
     "a7240791bcc1c473": {
       "reason": "off-profile",
@@ -1596,6 +1648,10 @@
     "bd99d5df314420e2": {
       "reason": "off-profile",
       "at": "2026-12-04"
+    },
+    "bd9c931f034d55b5": {
+      "reason": "dutch-required",
+      "at": "2026-12-17"
     },
     "bdc2bee41b2cbd4b": {
       "reason": "off-profile",
@@ -1925,14 +1981,6 @@
       "reason": "fit",
       "at": "2026-11-26"
     },
-    "f06cacbd73ba3eea": {
-      "reason": "off-profile",
-      "at": "2026-10-18"
-    },
-    "f0e31bbf83a3d911": {
-      "reason": "location-restricted",
-      "at": "2026-10-18"
-    },
     "f1aaf107bb92f80f": {
       "reason": "off-profile",
       "at": "2026-12-03"
@@ -2013,10 +2061,6 @@
       "reason": "fit",
       "at": "2026-10-29"
     },
-    "fdf476ed3cfdea5b": {
-      "reason": "off-profile",
-      "at": "2026-10-18"
-    },
     "fe087e13840a5641": {
       "reason": "off-profile",
       "at": "2026-11-17"
@@ -2024,6 +2068,10 @@
     "fe2d7a20b669127c": {
       "reason": "off-profile",
       "at": "2026-11-26"
+    },
+    "fe36fea1a51015a6": {
+      "reason": "dutch-required",
+      "at": "2026-12-17"
     },
     "fec463bf7f96385e": {
       "reason": "location-restricted",

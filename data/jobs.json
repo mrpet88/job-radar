@@ -1,37 +1,21 @@
 [
   {
-    "id": "c7f70fe397598252",
-    "source": "adzuna",
-    "title": "QA Lead - Lending Quality & Test Strategy",
-    "company": "Akkuro",
-    "location": "Nederland",
-    "remote": false,
-    "url": "https://www.adzuna.nl/land/ad/5997561313?se=7JaSR4j58RGnyNp6in2TQg&utm_medium=api&utm_source=9b7a3075&v=AFBB59A0B062ECB662B834BEA36F2C85C55317DA",
-    "currency": "EUR",
+    "id": "03b2c7785effc986",
+    "source": "greenhouse",
+    "vendor": "greenhouse",
+    "title": "Lead Hybrid QA Engineer ",
+    "company": "Sporty Group",
+    "location": "Europe - Remote",
+    "remote": true,
+    "url": "https://job-boards.eu.greenhouse.io/sportygroup/jobs/4951687101",
     "tags": [
-      "Unknown"
+      "CRM"
     ],
-    "postedAt": "2026-12-10T12:24:12Z",
+    "postedAt": "2026-12-14T10:38:39-05:00",
     "tier": "lead",
     "score": 10,
-    "isNew": false
-  },
-  {
-    "id": "e3da83b5cae3cac3",
-    "source": "adzuna",
-    "title": "Senior QA Lead — IoT Automation & Playwright",
-    "company": "Fancom",
-    "location": "Nederland",
-    "remote": false,
-    "url": "https://www.adzuna.nl/land/ad/5997420458?se=TIHBRoj58RGl7Jk4ruVApA&utm_medium=api&utm_source=9b7a3075&v=6D922A5617403361ECD7D5423AAA66005BD9CB8F",
-    "currency": "EUR",
-    "tags": [
-      "Unknown"
-    ],
-    "postedAt": "2026-12-10T11:49:21Z",
-    "tier": "lead",
-    "score": 10,
-    "isNew": false
+    "repostCount": 2,
+    "isNew": true
   },
   {
     "id": "f5c1cdd232994ee9",
@@ -49,6 +33,62 @@
     "tier": "lead",
     "score": 10,
     "isNew": false
+  },
+  {
+    "id": "8eab12db728fb25f",
+    "source": "arbeitnow",
+    "title": "Data Engineering Manager",
+    "company": "All Your BI",
+    "location": "Remote job",
+    "remote": true,
+    "url": "https://www.arbeitnow.com/jobs/companies/all-your-bi/remote-data-engineering-manager-berlin-220154",
+    "tags": [
+      "Delivery",
+      "Remote",
+      "Mid",
+      "fulltime permanent"
+    ],
+    "postedAt": "2026-12-17T12:51:24.000Z",
+    "tier": "adjacent",
+    "score": 5,
+    "isNew": true
+  },
+  {
+    "id": "42b0a7a89f98afc7",
+    "source": "greenhouse",
+    "vendor": "greenhouse",
+    "title": "Engineering Manager - Android",
+    "company": "Adyen",
+    "location": "Amsterdam",
+    "remote": false,
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8416499",
+    "tags": [
+      "Development"
+    ],
+    "postedAt": "2026-12-17T07:42:51-05:00",
+    "tier": "adjacent",
+    "score": 5,
+    "repostCount": 4,
+    "isNew": false
+  },
+  {
+    "id": "23845a353e0650cb",
+    "source": "greenhouse",
+    "vendor": "greenhouse",
+    "title": "Group Engineering Manager",
+    "company": "Justmarkets",
+    "location": "Remote, Europe",
+    "remote": true,
+    "url": "https://job-boards.eu.greenhouse.io/justmarkets/jobs/5082659101",
+    "tags": [
+      "Product Engineering"
+    ],
+    "postedAt": "2026-12-17T05:24:48-05:00",
+    "otherLocations": 2,
+    "tier": "adjacent",
+    "score": 5,
+    "repostCount": 3,
+    "isNew": true
   },
   {
     "id": "4b080905489ab2b6",
@@ -84,62 +124,6 @@
     "tier": "adjacent",
     "score": 5,
     "repostCount": 3,
-    "isNew": true
-  },
-  {
-    "id": "1d4c89eba1cf8d82",
-    "source": "arbeitnow",
-    "title": "Senior Engineering Manager - Core",
-    "company": "Channable",
-    "location": "Utrecht, Utrecht, Netherlands",
-    "remote": false,
-    "url": "https://www.arbeitnow.nl/jobs/companies/channable/senior-engineering-manager-core-utrecht-406479",
-    "tags": [
-      "Engineering",
-      "Senior manager",
-      "fulltime permanent"
-    ],
-    "postedAt": "2026-12-14T00:31:29.000Z",
-    "tier": "adjacent",
-    "score": 5,
-    "repostCount": 2,
-    "isNew": false
-  },
-  {
-    "id": "42b0a7a89f98afc7",
-    "source": "greenhouse",
-    "vendor": "greenhouse",
-    "title": "Engineering Manager - Android",
-    "company": "Adyen",
-    "location": "Amsterdam",
-    "remote": false,
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8416499",
-    "tags": [
-      "Development"
-    ],
-    "postedAt": "2026-12-13T17:08:50-05:00",
-    "tier": "adjacent",
-    "score": 5,
-    "repostCount": 4,
-    "isNew": false
-  },
-  {
-    "id": "31624460d8a3b474",
-    "source": "arbeitnow",
-    "title": "Engineering Manager",
-    "company": "GreenFlux",
-    "location": "Amsterdam, Noord-Holland, Netherlands",
-    "remote": false,
-    "url": "https://www.arbeitnow.nl/jobs/companies/greenflux/engineering-manager-amsterdam-78704",
-    "tags": [
-      "IT Development",
-      "Manager",
-      "fulltime permanent"
-    ],
-    "postedAt": "2026-12-12T06:31:55.000Z",
-    "tier": "adjacent",
-    "score": 5,
-    "repostCount": 2,
     "isNew": false
   },
   {
@@ -155,23 +139,6 @@
       "Product"
     ],
     "postedAt": "2026-12-10T04:58:38-05:00",
-    "tier": "adjacent",
-    "score": 5,
-    "isNew": false
-  },
-  {
-    "id": "31459c53130a4e1a",
-    "source": "greenhouse",
-    "vendor": "greenhouse",
-    "title": "Product Operations Manager ",
-    "company": "Backbase",
-    "location": "Amsterdam",
-    "remote": false,
-    "url": "https://job-boards.greenhouse.io/workatbackbase/jobs/8418384",
-    "tags": [
-      "Agentic Platform "
-    ],
-    "postedAt": "2026-12-09T07:50:17-05:00",
     "tier": "adjacent",
     "score": 5,
     "isNew": false
@@ -193,7 +160,7 @@
     "postedAt": "2026-11-18T20:10:48.988+00:00",
     "tier": "adjacent",
     "score": 5,
-    "repostCount": 2,
+    "repostCount": 3,
     "isNew": false
   },
   {
@@ -211,27 +178,7 @@
     "postedAt": "2026-11-18T15:57:34-05:00",
     "tier": "adjacent",
     "score": 5,
-    "repostCount": 2,
-    "isNew": false
-  },
-  {
-    "id": "97108b364d030852",
-    "source": "ashby",
-    "vendor": "ashby",
-    "title": "Engineering Delivery Manager",
-    "company": "Progress Partners",
-    "location": "European Union",
-    "remote": true,
-    "url": "https://jobs.ashbyhq.com/progress-partners/42e4dcee-9289-4a36-9645-97489991f43c",
-    "tags": [
-      "Engineering",
-      "Engineering",
-      "FullTime"
-    ],
-    "postedAt": "2026-11-17T14:21:39.213+00:00",
-    "tier": "adjacent",
-    "score": 5,
-    "repostCount": 5,
+    "repostCount": 3,
     "isNew": false
   },
   {
@@ -253,123 +200,41 @@
     "isNew": false
   },
   {
-    "id": "a1133f377eb69a86",
-    "source": "lever",
-    "vendor": "lever",
-    "title": "[Contractor] Software Engineering Manager",
-    "company": "Jobgether",
-    "location": "Netherlands",
+    "id": "0b2cbbfac9931f36",
+    "source": "recruitee",
+    "vendor": "recruitee",
+    "title": "QA Engineer – Manual (Mid)",
+    "company": "Digital Forms",
+    "location": "Remote job",
     "remote": true,
-    "url": "https://jobs.lever.co/jobgether/ef8a447b-26bd-4a1d-aee9-dd7db5a6fe14",
+    "url": "https://digitalforms.recruitee.com/o/qa-engineer-manual-mid",
     "tags": [
-      "IT",
-      "Contract"
+      "Product",
+      "contract",
+      "information_technology"
     ],
-    "postedAt": "2026-12-09T08:36:39.337Z",
-    "tier": "adjacent",
-    "score": 2.5,
-    "isNew": false
+    "postedAt": "2026-12-14T15:55:27.000Z",
+    "otherLocations": 1,
+    "tier": "ic",
+    "score": 1,
+    "isNew": true
   },
   {
-    "id": "2b3d64ee402492c9",
-    "source": "lever",
-    "vendor": "lever",
-    "title": "Engineering Manager",
-    "company": "Jobgether",
-    "location": "Netherlands",
+    "id": "3056707fe358f9fa",
+    "source": "recruitee",
+    "vendor": "recruitee",
+    "title": "QA Automation Engineer (Mid)",
+    "company": "Digital Forms",
+    "location": "Remote job",
     "remote": true,
-    "url": "https://jobs.lever.co/jobgether/76b69de9-e82e-4eb9-a259-18af45457b73",
+    "url": "https://digitalforms.recruitee.com/o/qa-automation-engineer-mid",
     "tags": [
-      "IT",
-      "Full-time"
+      "Product",
+      "contract",
+      "information_technology"
     ],
-    "postedAt": "2026-12-09T07:46:54.308Z",
-    "tier": "adjacent",
-    "score": 2.5,
-    "repostCount": 3,
-    "isNew": false
-  },
-  {
-    "id": "4cbba007b1f7a294",
-    "source": "arbeitnow",
-    "title": "SecDevOps Engineer – Infrastructure Automation (Relocation Provided)",
-    "company": "Wypoon",
-    "location": "Amsterdam",
-    "remote": false,
-    "url": "https://www.arbeitnow.nl/jobs/companies/wypoon/secdevops-engineer-infrastructure-automation-relocation-provided-amsterdam-174820",
-    "tags": [
-      "Security Engineering",
-      "Permanent"
-    ],
-    "postedAt": "2026-12-15T03:26:12.000Z",
-    "tier": "ic",
-    "score": 1,
-    "isNew": false
-  },
-  {
-    "id": "8be49895524dc869",
-    "source": "adzuna",
-    "title": "Automation QA Engineer, Billing Platform & AI Testing",
-    "company": "Lemonade",
-    "location": "Nederland",
-    "remote": false,
-    "url": "https://www.adzuna.nl/land/ad/5997564718?se=7JaSR4j58RGnyNp6in2TQg&utm_medium=api&utm_source=9b7a3075&v=705B8EA9C313508D34D653F8D1ACB081B7F458B3",
-    "currency": "EUR",
-    "tags": [
-      "Unknown"
-    ],
-    "postedAt": "2026-12-10T12:24:43Z",
-    "tier": "ic",
-    "score": 1,
-    "isNew": false
-  },
-  {
-    "id": "1fe3ae5b2c2422a4",
-    "source": "adzuna",
-    "title": "Software Development Engineer in Test (SDET)",
-    "company": "TOPIC Embedded Systems",
-    "location": "Nederland",
-    "remote": false,
-    "url": "https://www.adzuna.nl/land/ad/5997560226?se=TIHBRoj58RGl7Jk4ruVApA&utm_medium=api&utm_source=9b7a3075&v=1BC4E1D65BE364B797FEF01F1AD4FBDA766505E2",
-    "currency": "EUR",
-    "tags": [
-      "Unknown"
-    ],
-    "postedAt": "2026-12-10T12:24:01Z",
-    "tier": "ic",
-    "score": 1,
-    "isNew": false
-  },
-  {
-    "id": "180b1b05aa38772a",
-    "source": "adzuna",
-    "title": "QA Engineer",
-    "company": "SCOR Group",
-    "location": "Nederland",
-    "remote": false,
-    "url": "https://www.adzuna.nl/land/ad/5997428217?se=7JaSR4j58RGnyNp6in2TQg&utm_medium=api&utm_source=9b7a3075&v=E80727EAA61397BEAB592FFC9DC48FAEE54D5966",
-    "currency": "EUR",
-    "tags": [
-      "Unknown"
-    ],
-    "postedAt": "2026-12-10T11:51:01Z",
-    "tier": "ic",
-    "score": 1,
-    "isNew": false
-  },
-  {
-    "id": "67645bb5148a822d",
-    "source": "adzuna",
-    "title": "Senior Test Automation Engineer",
-    "company": "Ndus3",
-    "location": "Nederland",
-    "remote": false,
-    "url": "https://www.adzuna.nl/land/ad/5997381549?se=TIHBRoj58RGl7Jk4ruVApA&utm_medium=api&utm_source=9b7a3075&v=F427FEB08C5893AF7E8545B6E34B6E646157EDAB",
-    "currency": "EUR",
-    "tags": [
-      "Unknown"
-    ],
-    "postedAt": "2026-12-10T11:43:00Z",
+    "postedAt": "2026-12-14T15:52:54.000Z",
+    "otherLocations": 1,
     "tier": "ic",
     "score": 1,
     "isNew": true
@@ -599,7 +464,6 @@
       "Full-time"
     ],
     "postedAt": "2026-12-15T12:20:03.895Z",
-    "otherLocations": 1,
     "tier": "ic",
     "score": 0.5,
     "isNew": false
