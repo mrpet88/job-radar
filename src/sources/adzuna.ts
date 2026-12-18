@@ -11,8 +11,11 @@ interface AdzunaJob {
 
 export async function fetchAdzuna(opts: {
   appId: string; appKey: string; countries: string[]; what: string; maxPages: number;
-}): Promise<Job[]> {
+}): Promise<{ jobs: Job[]; failed: string[] }> {
   const out: Job[] = [];
+  // Countries whose result set came back incomplete. The caller keeps last run's
+  // roles for these instead of treating every missing role as gone.
+  const failed: string[] = [];
   for (const country of opts.countries) {
     for (let page = 1; page <= opts.maxPages; page++) {
       const u = new URL(`https://api.adzuna.com/v1/api/jobs/${country}/search/${page}`);
@@ -21,8 +24,10 @@ export async function fetchAdzuna(opts: {
       u.searchParams.set("results_per_page", "50");
       if (opts.what) u.searchParams.set("what_or", opts.what); // OR across terms
       u.searchParams.set("content-type", "application/json");
-      const res = await fetch(u);
-      if (!res.ok) { console.warn(`[adzuna:${country}] page ${page} HTTP ${res.status}`); break; }
+      let res: Response;
+      try { res = await fetch(u, { signal: AbortSignal.timeout(20000) }); }
+      catch (e) { console.warn(`[adzuna:${country}] page ${page} ${(e as Error).message}`); failed.push(country); break; }
+      if (!res.ok) { console.warn(`[adzuna:${country}] page ${page} HTTP ${res.status}`); failed.push(country); break; }
       const json = (await res.json()) as { results: AdzunaJob[] };
       if (!json.results?.length) break;
       for (const j of json.results) {
@@ -30,6 +35,7 @@ export async function fetchAdzuna(opts: {
         out.push({
           id: hashId(["adzuna", j.company?.display_name ?? "", j.title, loc]),
           source: "adzuna",
+          origin: `adzuna:${country}`,
           title: j.title,
           company: j.company?.display_name ?? "Unknown",
           location: loc,
@@ -45,6 +51,6 @@ export async function fetchAdzuna(opts: {
       }
     }
   }
-  console.log(`[adzuna] fetched ${out.length} jobs`);
-  return out;
+  console.log(`[adzuna] fetched ${out.length} jobs` + (failed.length ? ` (incomplete: ${failed.join(", ")})` : ""));
+  return { jobs: out, failed };
 }

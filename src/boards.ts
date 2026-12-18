@@ -2,7 +2,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import type { Board } from "./types.js";
 import type { ProbeState } from "./probe.js";
-import type { SeenHistory } from "./filter.js";
+import type { RoleState } from "./roles.js";
 import type { ScreenState } from "./screen.js";
 
 const DATA_DIR = path.resolve("data");
@@ -10,7 +10,8 @@ const STORE = path.join(DATA_DIR, "boards.json");
 const DEAD = path.join(DATA_DIR, "dead.json");
 const STATE = path.join(DATA_DIR, "discovery-state.json");
 const PROBE = path.join(DATA_DIR, "probe-state.json");
-const HISTORY = path.join(DATA_DIR, "seen-history.json");
+const HISTORY = path.join(DATA_DIR, "seen-history.json");   // legacy, read once to migrate
+const ROLES = path.join(DATA_DIR, "role-state.json");
 const SCREEN = path.join(DATA_DIR, "screen-state.json");
 
 export const boardKey = (b: Pick<Board, "vendor" | "token" | "site">) =>
@@ -70,17 +71,26 @@ export async function saveProbeState(state: ProbeState): Promise<void> {
   await fs.writeFile(PROBE, JSON.stringify(sorted, null, 2));
 }
 
-// Sighting dates per role, used to spot listings that get recycled rather than
-// filled. See trackReposts() in src/filter.ts.
+// Legacy repost tracker (roleKey → sighting dates). Only read to seed role-state.json
+// on the first run after the switch; see migrateSeenHistory() in src/roles.ts.
+export type SeenHistory = Record<string, string[]>;
 export async function loadSeenHistory(): Promise<SeenHistory> {
   try {
     return JSON.parse(await fs.readFile(HISTORY, "utf8")) as SeenHistory;
   } catch { return {}; }
 }
 
-export async function saveSeenHistory(history: SeenHistory): Promise<void> {
-  const sorted = Object.fromEntries(Object.entries(history).sort(([a], [b]) => a.localeCompare(b)));
-  await fs.writeFile(HISTORY, JSON.stringify(sorted, null, 2));
+// Per-role first/last sighting and listing count. See src/roles.ts.
+// Undefined when the file doesn't exist yet, so the caller knows to migrate.
+export async function loadRoleState(): Promise<RoleState | undefined> {
+  try {
+    return JSON.parse(await fs.readFile(ROLES, "utf8")) as RoleState;
+  } catch { return undefined; }
+}
+
+export async function saveRoleState(state: RoleState): Promise<void> {
+  const sorted = Object.fromEntries(Object.entries(state).sort(([a], [b]) => a.localeCompare(b)));
+  await fs.writeFile(ROLES, JSON.stringify(sorted, null, 2));
 }
 
 // Cached AI-screen verdicts per job id. See screen() in src/screen.ts.
@@ -124,4 +134,34 @@ export function mergeBoards(
     added.push(b);
   }
   return { merged: [...byKey.values()], added };
+}
+
+// ── Harvest failure policy ──
+// A board can fail two ways. 404/410 means it's gone: two strikes in a row and it's
+// pruned and denylisted. Anything else (429, 5xx, timeouts, network) says nothing
+// about the board, so it is never pruned for that alone: it backs off instead and
+// is only dropped once it has failed for weeks with no success at all.
+const DAY = 86_400_000;
+export const GONE_STRIKES = 2;
+export const BACKOFF_AFTER = 3;          // consecutive failures before back-off starts
+export const ABANDON_AFTER = 10;         // …and before a never-recovering board is dropped
+export const ABANDON_IF_NO_OK_DAYS = 30;
+
+// Days to wait before the next try: 1, 2, 4, then 7 at most.
+export const backoffDays = (fails: number) =>
+  fails < BACKOFF_AFTER ? 0 : Math.min(2 ** (fails - BACKOFF_AFTER), 7);
+
+export function shouldSkip(b: Board, now = Date.now()): boolean {
+  const wait = backoffDays(b.fails ?? 0);
+  if (!wait || !b.lastTry) return false;
+  // Runs drift by a few hours, so allow some slack rather than skip a whole extra day.
+  return now - Date.parse(b.lastTry) < wait * DAY - 3 * 3_600_000;
+}
+
+export function pruneReason(b: Board, gone: boolean, now = Date.now()): "gone" | "abandoned" | undefined {
+  const fails = b.fails ?? 0;
+  if (gone && fails >= GONE_STRIKES) return "gone";
+  const lastOk = b.lastOk ? Date.parse(b.lastOk) : 0;
+  if (fails >= ABANDON_AFTER && now - lastOk > ABANDON_IF_NO_OK_DAYS * DAY) return "abandoned";
+  return undefined;
 }
