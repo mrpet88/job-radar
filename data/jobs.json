@@ -14,18 +14,22 @@
       "information_technology"
     ],
     "postedAt": "2026-12-18T09:31:09.000Z",
+    "origin": "recruitee:addepto:",
     "tier": "lead",
     "score": 10,
-    "isNew": true
+    "firstSeenAt": "2026-12-18",
+    "isNew": false,
+    "lastSeenAt": "2026-12-18T17:18:43.539Z"
   },
   {
     "id": "06d4721c2ae082c8",
     "source": "adzuna",
+    "origin": "adzuna:nl",
     "title": "QA Lead",
     "company": "Maritieme Vacaturebank",
     "location": "Nederland",
     "remote": false,
-    "url": "https://www.adzuna.nl/land/ad/6008825236?se=4mEsw_v68RG16KWzneXHxQ&utm_medium=api&utm_source=9b7a3075&v=88A33CB7F74A0604AB00F4944811BC7279157111",
+    "url": "https://www.adzuna.nl/land/ad/6008825236?se=xtybGgj78RGDYYfaVJH30w&utm_medium=api&utm_source=9b7a3075&v=88A33CB7F74A0604AB00F4944811BC7279157111",
     "currency": "EUR",
     "tags": [
       "Unknown"
@@ -33,7 +37,9 @@
     "postedAt": "2026-12-17T23:31:56Z",
     "tier": "lead",
     "score": 10,
-    "isNew": true
+    "firstSeenAt": "2026-12-18",
+    "isNew": false,
+    "lastSeenAt": "2026-12-18T17:18:43.539Z"
   },
   {
     "id": "9708aeb5a9e45644",
@@ -48,36 +54,42 @@
       "Tech Operations"
     ],
     "postedAt": "2026-12-17T11:07:50-05:00",
+    "origin": "greenhouse:justmarkets:",
     "tier": "lead",
     "score": 10,
-    "isNew": true
+    "firstSeenAt": "2026-12-18",
+    "isNew": false,
+    "lastSeenAt": "2026-12-18T17:18:43.539Z"
   },
   {
-    "id": "5f2610c273107f5f",
-    "source": "adzuna",
-    "title": "Quality Platform Lead",
-    "company": "Vio",
-    "location": "Nederland",
-    "remote": false,
-    "url": "https://www.adzuna.nl/land/ad/6001782385?se=qhbNw_v68RG2Fcg71_W4SA&utm_medium=api&utm_source=9b7a3075&v=522F253F6339D96BF76F209BD9A0E8643C0F9A75",
-    "currency": "EUR",
+    "id": "03b2c7785effc986",
+    "source": "greenhouse",
+    "vendor": "greenhouse",
+    "title": "Lead Hybrid QA Engineer ",
+    "company": "Sporty Group",
+    "location": "Europe - Remote",
+    "remote": true,
+    "url": "https://job-boards.eu.greenhouse.io/sportygroup/jobs/4951687101",
     "tags": [
-      "Unknown"
+      "CRM"
     ],
-    "postedAt": "2026-12-13T00:29:42Z",
+    "postedAt": "2026-12-14T10:38:39-05:00",
+    "origin": "greenhouse:sportygroup:",
     "tier": "lead",
     "score": 10,
-    "repostCount": 4,
-    "isNew": true
+    "firstSeenAt": "2026-09-24",
+    "isNew": false,
+    "lastSeenAt": "2026-12-18T17:18:43.539Z"
   },
   {
     "id": "d3d28a2974c5d62c",
     "source": "adzuna",
+    "origin": "adzuna:nl",
     "title": "Delivery Manager - Quality Engineering (Software Testing)",
     "company": "Resillion",
     "location": "Nederland",
     "remote": false,
-    "url": "https://www.adzuna.nl/land/ad/6001707587?se=4mEsw_v68RG16KWzneXHxQ&utm_medium=api&utm_source=9b7a3075&v=9409D4DF7E3CD8842E28D13EC2A534596DCC0B08",
+    "url": "https://www.adzuna.nl/land/ad/6001707587?se=xtybGgj78RGDYYfaVJH30w&utm_medium=api&utm_source=9b7a3075&v=9409D4DF7E3CD8842E28D13EC2A534596DCC0B08",
     "currency": "EUR",
     "tags": [
       "Unknown"
@@ -85,16 +97,19 @@
     "postedAt": "2026-12-13T00:04:06Z",
     "tier": "lead",
     "score": 10,
-    "isNew": true
+    "firstSeenAt": "2026-12-13",
+    "isNew": false,
+    "lastSeenAt": "2026-12-18T17:18:43.539Z"
   },
   {
     "id": "e3da83b5cae3cac3",
     "source": "adzuna",
+    "origin": "adzuna:nl",
     "title": "Senior QA Lead — IoT Automation & Playwright",
     "company": "Fancom",
     "location": "Nederland",
     "remote": false,
-    "url": "https://www.adzuna.nl/land/ad/5997420458?se=4mEsw_v68RG16KWzneXHxQ&utm_medium=api&utm_source=9b7a3075&v=6D922A5617403361ECD7D5423AAA66005BD9CB8F",
+    "url": "https://www.adzuna.nl/land/ad/5997420458?se=xtybGgj78RGDYYfaVJH30w&utm_medium=api&utm_source=9b7a3075&v=6D922A5617403361ECD7D5423AAA66005BD9CB8F",
     "currency": "EUR",
     "tags": [
       "Unknown"
@@ -102,7 +117,9 @@
     "postedAt": "2026-12-10T11:49:21Z",
     "tier": "lead",
     "score": 10,
-    "isNew": true
+    "firstSeenAt": "2026-12-14",
+    "isNew": false,
+    "lastSeenAt": "2026-12-18T17:18:43.539Z"
   },
   {
     "id": "f5c1cdd232994ee9",
@@ -117,10 +134,12 @@
       "Quality Assurance"
     ],
     "postedAt": "2026-12-07T09:57:36-05:00",
+    "origin": "greenhouse:kswh:",
     "tier": "lead",
     "score": 10,
-    "repostCount": 2,
-    "isNew": false
+    "firstSeenAt": "2026-12-04",
+    "isNew": false,
+    "lastSeenAt": "2026-12-18T17:18:43.539Z"
   },
   {
     "id": "355b0061e07e51e1",
@@ -137,25 +156,13 @@
       "internet"
     ],
     "postedAt": "2026-11-18T21:22:56.000Z",
+    "origin": "recruitee:deephealth:",
     "otherLocations": 1,
     "tier": "lead",
     "score": 10,
-    "repostCount": 2,
-    "isNew": true
-  },
-  {
-    "id": "853fcbe509d411e3",
-    "source": "workday",
-    "vendor": "workday",
-    "title": "Test Manager - Transformation Arrears Management program (Freelance)",
-    "company": "Nngroup",
-    "location": "The Hague",
-    "remote": false,
-    "url": "https://nngroup.wd3.myworkdayjobs.com/WDExternal/job/The-Hague/Test-Manager---Transformation-Arrears-Management-program--Freelance-_REQ2709788",
-    "tags": [],
-    "tier": "lead",
-    "score": 10,
-    "isNew": true
+    "firstSeenAt": "2026-11-29",
+    "isNew": false,
+    "lastSeenAt": "2026-12-18T17:18:43.539Z"
   },
   {
     "id": "99a5878feb62e5b8",
@@ -172,26 +179,12 @@
       "FullTime"
     ],
     "postedAt": "2026-12-18T15:08:36.443+00:00",
+    "origin": "ashby:replicant:",
     "tier": "adjacent",
     "score": 5,
-    "isNew": true
-  },
-  {
-    "id": "c86eca5aaf977bf6",
-    "source": "arbeitnow",
-    "title": "Engineering Manager, Architecture Engineering: Async",
-    "company": "gitlab",
-    "location": "Remote",
-    "remote": true,
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-engineering-manager-architecture-engineering-async-321004",
-    "tags": [
-      "Architecture Engineering"
-    ],
-    "postedAt": "2026-12-18T06:55:31.000Z",
-    "tier": "adjacent",
-    "score": 5,
-    "repostCount": 2,
-    "isNew": true
+    "firstSeenAt": "2026-12-18",
+    "isNew": false,
+    "lastSeenAt": "2026-12-18T17:18:43.539Z"
   },
   {
     "id": "5155a4f3f08d65ef",
@@ -205,9 +198,12 @@
       "Architecture Engineering"
     ],
     "postedAt": "2026-12-18T06:55:31.000Z",
+    "origin": "arbeitnow",
     "tier": "adjacent",
     "score": 5,
-    "isNew": true
+    "firstSeenAt": "2026-12-18",
+    "isNew": false,
+    "lastSeenAt": "2026-12-18T17:18:43.539Z"
   },
   {
     "id": "a1bb02553c6440e4",
@@ -224,9 +220,113 @@
       "FullTime"
     ],
     "postedAt": "2026-12-17T16:10:21.155+00:00",
+    "origin": "ashby:clickhouse:",
     "tier": "adjacent",
     "score": 5,
-    "isNew": true
+    "firstSeenAt": "2026-12-18",
+    "isNew": false,
+    "lastSeenAt": "2026-12-18T17:18:43.539Z"
+  },
+  {
+    "id": "42b0a7a89f98afc7",
+    "source": "greenhouse",
+    "vendor": "greenhouse",
+    "title": "Engineering Manager - Android",
+    "company": "Adyen",
+    "location": "Amsterdam",
+    "remote": false,
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8416499",
+    "tags": [
+      "Development"
+    ],
+    "postedAt": "2026-12-17T07:42:51-05:00",
+    "origin": "greenhouse:adyen:",
+    "tier": "adjacent",
+    "score": 5,
+    "firstSeenAt": "2026-10-23",
+    "isNew": false,
+    "lastSeenAt": "2026-12-18T17:18:43.539Z"
+  },
+  {
+    "id": "23845a353e0650cb",
+    "source": "greenhouse",
+    "vendor": "greenhouse",
+    "title": "Group Engineering Manager",
+    "company": "JustMarkets",
+    "location": "Remote, Europe",
+    "remote": true,
+    "url": "https://job-boards.eu.greenhouse.io/justmarkets/jobs/5082659101",
+    "tags": [
+      "Product Engineering"
+    ],
+    "postedAt": "2026-12-17T05:24:48-05:00",
+    "origin": "greenhouse:justmarkets:",
+    "otherLocations": 2,
+    "tier": "adjacent",
+    "score": 5,
+    "firstSeenAt": "2026-11-09",
+    "isNew": false,
+    "lastSeenAt": "2026-12-18T17:18:43.539Z"
+  },
+  {
+    "id": "4b080905489ab2b6",
+    "source": "greenhouse",
+    "vendor": "greenhouse",
+    "title": "Senior Engagement Manager, Forward Deployed Engineering",
+    "company": "Databricks",
+    "location": "Amsterdam, Netherlands",
+    "remote": false,
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8910866002",
+    "tags": [
+      "Professional Services Operations"
+    ],
+    "postedAt": "2026-12-15T20:08:41-05:00",
+    "origin": "greenhouse:databricks:",
+    "tier": "adjacent",
+    "score": 5,
+    "firstSeenAt": "2026-12-02",
+    "isNew": false,
+    "lastSeenAt": "2026-12-18T17:18:43.539Z"
+  },
+  {
+    "id": "78e1b0e60182e554",
+    "source": "greenhouse",
+    "vendor": "greenhouse",
+    "title": "Engineering Manager, Ads Product Catalogs",
+    "company": "Reddit",
+    "location": "Remote - The Netherlands",
+    "remote": true,
+    "url": "https://job-boards.greenhouse.io/reddit/jobs/8330469",
+    "tags": [
+      "Ads Product & Engineering"
+    ],
+    "postedAt": "2026-12-15T17:24:50-05:00",
+    "origin": "greenhouse:reddit:",
+    "tier": "adjacent",
+    "score": 5,
+    "firstSeenAt": "2026-11-12",
+    "isNew": false,
+    "lastSeenAt": "2026-12-18T17:18:43.539Z"
+  },
+  {
+    "id": "8dceb3c6672e447d",
+    "source": "greenhouse",
+    "vendor": "greenhouse",
+    "title": "Engineering Manager, Rewards",
+    "company": "MetaMask",
+    "location": "EMEA - Remote, UNITED STATES - Remote",
+    "remote": true,
+    "url": "https://job-boards.greenhouse.io/consensys/jobs/8440271",
+    "tags": [
+      "Product"
+    ],
+    "postedAt": "2026-12-10T04:58:38-05:00",
+    "origin": "greenhouse:consensys:",
+    "tier": "adjacent",
+    "score": 5,
+    "firstSeenAt": "2026-12-08",
+    "isNew": false,
+    "lastSeenAt": "2026-12-18T17:18:43.539Z"
   },
   {
     "id": "8eab12db728fb25f",
@@ -242,82 +342,13 @@
       "Mid",
       "fulltime permanent"
     ],
-    "postedAt": "2026-12-17T12:51:24.000Z",
+    "postedAt": "2026-12-10",
+    "origin": "arbeitnow",
     "tier": "adjacent",
     "score": 5,
-    "isNew": false
-  },
-  {
-    "id": "42b0a7a89f98afc7",
-    "source": "greenhouse",
-    "vendor": "greenhouse",
-    "title": "Engineering Manager - Android",
-    "company": "Adyen",
-    "location": "Amsterdam",
-    "remote": false,
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8416499",
-    "tags": [
-      "Development"
-    ],
-    "postedAt": "2026-12-17T07:42:51-05:00",
-    "tier": "adjacent",
-    "score": 5,
-    "repostCount": 5,
-    "isNew": false
-  },
-  {
-    "id": "23845a353e0650cb",
-    "source": "greenhouse",
-    "vendor": "greenhouse",
-    "title": "Group Engineering Manager",
-    "company": "JustMarkets",
-    "location": "Remote, Europe",
-    "remote": true,
-    "url": "https://job-boards.eu.greenhouse.io/justmarkets/jobs/5082659101",
-    "tags": [
-      "Product Engineering"
-    ],
-    "postedAt": "2026-12-17T05:24:48-05:00",
-    "otherLocations": 2,
-    "tier": "adjacent",
-    "score": 5,
-    "repostCount": 3,
-    "isNew": false
-  },
-  {
-    "id": "4b080905489ab2b6",
-    "source": "greenhouse",
-    "vendor": "greenhouse",
-    "title": "Senior Engagement Manager, Forward Deployed Engineering",
-    "company": "Databricks",
-    "location": "Amsterdam, Netherlands",
-    "remote": false,
-    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8910866002",
-    "tags": [
-      "Professional Services Operations"
-    ],
-    "postedAt": "2026-12-15T20:08:41-05:00",
-    "tier": "adjacent",
-    "score": 5,
-    "repostCount": 2,
-    "isNew": false
-  },
-  {
-    "id": "8dceb3c6672e447d",
-    "source": "greenhouse",
-    "vendor": "greenhouse",
-    "title": "Engineering Manager, Rewards",
-    "company": "MetaMask",
-    "location": "EMEA - Remote, UNITED STATES - Remote",
-    "remote": true,
-    "url": "https://job-boards.greenhouse.io/consensys/jobs/8440271",
-    "tags": [
-      "Product"
-    ],
-    "postedAt": "2026-12-10T04:58:38-05:00",
-    "tier": "adjacent",
-    "score": 5,
-    "isNew": false
+    "firstSeenAt": "2026-12-10",
+    "isNew": false,
+    "lastSeenAt": "2026-12-18T17:18:43.539Z"
   },
   {
     "id": "a3fb9cf62d89e8b5",
@@ -334,10 +365,12 @@
       "FullTime"
     ],
     "postedAt": "2026-11-18T20:10:48.988+00:00",
+    "origin": "ashby:protege:",
     "tier": "adjacent",
     "score": 5,
-    "repostCount": 3,
-    "isNew": false
+    "firstSeenAt": "2026-11-19",
+    "isNew": false,
+    "lastSeenAt": "2026-12-18T17:18:43.539Z"
   },
   {
     "id": "7b3fd80da08732d6",
@@ -352,10 +385,12 @@
       "Engineering"
     ],
     "postedAt": "2026-11-18T15:57:34-05:00",
+    "origin": "greenhouse:alpaca:",
     "tier": "adjacent",
     "score": 5,
-    "repostCount": 3,
-    "isNew": false
+    "firstSeenAt": "2026-11-19",
+    "isNew": false,
+    "lastSeenAt": "2026-12-18T17:18:43.539Z"
   },
   {
     "id": "4d0f79a7af1ac4b5",
@@ -371,35 +406,22 @@
       "Full-time"
     ],
     "postedAt": "2026-12-15T13:29:35.188Z",
+    "origin": "lever:jobgether:",
     "tier": "adjacent",
     "score": 2.5,
-    "isNew": false
-  },
-  {
-    "id": "6e75b7d32e2daba4",
-    "source": "adzuna",
-    "title": "AI Quality Engineering Architect (Agentic QA)",
-    "company": "Cognizant",
-    "location": "Nederland",
-    "remote": false,
-    "url": "https://www.adzuna.nl/land/ad/6009590783?se=qhbNw_v68RG2Fcg71_W4SA&utm_medium=api&utm_source=9b7a3075&v=5BD5ABD19E6E1685D3636553CF89E5083F400643",
-    "currency": "EUR",
-    "tags": [
-      "Unknown"
-    ],
-    "postedAt": "2026-12-18T12:41:58Z",
-    "tier": "ic",
-    "score": 1,
-    "isNew": false
+    "firstSeenAt": "2026-12-16",
+    "isNew": false,
+    "lastSeenAt": "2026-12-18T17:18:43.539Z"
   },
   {
     "id": "9dc2942de0eba4f6",
     "source": "adzuna",
+    "origin": "adzuna:nl",
     "title": "Quality Engineering & Test Automation Specialist",
     "company": "SCOR Group",
     "location": "Nederland",
     "remote": false,
-    "url": "https://www.adzuna.nl/land/ad/6009519457?se=FESgwvv68RGSWd41LXQHOA&utm_medium=api&utm_source=9b7a3075&v=19161DC78644F86081A848C023D18D92203360EF",
+    "url": "https://www.adzuna.nl/land/ad/6009519457?se=GO0HGgj78RGac7lnbK2Xug&utm_medium=api&utm_source=9b7a3075&v=19161DC78644F86081A848C023D18D92203360EF",
     "currency": "EUR",
     "tags": [
       "Unknown"
@@ -407,7 +429,35 @@
     "postedAt": "2026-12-18T11:29:26Z",
     "tier": "ic",
     "score": 1,
-    "isNew": true
+    "firstSeenAt": "2026-12-18",
+    "isNew": false,
+    "lastSeenAt": "2026-12-18T17:18:43.539Z"
+  },
+  {
+    "id": "d9f33ed3f845cda0",
+    "source": "recruitee",
+    "vendor": "recruitee",
+    "title": "Middle+ QA Engineer (2)",
+    "company": "NOVACARD",
+    "location": "Remote job",
+    "remote": true,
+    "url": "https://novacard.recruitee.com/o/middle-qa-engineer-2",
+    "tags": [
+      "Engineering & Technology",
+      "fulltime_permanent",
+      "information_technology",
+      "Mid-level",
+      "Remote"
+    ],
+    "postedAt": "2026-12-18T08:05:58.000Z",
+    "origin": "recruitee:novacard:",
+    "tier": "ic",
+    "score": 1,
+    "repostCount": 2,
+    "firstSeenAt": "2026-09-22",
+    "isNew": false,
+    "relistedAfterDays": 87,
+    "lastSeenAt": "2026-12-18T17:18:43.539Z"
   },
   {
     "id": "15b49c99f10fe06a",
@@ -424,18 +474,68 @@
       "FullTime"
     ],
     "postedAt": "2026-12-17T22:33:28.164+00:00",
+    "origin": "ashby:clickhouse:",
     "tier": "ic",
     "score": 1,
-    "isNew": true
+    "firstSeenAt": "2026-12-18",
+    "isNew": false,
+    "lastSeenAt": "2026-12-18T17:18:43.539Z"
+  },
+  {
+    "id": "0b2cbbfac9931f36",
+    "source": "recruitee",
+    "vendor": "recruitee",
+    "title": "QA Engineer – Manual (Mid)",
+    "company": "Digital Forms",
+    "location": "Remote job",
+    "remote": true,
+    "url": "https://digitalforms.recruitee.com/o/qa-engineer-manual-mid",
+    "tags": [
+      "Product",
+      "contract",
+      "information_technology"
+    ],
+    "postedAt": "2026-12-14T15:55:27.000Z",
+    "origin": "recruitee:digitalforms:",
+    "otherLocations": 1,
+    "tier": "ic",
+    "score": 1,
+    "firstSeenAt": "2026-12-17",
+    "isNew": false,
+    "lastSeenAt": "2026-12-18T17:18:43.539Z"
+  },
+  {
+    "id": "3056707fe358f9fa",
+    "source": "recruitee",
+    "vendor": "recruitee",
+    "title": "QA Automation Engineer (Mid)",
+    "company": "Digital Forms",
+    "location": "Remote job",
+    "remote": true,
+    "url": "https://digitalforms.recruitee.com/o/qa-automation-engineer-mid",
+    "tags": [
+      "Product",
+      "contract",
+      "information_technology"
+    ],
+    "postedAt": "2026-12-14T15:52:54.000Z",
+    "origin": "recruitee:digitalforms:",
+    "otherLocations": 1,
+    "tier": "ic",
+    "score": 1,
+    "firstSeenAt": "2026-12-17",
+    "isNew": false,
+    "lastSeenAt": "2026-12-18T17:18:43.539Z"
   },
   {
     "id": "13ea2865031867d2",
     "source": "adzuna",
+    "origin": "adzuna:nl",
     "title": "Senior SDET: Build Scalable Test Automation & Quality",
     "company": "Dropbox, Inc.",
     "location": "Nederland",
     "remote": false,
-    "url": "https://www.adzuna.nl/land/ad/6001816842?se=qhbNw_v68RG2Fcg71_W4SA&utm_medium=api&utm_source=9b7a3075&v=D5F8967F663E61451A31064A4CC8B7E4AC94995B",
+    "url": "https://www.adzuna.nl/land/ad/6001816842?se=XppUGwj78RGyXvd8pZbabg&utm_medium=api&utm_source=9b7a3075&v=D5F8967F663E61451A31064A4CC8B7E4AC94995B",
     "currency": "EUR",
     "tags": [
       "Unknown"
@@ -443,16 +543,19 @@
     "postedAt": "2026-12-13T00:53:01Z",
     "tier": "ic",
     "score": 1,
-    "isNew": true
+    "firstSeenAt": "2026-12-18",
+    "isNew": false,
+    "lastSeenAt": "2026-12-18T17:18:43.539Z"
   },
   {
     "id": "43562c77d25a195d",
     "source": "adzuna",
+    "origin": "adzuna:nl",
     "title": "Senior SDET Engineer: Build Scalable Test Automation",
     "company": "Dropbox, Inc.",
     "location": "Nederland",
     "remote": false,
-    "url": "https://www.adzuna.nl/land/ad/6001812355?se=qhbNw_v68RG2Fcg71_W4SA&utm_medium=api&utm_source=9b7a3075&v=03015647413221D8C39B133C90C5A4A3337184FD",
+    "url": "https://www.adzuna.nl/land/ad/6001812355?se=XppUGwj78RGyXvd8pZbabg&utm_medium=api&utm_source=9b7a3075&v=03015647413221D8C39B133C90C5A4A3337184FD",
     "currency": "EUR",
     "tags": [
       "Unknown"
@@ -460,35 +563,19 @@
     "postedAt": "2026-12-13T00:45:55Z",
     "tier": "ic",
     "score": 1,
-    "isNew": true
-  },
-  {
-    "id": "8ce6c7dff4d03f76",
-    "source": "adzuna",
-    "title": "Quality Assurance Automation Engineer",
-    "company": "Fairphone",
-    "location": "Nederland",
-    "remote": false,
-    "url": "https://www.adzuna.nl/land/ad/6001789761?se=4mEsw_v68RG16KWzneXHxQ&utm_medium=api&utm_source=9b7a3075&v=6449B1F52EEBA9B2643C96E1CCC258DD7BE8E55B",
-    "currency": "EUR",
-    "tags": [
-      "Unknown"
-    ],
-    "postedAt": "2026-12-13T00:31:52Z",
-    "otherLocations": 1,
-    "tier": "ic",
-    "score": 1,
-    "repostCount": 3,
-    "isNew": true
+    "firstSeenAt": "2026-12-13",
+    "isNew": false,
+    "lastSeenAt": "2026-12-18T17:18:43.539Z"
   },
   {
     "id": "af05ce1f95daf2d8",
     "source": "adzuna",
+    "origin": "adzuna:nl",
     "title": "Software Development Engineer in Test (SDET)",
     "company": "Forescout",
     "location": "Nederland",
     "remote": false,
-    "url": "https://www.adzuna.nl/land/ad/6001665993?se=4mEsw_v68RG16KWzneXHxQ&utm_medium=api&utm_source=9b7a3075&v=E7FED9489513A365856F779287D48B60BA85A130",
+    "url": "https://www.adzuna.nl/land/ad/6001665993?se=xtybGgj78RGDYYfaVJH30w&utm_medium=api&utm_source=9b7a3075&v=E7FED9489513A365856F779287D48B60BA85A130",
     "currency": "EUR",
     "tags": [
       "Unknown"
@@ -496,16 +583,19 @@
     "postedAt": "2026-12-12T23:47:45Z",
     "tier": "ic",
     "score": 1,
-    "isNew": true
+    "firstSeenAt": "2026-12-13",
+    "isNew": false,
+    "lastSeenAt": "2026-12-18T17:18:43.539Z"
   },
   {
     "id": "aca76fd7e0778ff4",
     "source": "adzuna",
+    "origin": "adzuna:nl",
     "title": "Software Development Engineer in Test (SDET)",
     "company": "Werkenbijtopic",
     "location": "Nederland",
     "remote": false,
-    "url": "https://www.adzuna.nl/land/ad/6001623976?se=4mEsw_v68RG16KWzneXHxQ&utm_medium=api&utm_source=9b7a3075&v=0659E7F8E59ADCD3A9952BBF8A0621F404C2EB6E",
+    "url": "https://www.adzuna.nl/land/ad/6001623976?se=xtybGgj78RGDYYfaVJH30w&utm_medium=api&utm_source=9b7a3075&v=0659E7F8E59ADCD3A9952BBF8A0621F404C2EB6E",
     "currency": "EUR",
     "tags": [
       "Unknown"
@@ -513,16 +603,19 @@
     "postedAt": "2026-12-12T23:34:41Z",
     "tier": "ic",
     "score": 1,
-    "isNew": true
+    "firstSeenAt": "2026-12-13",
+    "isNew": false,
+    "lastSeenAt": "2026-12-18T17:18:43.539Z"
   },
   {
     "id": "38b08582316122e7",
     "source": "adzuna",
+    "origin": "adzuna:nl",
     "title": "Senior Quality Assurance Engineer",
     "company": "Fancom",
     "location": "Nederland",
     "remote": false,
-    "url": "https://www.adzuna.nl/land/ad/5999403897?se=FESgwvv68RGSWd41LXQHOA&utm_medium=api&utm_source=9b7a3075&v=9938AB514F1003BF16DA3DA5BE6E74EC89093849",
+    "url": "https://www.adzuna.nl/land/ad/5999403897?se=GO0HGgj78RGac7lnbK2Xug&utm_medium=api&utm_source=9b7a3075&v=9938AB514F1003BF16DA3DA5BE6E74EC89093849",
     "currency": "EUR",
     "tags": [
       "Unknown"
@@ -530,16 +623,19 @@
     "postedAt": "2026-12-11T11:48:09Z",
     "tier": "ic",
     "score": 1,
-    "isNew": true
+    "firstSeenAt": "2026-12-13",
+    "isNew": false,
+    "lastSeenAt": "2026-12-18T17:18:43.539Z"
   },
   {
     "id": "1fe3ae5b2c2422a4",
     "source": "adzuna",
+    "origin": "adzuna:nl",
     "title": "Software Development Engineer in Test (SDET)",
     "company": "TOPIC Embedded Systems",
     "location": "Nederland",
     "remote": false,
-    "url": "https://www.adzuna.nl/land/ad/5997560226?se=4mEsw_v68RG16KWzneXHxQ&utm_medium=api&utm_source=9b7a3075&v=1BC4E1D65BE364B797FEF01F1AD4FBDA766505E2",
+    "url": "https://www.adzuna.nl/land/ad/5997560226?se=xtybGgj78RGDYYfaVJH30w&utm_medium=api&utm_source=9b7a3075&v=1BC4E1D65BE364B797FEF01F1AD4FBDA766505E2",
     "currency": "EUR",
     "tags": [
       "Unknown"
@@ -547,16 +643,19 @@
     "postedAt": "2026-12-10T12:24:01Z",
     "tier": "ic",
     "score": 1,
-    "isNew": true
+    "firstSeenAt": "2026-12-13",
+    "isNew": false,
+    "lastSeenAt": "2026-12-18T17:18:43.539Z"
   },
   {
     "id": "180b1b05aa38772a",
     "source": "adzuna",
+    "origin": "adzuna:nl",
     "title": "QA Engineer",
     "company": "SCOR Group",
     "location": "Nederland",
     "remote": false,
-    "url": "https://www.adzuna.nl/land/ad/5997428217?se=qhbNw_v68RG2Fcg71_W4SA&utm_medium=api&utm_source=9b7a3075&v=E80727EAA61397BEAB592FFC9DC48FAEE54D5966",
+    "url": "https://www.adzuna.nl/land/ad/5997428217?se=XppUGwj78RGyXvd8pZbabg&utm_medium=api&utm_source=9b7a3075&v=E80727EAA61397BEAB592FFC9DC48FAEE54D5966",
     "currency": "EUR",
     "tags": [
       "Unknown"
@@ -564,16 +663,19 @@
     "postedAt": "2026-12-10T11:51:01Z",
     "tier": "ic",
     "score": 1,
-    "isNew": true
+    "firstSeenAt": "2026-12-13",
+    "isNew": false,
+    "lastSeenAt": "2026-12-18T17:18:43.539Z"
   },
   {
     "id": "f75fe595eedcf297",
     "source": "adzuna",
+    "origin": "adzuna:nl",
     "title": "Software Development Engineer in Test",
     "company": "Dropbox, Inc.",
     "location": "Nederland",
     "remote": false,
-    "url": "https://www.adzuna.nl/land/ad/5997416798?se=4mEsw_v68RG16KWzneXHxQ&utm_medium=api&utm_source=9b7a3075&v=9C1877637ACBE32840CAB812BAFD9B8F3C04F112",
+    "url": "https://www.adzuna.nl/land/ad/5997416798?se=xtybGgj78RGDYYfaVJH30w&utm_medium=api&utm_source=9b7a3075&v=9C1877637ACBE32840CAB812BAFD9B8F3C04F112",
     "currency": "EUR",
     "tags": [
       "Unknown"
@@ -581,16 +683,19 @@
     "postedAt": "2026-12-10T11:48:31Z",
     "tier": "ic",
     "score": 1,
-    "isNew": true
+    "firstSeenAt": "2026-12-13",
+    "isNew": false,
+    "lastSeenAt": "2026-12-18T17:18:43.539Z"
   },
   {
     "id": "67645bb5148a822d",
     "source": "adzuna",
+    "origin": "adzuna:nl",
     "title": "Senior Test Automation Engineer",
     "company": "Ndus3",
     "location": "Nederland",
     "remote": false,
-    "url": "https://www.adzuna.nl/land/ad/5997381549?se=4mEsw_v68RG16KWzneXHxQ&utm_medium=api&utm_source=9b7a3075&v=F427FEB08C5893AF7E8545B6E34B6E646157EDAB",
+    "url": "https://www.adzuna.nl/land/ad/5997381549?se=xtybGgj78RGDYYfaVJH30w&utm_medium=api&utm_source=9b7a3075&v=F427FEB08C5893AF7E8545B6E34B6E646157EDAB",
     "currency": "EUR",
     "tags": [
       "Unknown"
@@ -598,7 +703,9 @@
     "postedAt": "2026-12-10T11:43:00Z",
     "tier": "ic",
     "score": 1,
-    "isNew": true
+    "firstSeenAt": "2026-12-13",
+    "isNew": false,
+    "lastSeenAt": "2026-12-18T17:18:43.539Z"
   },
   {
     "id": "3150212399466dc2",
@@ -613,9 +720,12 @@
       "VM - FMC"
     ],
     "postedAt": "2026-12-10T06:55:11-05:00",
+    "origin": "greenhouse:nice:",
     "tier": "ic",
     "score": 1,
-    "isNew": false
+    "firstSeenAt": "2026-12-13",
+    "isNew": false,
+    "lastSeenAt": "2026-12-18T17:18:43.539Z"
   },
   {
     "id": "67fc6beb1ea85662",
@@ -633,9 +743,32 @@
       "$105K – $145.5K • Offers Bonus • Multiple Ranges"
     ],
     "postedAt": "2026-12-07T23:06:37.948+00:00",
+    "origin": "ashby:gridunity:",
     "tier": "ic",
     "score": 1,
-    "isNew": false
+    "firstSeenAt": "2026-12-11",
+    "isNew": false,
+    "lastSeenAt": "2026-12-18T17:18:43.539Z"
+  },
+  {
+    "id": "6e75b7d32e2daba4",
+    "source": "adzuna",
+    "origin": "adzuna:nl",
+    "title": "AI Quality Engineering Architect (Agentic QA)",
+    "company": "Cognizant",
+    "location": "Nederland",
+    "remote": false,
+    "url": "https://www.adzuna.nl/land/ad/6009590783?se=XppUGwj78RGyXvd8pZbabg&utm_medium=api&utm_source=9b7a3075&v=5BD5ABD19E6E1685D3636553CF89E5083F400643",
+    "currency": "EUR",
+    "tags": [
+      "Unknown"
+    ],
+    "postedAt": "2026-12-07",
+    "tier": "ic",
+    "score": 1,
+    "firstSeenAt": "2026-12-07",
+    "isNew": false,
+    "lastSeenAt": "2026-12-18T17:18:43.539Z"
   },
   {
     "id": "a98e586173c9a2d6",
@@ -652,10 +785,12 @@
       "Contract"
     ],
     "postedAt": "2026-12-04T02:56:52.945+00:00",
+    "origin": "ashby:trust-wallet:",
     "tier": "ic",
     "score": 1,
-    "repostCount": 2,
-    "isNew": false
+    "firstSeenAt": "2026-11-25",
+    "isNew": false,
+    "lastSeenAt": "2026-12-18T17:18:43.539Z"
   },
   {
     "id": "10b4c01fdb2c8f49",
@@ -672,10 +807,12 @@
       "FullTime"
     ],
     "postedAt": "2026-12-02T15:34:25.652+00:00",
+    "origin": "ashby:playson:",
     "tier": "ic",
     "score": 1,
-    "repostCount": 5,
-    "isNew": false
+    "firstSeenAt": "2026-10-09",
+    "isNew": false,
+    "lastSeenAt": "2026-12-18T17:18:43.539Z"
   },
   {
     "id": "818fc069c41d9c68",
@@ -693,10 +830,12 @@
       "Information Technology And Services"
     ],
     "postedAt": "2026-11-30T15:06:09.524Z",
+    "origin": "smartrecruiters:topdesk:",
     "tier": "ic",
     "score": 1,
-    "repostCount": 3,
-    "isNew": false
+    "firstSeenAt": "2026-10-16",
+    "isNew": false,
+    "lastSeenAt": "2026-12-18T17:18:43.539Z"
   },
   {
     "id": "093e98525d2c4442",
@@ -715,10 +854,12 @@
       "Remote"
     ],
     "postedAt": "2026-11-26T13:27:26.838Z",
+    "origin": "lever:wise-integration:",
     "tier": "ic",
     "score": 1,
-    "repostCount": 2,
-    "isNew": false
+    "firstSeenAt": "2026-11-26",
+    "isNew": false,
+    "lastSeenAt": "2026-12-18T17:18:43.539Z"
   },
   {
     "id": "256238534ae25b70",
@@ -735,10 +876,12 @@
       "Dairy"
     ],
     "postedAt": "2026-11-25T09:11:07.665Z",
+    "origin": "smartrecruiters:lely1:",
     "tier": "ic",
     "score": 1,
-    "repostCount": 2,
-    "isNew": false
+    "firstSeenAt": "2026-11-25",
+    "isNew": false,
+    "lastSeenAt": "2026-12-18T17:18:43.539Z"
   },
   {
     "id": "e7603eb5f4fdaa48",
@@ -750,9 +893,12 @@
     "remote": true,
     "url": "https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Remote/Senior-Quality-Assurance-Engineer_JR101417",
     "tags": [],
+    "origin": "workday:recar:slatecareers",
     "tier": "ic",
     "score": 1,
-    "isNew": false
+    "firstSeenAt": "2026-12-11",
+    "isNew": false,
+    "lastSeenAt": "2026-12-18T17:18:43.539Z"
   },
   {
     "id": "57e51a456e8a0738",
@@ -768,8 +914,11 @@
       "Full-time"
     ],
     "postedAt": "2026-12-15T12:20:03.895Z",
+    "origin": "lever:jobgether:",
     "tier": "ic",
     "score": 0.5,
-    "isNew": false
+    "firstSeenAt": "2026-12-16",
+    "isNew": false,
+    "lastSeenAt": "2026-12-18T17:18:43.539Z"
   }
 ]
