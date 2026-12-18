@@ -31,11 +31,12 @@ export function renderHtml(jobs: EJob[], nlTerms: string[] = []): string {
     const nl = matchAny((j.location || "").toLowerCase(), nlTerms);
     const tier = j.tier || "";
     return `
-    <article class="card${j.isNew ? " new" : ""}" data-nl="${nl ? 1 : 0}" data-remote="${j.remote ? 1 : 0}" data-new="${j.isNew ? 1 : 0}" data-tier="${esc(tier)}" data-source="${esc(j.source)}">
+    <article class="card${j.isNew ? " new" : ""}${j.boardCheck === "not-on-employer-board" ? " stale" : ""}" data-nl="${nl ? 1 : 0}" data-remote="${j.remote ? 1 : 0}" data-new="${j.isNew ? 1 : 0}" data-tier="${esc(tier)}" data-source="${esc(j.source)}">
       <div class="top">
         ${tier ? `<span class="tier ${esc(tier)}">${esc(tier)}</span>` : ""}
         <a class="title" href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a>
         ${j.isNew ? '<span class="badge">NEW</span>' : ""}
+        ${j.relistedAfterDays ? `<span class="badge back" title="seen before, then gone for ${j.relistedAfterDays} days">BACK</span>` : ""}
       </div>
       <div class="meta">
         <strong>${esc(j.company)}</strong>
@@ -43,7 +44,11 @@ export function renderHtml(jobs: EJob[], nlTerms: string[] = []): string {
         ${j.otherLocations ? `<span class="pill locs">+${j.otherLocations} other locations</span>` : ""}
         ${j.remote ? '<span class="pill">remote</span>' : ""}
         ${j.languageRequirement ? `<span class="lang">${esc(j.languageRequirement)}</span>` : ""}
-        ${j.repostCount ? `<span class="repost" title="seen in ${j.repostCount} separate listings — this role gets re-advertised">reposted ×${j.repostCount}</span>` : ""}
+        ${j.repostCount ? `<span class="repost" title="listed ${j.repostCount} separate times, with gaps of two weeks or more in between">reposted ×${j.repostCount}</span>` : ""}
+        ${j.boardCheck === "not-on-employer-board" ? '<span class="warn" title="this aggregator ad is not on the employer\'s own careers board, which Job Radar also reads">not on employer\'s board — likely closed</span>' : ""}
+        ${j.boardCheck === "on-employer-board" ? '<span class="ok" title="link goes to the employer\'s own posting">on employer\'s board</span>' : ""}
+        ${j.carried ? '<span class="pill" title="its source failed this run, so this is the last copy seen">kept from last run</span>' : ""}
+        ${j.firstSeenAt ? `<span class="seen" title="first seen by Job Radar">since ${esc(j.firstSeenAt)}</span>` : ""}
         <span class="src">${esc(j.source)}</span>
         ${salary(j) ? `<span class="sal">${esc(salary(j))}</span>` : ""}
       </div>
@@ -88,6 +93,11 @@ export function renderHtml(jobs: EJob[], nlTerms: string[] = []): string {
   .tier.ic{background:#eef1f5;color:#6b7280;border-color:#e3e6ea}
   .lang{border:1px solid #fbcfe8;background:#fdf2f8;color:#9d174d;padding:1px 7px;
     border-radius:20px;font-size:11px}
+  .badge.back{background:#7c3aed}
+  .card.stale{opacity:.6}
+  .warn{border:1px solid #fecaca;background:#fef2f2;color:#991b1b;padding:1px 7px;border-radius:20px;font-size:11px}
+  .ok{border:1px solid #bbf7d0;background:#f0fdf4;color:#166534;padding:1px 7px;border-radius:20px;font-size:11px}
+  .seen{font-size:11px}
   .repost{border:1px solid #fed7aa;background:#fff7ed;color:#9a3412;padding:1px 7px;
     border-radius:20px;font-size:11px}
   .pill.locs{border-color:#c7d2fe;background:#eef2ff;color:#3730a3}

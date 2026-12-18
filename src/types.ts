@@ -28,7 +28,14 @@ export interface Job {
   score?: number;        // tier weight, after promotion/demotion adjustments
   otherLocations?: number; // cross-posting collapse: N further locations folded in
   languageRequirement?: string; // detected language demand (e.g. "C2", "native Dutch")
-  repostCount?: number;  // times this role has been re-listed (>=2 sightings); annotation only
+  repostCount?: number;  // separate listings of this role seen (>=2); annotation only
+  origin?: string;       // what produced it: a boardKey, "adzuna:nl", "arbeitnow"… (carry-forward)
+  lastSeenAt?: string;   // ISO time a source last actually returned it
+  firstSeenAt?: string;  // YYYY-MM-DD this role was first seen by Job Radar (role-state)
+  isNew?: boolean;       // first sighting ever (within the role-state TTL)
+  relistedAfterDays?: number; // seen before, then absent this many days, now back
+  carried?: boolean;     // not fetched this run: its source failed, so last run's copy is shown
+  boardCheck?: "on-employer-board" | "not-on-employer-board"; // aggregator role vs the employer's own ATS
 }
 
 // A company career board we know how to harvest directly.
@@ -45,6 +52,7 @@ export interface Board {
   firstSeen: string;     // ISO date the board entered the registry
   lastOk?: string;       // ISO date of last successful harvest
   fails?: number;        // consecutive harvest failures (reset to 0 on success)
+  lastTry?: string;      // ISO date of the last harvest attempt (drives back-off)
 }
 
 // Location policy: in-person and hybrid roles are restricted to onsiteCountries;

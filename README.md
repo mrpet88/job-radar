@@ -1,7 +1,7 @@
 # Job Radar — prototype
 
 Fetches career opportunities directly from job-board APIs (not LinkedIn scraping),
-filters by your criteria, dedupes, flags **new** postings since the last run, and
+filters by your criteria, dedupes, flags roles it has **never seen before**, and
 writes a static dashboard (`data/index.html`) + raw data (`data/jobs.json`).
 
 ## Why this approach
@@ -155,8 +155,8 @@ Edit `src/config.ts`:
 3. Settings → Pages → Source: GitHub Actions.
 4. The workflow runs once daily (09:30 UTC), commits everything under `data/`, emails
    the new roles, and publishes the dashboard to your Pages URL. "NEW" detection works
-   because the previous `jobs.json` is committed and diffed each run — same for the
-   board registry, probe results and repost history.
+   because `data/role-state.json` is committed each run — same for the board
+   registry, probe results and screen verdicts.
 
 ## AI screen (optional)
 Keyword matching can't tell a QA engineering manager from a backend one, and the
@@ -208,34 +208,54 @@ banner-marked so it can't be mistaken for real finds. Locally that's
 local runs never send mail.
 
 ## How "new" detection works
-Each job gets a stable id = `sha1(source|company|title|location)`. On each run the
-collector loads the previous `jobs.json`, and any id not seen before is flagged
-`isNew` and sorted to the top. `data/boards.json` is the growing registry of company
-ATS boards discovered so far — it's harvested in full every run, so the search key is
-only spent finding *new* boards.
+Each job gets a stable id = `sha1(source|company|title|location)`, and each *role* a
+key of normalised title + company, so the same role from Adzuna and from the
+employer's board is one role. `data/role-state.json` keeps, per role, its first and
+last sighting and how many separate listings it has had:
 
-## How repost detection works
-Some employers (NL consultancies especially) recycle the same listing over and over,
-which reads as a steady stream of openings but is often one role being re-advertised.
-`data/seen-history.json` records sighting dates per role (normalised title + company).
-A new sighting is only appended when the previous one is **more than 14 days old** — a
-role that simply stays listed is one continuous posting, not a repost — and sightings
-older than 90 days are pruned. Two or more sightings show as a `reposted ×N` badge.
+- **NEW**: never seen before (or not seen for 120 days). Only these lead the digest.
+- **BACK**: seen before, absent for **more than 14 days**, listed again. These get their
+  own digest section, and each return counts towards the `reposted ×N` badge.
+- Anything else is still listed, or dropped off for a few days because a source
+  hiccuped. It is never mailed again.
 
-Like the language-requirement badge, this is **annotation only and never filtered on**:
-a repost says something about the employer, not about whether the role is worth
-applying to.
+(Before this, "new" meant "not in the previous `jobs.json`", so a one-day Adzuna 503
+re-mailed every Adzuna role the next day.)
+
+## Failing sources and boards
+- **Carry-forward.** Every job remembers its origin (a board, `adzuna:nl`, `arbeitnow`…).
+  When an origin fails, is backing off or has no key, last run's roles from it stay on
+  the dashboard for up to 3 days, tagged "kept from last run", instead of vanishing.
+- **Board back-off.** A 404/410 twice in a row prunes and denylists a board. Any other
+  failure (429, 5xx, timeout) says nothing about the board: it backs off for 1, 2, 4,
+  then 7 days, and is only dropped after 10 straight failures and 30 days without a
+  success. The run log breaks transient failures down by vendor and status.
+
+## Aggregator roles vs the employer's own board
+Aggregators (Adzuna especially) keep ads alive after the employer has closed them,
+and Adzuna re-stamps their dates. Two checks catch that:
+
+- **Employer board check.** When Job Radar also harvests the employer's own ATS board,
+  an aggregator role found on it gets the employer's link (`on employer's board`), and
+  one missing from it is flagged `not on employer's board — likely closed`. It is kept
+  but sinks, and the digest lists it under "Probably closed" instead of as new. Workday
+  boards capped at 100 postings and SuccessFactors can confirm a role but never rule
+  one out.
+- **Age by first sighting.** An aggregator role is dated by the older of its source
+  date and the day Job Radar first saw it, so `maxAgeDays` applies even when the
+  source re-dates the ad.
 
 ## Data files
 | File | What it holds |
 | --- | --- |
-| `jobs.json` | The current matched set (also the baseline for "new" detection) |
+| `jobs.json` | The current matched set (also the carry-forward pool when a source fails) |
 | `index.html` | The generated dashboard |
 | `boards.json` | Registry of known company ATS boards |
 | `dead.json` | Boards that 404'd, denylisted so discovery stops re-adding them (45-day TTL) |
 | `discovery-state.json` | Where the rotating search-query window resumes |
 | `probe-state.json` | Which `probeCompanies` resolved, and when each was last tried |
-| `seen-history.json` | Sighting dates per role, for repost detection |
+| `role-state.json` | First/last sighting and listing count per role: new, relisted and repost detection |
+| `seen-history.json` | Legacy repost history, read once to seed `role-state.json` |
 | `screen-state.json` | AI-screen verdict (reason code) per job id, plus the profile hash |
 
 All are committed by CI each run — the history *is* the state.
