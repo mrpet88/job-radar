@@ -11,13 +11,35 @@
     "tags": [
       "Tech Operations"
     ],
-    "postedAt": "2026-12-22T11:49:03-05:00",
+    "postedAt": "2026-12-23T09:31:04-05:00",
     "origin": "greenhouse:justmarkets:",
     "tier": "lead",
     "score": 10,
     "firstSeenAt": "2026-12-18",
     "isNew": false,
-    "lastSeenAt": "2026-12-22T17:00:24.829Z"
+    "lastSeenAt": "2026-12-23T16:45:35.823Z"
+  },
+  {
+    "id": "58f068b571bff822",
+    "source": "recruitee",
+    "vendor": "recruitee",
+    "title": "QA lead (AI-first)",
+    "company": "Time Doctor",
+    "location": "Remote job",
+    "remote": true,
+    "url": "https://timedoctor.careers/o/qa-lead-ai-first",
+    "tags": [
+      "Engineering",
+      "fulltime_permanent",
+      "engineering"
+    ],
+    "postedAt": "2026-12-23T06:55:22.000Z",
+    "origin": "recruitee:timedoctor:",
+    "tier": "lead",
+    "score": 10,
+    "firstSeenAt": "2026-12-23",
+    "isNew": true,
+    "lastSeenAt": "2026-12-23T16:45:35.823Z"
   },
   {
     "id": "0729e5e154b94971",
@@ -36,8 +58,8 @@
     "tier": "lead",
     "score": 10,
     "firstSeenAt": "2026-12-22",
-    "isNew": true,
-    "lastSeenAt": "2026-12-22T17:00:24.829Z"
+    "isNew": false,
+    "lastSeenAt": "2026-12-23T16:45:35.823Z"
   },
   {
     "id": "03b2c7785effc986",
@@ -57,7 +79,7 @@
     "score": 10,
     "firstSeenAt": "2026-09-24",
     "isNew": false,
-    "lastSeenAt": "2026-12-22T17:00:24.829Z"
+    "lastSeenAt": "2026-12-23T16:45:35.823Z"
   },
   {
     "id": "f5c1cdd232994ee9",
@@ -77,73 +99,7 @@
     "score": 10,
     "firstSeenAt": "2026-12-04",
     "isNew": false,
-    "lastSeenAt": "2026-12-22T17:00:24.829Z"
-  },
-  {
-    "id": "9bd119d049a70fd6",
-    "source": "smartrecruiters",
-    "vendor": "smartrecruiters",
-    "title": "Senior Product Manager, Customer Service Platform (m/f/d)",
-    "company": "Redcare Pharmacy",
-    "location": "Sevenum, , Netherlands",
-    "remote": false,
-    "url": "https://jobs.smartrecruiters.com/Redcare-Pharmacy/744000168551858",
-    "tags": [
-      "Analyst",
-      "Full-time",
-      "Pharmaceuticals"
-    ],
-    "postedAt": "2026-12-22T15:05:40.798Z",
-    "origin": "smartrecruiters:redcare-pharmacy:",
-    "tier": "adjacent",
-    "score": 5,
-    "firstSeenAt": "2026-12-22",
-    "isNew": true,
-    "lastSeenAt": "2026-12-22T17:00:24.829Z"
-  },
-  {
-    "id": "4f3ed04b39c21d85",
-    "source": "recruitee",
-    "vendor": "recruitee",
-    "title": "Senior Product Manager",
-    "company": "GreenFlux",
-    "location": "Amsterdam, Noord-Holland, Netherlands",
-    "remote": false,
-    "url": "https://greenflux.recruitee.com/o/senior-product-manager-1",
-    "tags": [
-      "Product Management",
-      "fulltime_permanent",
-      "engineering"
-    ],
-    "postedAt": "2026-12-22T12:41:20.000Z",
-    "origin": "recruitee:greenflux:",
-    "tier": "adjacent",
-    "score": 5,
-    "firstSeenAt": "2026-12-22",
-    "isNew": true,
-    "lastSeenAt": "2026-12-22T17:00:24.829Z"
-  },
-  {
-    "id": "cc0140d6550717ff",
-    "source": "smartrecruiters",
-    "vendor": "smartrecruiters",
-    "title": "Senior Consultant - Wind Operations & Maintenance",
-    "company": "Ramboll",
-    "location": "Rotterdam, , Netherlands",
-    "remote": false,
-    "url": "https://jobs.smartrecruiters.com/Ramboll3/744000168491799",
-    "tags": [
-      "Engineering",
-      "Full-time",
-      "Civil Engineering"
-    ],
-    "postedAt": "2026-12-22T10:26:09.940Z",
-    "origin": "smartrecruiters:ramboll3:",
-    "tier": "adjacent",
-    "score": 5,
-    "firstSeenAt": "2026-12-22",
-    "isNew": true,
-    "lastSeenAt": "2026-12-22T17:00:24.829Z"
+    "lastSeenAt": "2026-12-23T16:45:35.823Z"
   },
   {
     "id": "78e1b0e60182e554",
@@ -163,47 +119,7 @@
     "score": 5,
     "firstSeenAt": "2026-11-12",
     "isNew": false,
-    "lastSeenAt": "2026-12-22T17:00:24.829Z"
-  },
-  {
-    "id": "daacfee02ef7a2c5",
-    "source": "greenhouse",
-    "vendor": "greenhouse",
-    "title": "Pre-sales Manager - Digital Natives and Startups",
-    "company": "Databricks",
-    "location": "Amsterdam, Netherlands; London, United Kingdom; Paris, France",
-    "remote": false,
-    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8982611002",
-    "tags": [
-      "Field Engineering - Other"
-    ],
-    "postedAt": "2026-12-22T08:57:20-05:00",
-    "origin": "greenhouse:databricks:",
-    "tier": "adjacent",
-    "score": 5,
-    "firstSeenAt": "2026-12-22",
-    "isNew": true,
-    "lastSeenAt": "2026-12-22T17:00:24.829Z"
-  },
-  {
-    "id": "6d489ecf294a5664",
-    "source": "greenhouse",
-    "vendor": "greenhouse",
-    "title": "Project Manager III-Federal Engineering and Design",
-    "company": "Olsson",
-    "location": "Remote",
-    "remote": true,
-    "url": "https://job-boards.greenhouse.io/olsson/jobs/5517727008",
-    "tags": [
-      "Federal"
-    ],
-    "postedAt": "2026-12-21T17:14:13-05:00",
-    "origin": "greenhouse:olsson:",
-    "tier": "adjacent",
-    "score": 5,
-    "firstSeenAt": "2026-12-22",
-    "isNew": true,
-    "lastSeenAt": "2026-12-22T17:00:24.829Z"
+    "lastSeenAt": "2026-12-23T16:45:35.823Z"
   },
   {
     "id": "4b080905489ab2b6",
@@ -223,7 +139,7 @@
     "score": 5,
     "firstSeenAt": "2026-12-02",
     "isNew": false,
-    "lastSeenAt": "2026-12-22T17:00:24.829Z"
+    "lastSeenAt": "2026-12-23T16:45:35.823Z"
   },
   {
     "id": "99a5878feb62e5b8",
@@ -245,31 +161,7 @@
     "score": 5,
     "firstSeenAt": "2026-12-18",
     "isNew": false,
-    "lastSeenAt": "2026-12-22T17:00:24.829Z"
-  },
-  {
-    "id": "2b35a62d13373752",
-    "source": "lever",
-    "vendor": "lever",
-    "title": "Preconstruction Engineering Manager",
-    "company": "Networkconnex",
-    "location": "Remote",
-    "remote": true,
-    "url": "https://jobs.lever.co/networkconnex/61387402-9a10-4b4b-b5bb-52ed68483ef8",
-    "salaryMin": 145000,
-    "salaryMax": 170000,
-    "currency": "USD",
-    "tags": [
-      "Preconstruction",
-      "Full Time (F)"
-    ],
-    "postedAt": "2026-12-18T00:13:52.740Z",
-    "origin": "lever:networkconnex:",
-    "tier": "adjacent",
-    "score": 5,
-    "firstSeenAt": "2026-12-22",
-    "isNew": true,
-    "lastSeenAt": "2026-12-22T17:00:24.829Z"
+    "lastSeenAt": "2026-12-23T16:45:35.823Z"
   },
   {
     "id": "a1bb02553c6440e4",
@@ -292,7 +184,7 @@
     "score": 5,
     "firstSeenAt": "2026-12-18",
     "isNew": false,
-    "lastSeenAt": "2026-12-22T17:00:24.829Z"
+    "lastSeenAt": "2026-12-23T16:45:35.823Z"
   },
   {
     "id": "23845a353e0650cb",
@@ -313,7 +205,7 @@
     "score": 5,
     "firstSeenAt": "2026-11-09",
     "isNew": false,
-    "lastSeenAt": "2026-12-22T17:00:24.829Z"
+    "lastSeenAt": "2026-12-23T16:45:35.823Z"
   },
   {
     "id": "8dceb3c6672e447d",
@@ -333,68 +225,7 @@
     "score": 5,
     "firstSeenAt": "2026-12-08",
     "isNew": false,
-    "lastSeenAt": "2026-12-22T17:00:24.829Z"
-  },
-  {
-    "id": "63b1b1ad9768f94b",
-    "source": "workday",
-    "vendor": "workday",
-    "title": "Tech Lead/Manager, Software Engineering (Remote)",
-    "company": "Cengage",
-    "location": "2 Locations",
-    "remote": true,
-    "url": "https://cengage.wd5.myworkdayjobs.com/CengageNorthAmericaCareers/job/Massachusetts-USA/Manager--Software-Engineering_R2026-250",
-    "tags": [],
-    "origin": "workday:cengage:cengagenorthamericacareers",
-    "tier": "adjacent",
-    "score": 5,
-    "firstSeenAt": "2026-12-20",
-    "isNew": false,
-    "lastSeenAt": "2026-12-20T15:20:52.280Z",
-    "carried": true
-  },
-  {
-    "id": "4d0f79a7af1ac4b5",
-    "source": "lever",
-    "vendor": "lever",
-    "title": "Engineering Manager, Enterprise Delivery",
-    "company": "Jobgether",
-    "location": "Netherlands",
-    "remote": true,
-    "url": "https://jobs.lever.co/jobgether/59996418-69a6-4b38-86e4-82da224983fd",
-    "tags": [
-      "IT",
-      "Full-time"
-    ],
-    "postedAt": "2026-12-15T13:29:35.188Z",
-    "origin": "lever:jobgether:",
-    "tier": "adjacent",
-    "score": 2.5,
-    "firstSeenAt": "2026-12-16",
-    "isNew": false,
-    "lastSeenAt": "2026-12-22T17:00:24.829Z"
-  },
-  {
-    "id": "e64db92b66931a8c",
-    "source": "recruitee",
-    "vendor": "recruitee",
-    "title": "QA Compliance Specialist",
-    "company": "Intersnack Nederland BV",
-    "location": "Doetinchem, Gelderland, Nederland",
-    "remote": false,
-    "url": "https://intersnacknederlandbv.recruitee.com/o/qa-compliance-specialist",
-    "tags": [
-      "Op kantoor",
-      "fulltime_fixed_term",
-      "manufacturing"
-    ],
-    "postedAt": "2026-12-22T15:31:40.000Z",
-    "origin": "recruitee:intersnacknederlandbv:",
-    "tier": "ic",
-    "score": 1,
-    "firstSeenAt": "2026-12-22",
-    "isNew": true,
-    "lastSeenAt": "2026-12-22T17:00:24.829Z"
+    "lastSeenAt": "2026-12-23T16:45:35.823Z"
   },
   {
     "id": "7b601deb7b38b9cc",
@@ -413,32 +244,8 @@
     "tier": "ic",
     "score": 1,
     "firstSeenAt": "2026-12-22",
-    "isNew": true,
-    "lastSeenAt": "2026-12-22T17:00:24.829Z"
-  },
-  {
-    "id": "d5775938a92266dc",
-    "source": "lever",
-    "vendor": "lever",
-    "title": "Quality Engineer II",
-    "company": "Alltrails",
-    "location": "Remote",
-    "remote": true,
-    "url": "https://jobs.lever.co/alltrails/901de36d-de81-48ee-afd3-c5791edd6f2d",
-    "salaryMin": 110000,
-    "salaryMax": 135000,
-    "currency": "USD",
-    "tags": [
-      "Engineering",
-      "Full-time"
-    ],
-    "postedAt": "2026-12-21T20:56:49.737Z",
-    "origin": "lever:alltrails:",
-    "tier": "ic",
-    "score": 1,
-    "firstSeenAt": "2026-12-22",
-    "isNew": true,
-    "lastSeenAt": "2026-12-22T17:00:24.829Z"
+    "isNew": false,
+    "lastSeenAt": "2026-12-23T16:45:35.823Z"
   },
   {
     "id": "d9f33ed3f845cda0",
@@ -463,7 +270,7 @@
     "repostCount": 2,
     "firstSeenAt": "2026-09-22",
     "isNew": false,
-    "lastSeenAt": "2026-12-22T17:00:24.829Z"
+    "lastSeenAt": "2026-12-23T16:45:35.823Z"
   },
   {
     "id": "15b49c99f10fe06a",
@@ -486,7 +293,7 @@
     "score": 1,
     "firstSeenAt": "2026-12-18",
     "isNew": false,
-    "lastSeenAt": "2026-12-22T17:00:24.829Z"
+    "lastSeenAt": "2026-12-23T16:45:35.823Z"
   },
   {
     "id": "0b2cbbfac9931f36",
@@ -509,7 +316,7 @@
     "score": 1,
     "firstSeenAt": "2026-12-17",
     "isNew": false,
-    "lastSeenAt": "2026-12-22T17:00:24.829Z"
+    "lastSeenAt": "2026-12-23T16:45:35.823Z"
   },
   {
     "id": "3056707fe358f9fa",
@@ -532,7 +339,7 @@
     "score": 1,
     "firstSeenAt": "2026-12-17",
     "isNew": false,
-    "lastSeenAt": "2026-12-22T17:00:24.829Z"
+    "lastSeenAt": "2026-12-23T16:45:35.823Z"
   },
   {
     "id": "3150212399466dc2",
@@ -552,7 +359,7 @@
     "score": 1,
     "firstSeenAt": "2026-12-13",
     "isNew": false,
-    "lastSeenAt": "2026-12-22T17:00:24.829Z"
+    "lastSeenAt": "2026-12-23T16:45:35.823Z"
   },
   {
     "id": "67fc6beb1ea85662",
@@ -575,7 +382,29 @@
     "score": 1,
     "firstSeenAt": "2026-12-11",
     "isNew": false,
-    "lastSeenAt": "2026-12-22T17:00:24.829Z"
+    "lastSeenAt": "2026-12-23T16:45:35.823Z"
+  },
+  {
+    "id": "612951333fa0bcc1",
+    "source": "adzuna",
+    "origin": "adzuna:nl",
+    "title": "Quality Assurance Engineer",
+    "company": "SSC Space",
+    "location": "Nederland",
+    "remote": false,
+    "url": "https://www.adzuna.nl/details/5991375368?utm_medium=api&utm_source=9b7a3075",
+    "currency": "EUR",
+    "tags": [
+      "Unknown"
+    ],
+    "postedAt": "2026-12-05T18:21:24Z",
+    "tier": "ic",
+    "score": 1,
+    "repostCount": 2,
+    "firstSeenAt": "2026-12-07",
+    "isNew": false,
+    "relistedAfterDays": 16,
+    "lastSeenAt": "2026-12-23T16:45:35.823Z"
   },
   {
     "id": "6e75b7d32e2daba4",
@@ -595,7 +424,7 @@
     "score": 1,
     "firstSeenAt": "2026-12-07",
     "isNew": false,
-    "lastSeenAt": "2026-12-22T17:00:24.829Z"
+    "lastSeenAt": "2026-12-23T16:45:35.823Z"
   },
   {
     "id": "a98e586173c9a2d6",
@@ -617,7 +446,7 @@
     "score": 1,
     "firstSeenAt": "2026-11-25",
     "isNew": false,
-    "lastSeenAt": "2026-12-22T17:00:24.829Z"
+    "lastSeenAt": "2026-12-23T16:45:35.823Z"
   },
   {
     "id": "10b4c01fdb2c8f49",
@@ -639,7 +468,7 @@
     "score": 1,
     "firstSeenAt": "2026-10-09",
     "isNew": false,
-    "lastSeenAt": "2026-12-22T17:00:24.829Z"
+    "lastSeenAt": "2026-12-23T16:45:35.823Z"
   },
   {
     "id": "818fc069c41d9c68",
@@ -662,7 +491,7 @@
     "score": 1,
     "firstSeenAt": "2026-10-16",
     "isNew": false,
-    "lastSeenAt": "2026-12-22T17:00:24.829Z"
+    "lastSeenAt": "2026-12-23T16:45:35.823Z"
   },
   {
     "id": "f01fe9980cb0a9ba",
@@ -683,32 +512,7 @@
     "repostCount": 2,
     "firstSeenAt": "2026-11-26",
     "isNew": false,
-    "relistedAfterDays": 26,
-    "lastSeenAt": "2026-12-22T17:00:24.829Z"
-  },
-  {
-    "id": "093e98525d2c4442",
-    "source": "lever",
-    "vendor": "lever",
-    "title": "Technical QA Engineer (B2B Contract | Remote, Lithuania). EU based candidates only",
-    "company": "Wise Integration",
-    "location": "Remote",
-    "remote": true,
-    "url": "https://jobs.lever.co/wise-integration/c9c4c31c-a615-4a08-bce5-25ce680895a3",
-    "salaryMin": 28,
-    "salaryMax": 42,
-    "currency": "EUR",
-    "tags": [
-      "Testing",
-      "Remote"
-    ],
-    "postedAt": "2026-11-26T13:27:26.838Z",
-    "origin": "lever:wise-integration:",
-    "tier": "ic",
-    "score": 1,
-    "firstSeenAt": "2026-11-26",
-    "isNew": false,
-    "lastSeenAt": "2026-12-22T17:00:24.829Z"
+    "lastSeenAt": "2026-12-23T16:45:35.823Z"
   },
   {
     "id": "256238534ae25b70",
@@ -730,7 +534,7 @@
     "score": 1,
     "firstSeenAt": "2026-11-25",
     "isNew": false,
-    "lastSeenAt": "2026-12-22T17:00:24.829Z"
+    "lastSeenAt": "2026-12-23T16:45:35.823Z"
   },
   {
     "id": "e7603eb5f4fdaa48",
@@ -747,27 +551,27 @@
     "score": 1,
     "firstSeenAt": "2026-12-11",
     "isNew": false,
-    "lastSeenAt": "2026-12-22T17:00:24.829Z"
+    "lastSeenAt": "2026-12-23T16:45:35.823Z"
   },
   {
-    "id": "57e51a456e8a0738",
+    "id": "42fe600a38de5bbe",
     "source": "lever",
     "vendor": "lever",
-    "title": "AI Systems & Automation Engineer",
+    "title": "QA & Verifications Specialist",
     "company": "Jobgether",
     "location": "Netherlands",
     "remote": true,
-    "url": "https://jobs.lever.co/jobgether/814fecd5-7e02-469c-a8d8-dd1092ba0dbc",
+    "url": "https://jobs.lever.co/jobgether/a2779771-bb08-44b8-bd71-4ff71cd5434b",
     "tags": [
       "IT",
       "Full-time"
     ],
-    "postedAt": "2026-12-15T12:20:03.895Z",
+    "postedAt": "2026-12-23T11:51:21.900Z",
     "origin": "lever:jobgether:",
     "tier": "ic",
     "score": 0.5,
-    "firstSeenAt": "2026-12-16",
-    "isNew": false,
-    "lastSeenAt": "2026-12-22T17:00:24.829Z"
+    "firstSeenAt": "2026-12-23",
+    "isNew": true,
+    "lastSeenAt": "2026-12-23T16:45:35.823Z"
   }
 ]
