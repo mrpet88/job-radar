@@ -11,13 +11,13 @@
     "tags": [
       "Tech Operations"
     ],
-    "postedAt": "2026-12-23T09:31:04-05:00",
+    "postedAt": "2026-12-24T09:39:32-05:00",
     "origin": "greenhouse:justmarkets:",
     "tier": "lead",
     "score": 10,
     "firstSeenAt": "2026-12-18",
     "isNew": false,
-    "lastSeenAt": "2026-12-23T16:45:35.823Z"
+    "lastSeenAt": "2026-12-24T16:39:19.893Z"
   },
   {
     "id": "58f068b571bff822",
@@ -38,8 +38,8 @@
     "tier": "lead",
     "score": 10,
     "firstSeenAt": "2026-12-23",
-    "isNew": true,
-    "lastSeenAt": "2026-12-23T16:45:35.823Z"
+    "isNew": false,
+    "lastSeenAt": "2026-12-24T16:39:19.893Z"
   },
   {
     "id": "0729e5e154b94971",
@@ -59,7 +59,7 @@
     "score": 10,
     "firstSeenAt": "2026-12-22",
     "isNew": false,
-    "lastSeenAt": "2026-12-23T16:45:35.823Z"
+    "lastSeenAt": "2026-12-24T16:39:19.893Z"
   },
   {
     "id": "03b2c7785effc986",
@@ -79,7 +79,7 @@
     "score": 10,
     "firstSeenAt": "2026-09-24",
     "isNew": false,
-    "lastSeenAt": "2026-12-23T16:45:35.823Z"
+    "lastSeenAt": "2026-12-24T16:39:19.893Z"
   },
   {
     "id": "f5c1cdd232994ee9",
@@ -99,7 +99,7 @@
     "score": 10,
     "firstSeenAt": "2026-12-04",
     "isNew": false,
-    "lastSeenAt": "2026-12-23T16:45:35.823Z"
+    "lastSeenAt": "2026-12-24T16:39:19.893Z"
   },
   {
     "id": "78e1b0e60182e554",
@@ -119,7 +119,7 @@
     "score": 5,
     "firstSeenAt": "2026-11-12",
     "isNew": false,
-    "lastSeenAt": "2026-12-23T16:45:35.823Z"
+    "lastSeenAt": "2026-12-24T16:39:19.893Z"
   },
   {
     "id": "4b080905489ab2b6",
@@ -139,7 +139,7 @@
     "score": 5,
     "firstSeenAt": "2026-12-02",
     "isNew": false,
-    "lastSeenAt": "2026-12-23T16:45:35.823Z"
+    "lastSeenAt": "2026-12-24T16:39:19.893Z"
   },
   {
     "id": "99a5878feb62e5b8",
@@ -161,7 +161,7 @@
     "score": 5,
     "firstSeenAt": "2026-12-18",
     "isNew": false,
-    "lastSeenAt": "2026-12-23T16:45:35.823Z"
+    "lastSeenAt": "2026-12-24T16:39:19.893Z"
   },
   {
     "id": "a1bb02553c6440e4",
@@ -179,12 +179,11 @@
     ],
     "postedAt": "2026-12-17T16:10:21.155+00:00",
     "origin": "ashby:clickhouse:",
-    "otherLocations": 1,
     "tier": "adjacent",
     "score": 5,
     "firstSeenAt": "2026-12-18",
     "isNew": false,
-    "lastSeenAt": "2026-12-23T16:45:35.823Z"
+    "lastSeenAt": "2026-12-24T16:39:19.893Z"
   },
   {
     "id": "23845a353e0650cb",
@@ -205,7 +204,7 @@
     "score": 5,
     "firstSeenAt": "2026-11-09",
     "isNew": false,
-    "lastSeenAt": "2026-12-23T16:45:35.823Z"
+    "lastSeenAt": "2026-12-24T16:39:19.893Z"
   },
   {
     "id": "8dceb3c6672e447d",
@@ -225,27 +224,7 @@
     "score": 5,
     "firstSeenAt": "2026-12-08",
     "isNew": false,
-    "lastSeenAt": "2026-12-23T16:45:35.823Z"
-  },
-  {
-    "id": "7b601deb7b38b9cc",
-    "source": "adzuna",
-    "origin": "adzuna:nl",
-    "title": "QA Automation Engineer",
-    "company": "TBAuctions",
-    "location": "Oud West, Amsterdam",
-    "remote": false,
-    "url": "https://www.adzuna.nl/details/6016470436?utm_medium=api&utm_source=9b7a3075",
-    "currency": "EUR",
-    "tags": [
-      "Unknown"
-    ],
-    "postedAt": "2026-12-22T02:42:58Z",
-    "tier": "ic",
-    "score": 1,
-    "firstSeenAt": "2026-12-22",
-    "isNew": false,
-    "lastSeenAt": "2026-12-23T16:45:35.823Z"
+    "lastSeenAt": "2026-12-24T16:39:19.893Z"
   },
   {
     "id": "d9f33ed3f845cda0",
@@ -270,7 +249,7 @@
     "repostCount": 2,
     "firstSeenAt": "2026-09-22",
     "isNew": false,
-    "lastSeenAt": "2026-12-23T16:45:35.823Z"
+    "lastSeenAt": "2026-12-24T16:39:19.893Z"
   },
   {
     "id": "15b49c99f10fe06a",
@@ -288,12 +267,11 @@
     ],
     "postedAt": "2026-12-17T22:33:28.164+00:00",
     "origin": "ashby:clickhouse:",
-    "otherLocations": 1,
     "tier": "ic",
     "score": 1,
     "firstSeenAt": "2026-12-18",
     "isNew": false,
-    "lastSeenAt": "2026-12-23T16:45:35.823Z"
+    "lastSeenAt": "2026-12-24T16:39:19.893Z"
   },
   {
     "id": "0b2cbbfac9931f36",
@@ -316,7 +294,7 @@
     "score": 1,
     "firstSeenAt": "2026-12-17",
     "isNew": false,
-    "lastSeenAt": "2026-12-23T16:45:35.823Z"
+    "lastSeenAt": "2026-12-24T16:39:19.893Z"
   },
   {
     "id": "3056707fe358f9fa",
@@ -339,7 +317,7 @@
     "score": 1,
     "firstSeenAt": "2026-12-17",
     "isNew": false,
-    "lastSeenAt": "2026-12-23T16:45:35.823Z"
+    "lastSeenAt": "2026-12-24T16:39:19.893Z"
   },
   {
     "id": "3150212399466dc2",
@@ -359,7 +337,7 @@
     "score": 1,
     "firstSeenAt": "2026-12-13",
     "isNew": false,
-    "lastSeenAt": "2026-12-23T16:45:35.823Z"
+    "lastSeenAt": "2026-12-24T16:39:19.893Z"
   },
   {
     "id": "67fc6beb1ea85662",
@@ -382,7 +360,7 @@
     "score": 1,
     "firstSeenAt": "2026-12-11",
     "isNew": false,
-    "lastSeenAt": "2026-12-23T16:45:35.823Z"
+    "lastSeenAt": "2026-12-24T16:39:19.893Z"
   },
   {
     "id": "612951333fa0bcc1",
@@ -403,8 +381,7 @@
     "repostCount": 2,
     "firstSeenAt": "2026-12-07",
     "isNew": false,
-    "relistedAfterDays": 16,
-    "lastSeenAt": "2026-12-23T16:45:35.823Z"
+    "lastSeenAt": "2026-12-24T16:39:19.893Z"
   },
   {
     "id": "6e75b7d32e2daba4",
@@ -424,7 +401,7 @@
     "score": 1,
     "firstSeenAt": "2026-12-07",
     "isNew": false,
-    "lastSeenAt": "2026-12-23T16:45:35.823Z"
+    "lastSeenAt": "2026-12-24T16:39:19.893Z"
   },
   {
     "id": "a98e586173c9a2d6",
@@ -446,7 +423,7 @@
     "score": 1,
     "firstSeenAt": "2026-11-25",
     "isNew": false,
-    "lastSeenAt": "2026-12-23T16:45:35.823Z"
+    "lastSeenAt": "2026-12-24T16:39:19.893Z"
   },
   {
     "id": "10b4c01fdb2c8f49",
@@ -468,7 +445,7 @@
     "score": 1,
     "firstSeenAt": "2026-10-09",
     "isNew": false,
-    "lastSeenAt": "2026-12-23T16:45:35.823Z"
+    "lastSeenAt": "2026-12-24T16:39:19.893Z"
   },
   {
     "id": "818fc069c41d9c68",
@@ -491,7 +468,7 @@
     "score": 1,
     "firstSeenAt": "2026-10-16",
     "isNew": false,
-    "lastSeenAt": "2026-12-23T16:45:35.823Z"
+    "lastSeenAt": "2026-12-24T16:39:19.893Z"
   },
   {
     "id": "f01fe9980cb0a9ba",
@@ -512,7 +489,7 @@
     "repostCount": 2,
     "firstSeenAt": "2026-11-26",
     "isNew": false,
-    "lastSeenAt": "2026-12-23T16:45:35.823Z"
+    "lastSeenAt": "2026-12-24T16:39:19.893Z"
   },
   {
     "id": "256238534ae25b70",
@@ -534,7 +511,7 @@
     "score": 1,
     "firstSeenAt": "2026-11-25",
     "isNew": false,
-    "lastSeenAt": "2026-12-23T16:45:35.823Z"
+    "lastSeenAt": "2026-12-24T16:39:19.893Z"
   },
   {
     "id": "e7603eb5f4fdaa48",
@@ -551,7 +528,7 @@
     "score": 1,
     "firstSeenAt": "2026-12-11",
     "isNew": false,
-    "lastSeenAt": "2026-12-23T16:45:35.823Z"
+    "lastSeenAt": "2026-12-24T16:39:19.893Z"
   },
   {
     "id": "42fe600a38de5bbe",
@@ -571,7 +548,7 @@
     "tier": "ic",
     "score": 0.5,
     "firstSeenAt": "2026-12-23",
-    "isNew": true,
-    "lastSeenAt": "2026-12-23T16:45:35.823Z"
+    "isNew": false,
+    "lastSeenAt": "2026-12-24T16:39:19.893Z"
   }
 ]
