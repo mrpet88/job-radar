@@ -17,7 +17,7 @@
     "score": 10,
     "firstSeenAt": "2026-12-18",
     "isNew": false,
-    "lastSeenAt": "2026-12-25T16:42:35.617Z"
+    "lastSeenAt": "2026-12-26T15:47:41.611Z"
   },
   {
     "id": "58f068b571bff822",
@@ -39,27 +39,7 @@
     "score": 10,
     "firstSeenAt": "2026-12-23",
     "isNew": false,
-    "lastSeenAt": "2026-12-25T16:42:35.617Z"
-  },
-  {
-    "id": "0729e5e154b94971",
-    "source": "adzuna",
-    "origin": "adzuna:nl",
-    "title": "Test Manager - Transformation Arrears Management program (Freelance)",
-    "company": "NN Group",
-    "location": "Nederland",
-    "remote": false,
-    "url": "https://www.adzuna.nl/details/6011451973?utm_medium=api&utm_source=9b7a3075",
-    "currency": "EUR",
-    "tags": [
-      "Adviseur en Consultancy vacatures"
-    ],
-    "postedAt": "2026-12-19T18:26:16Z",
-    "tier": "lead",
-    "score": 10,
-    "firstSeenAt": "2026-12-22",
-    "isNew": false,
-    "lastSeenAt": "2026-12-25T16:42:35.617Z"
+    "lastSeenAt": "2026-12-26T15:47:41.611Z"
   },
   {
     "id": "03b2c7785effc986",
@@ -79,7 +59,7 @@
     "score": 10,
     "firstSeenAt": "2026-09-24",
     "isNew": false,
-    "lastSeenAt": "2026-12-25T16:42:35.617Z"
+    "lastSeenAt": "2026-12-26T15:47:41.611Z"
   },
   {
     "id": "f5c1cdd232994ee9",
@@ -99,7 +79,7 @@
     "score": 10,
     "firstSeenAt": "2026-12-04",
     "isNew": false,
-    "lastSeenAt": "2026-12-25T16:42:35.617Z"
+    "lastSeenAt": "2026-12-26T15:47:41.611Z"
   },
   {
     "id": "ff830730ff254506",
@@ -119,8 +99,8 @@
     "tier": "adjacent",
     "score": 5,
     "firstSeenAt": "2026-12-25",
-    "isNew": true,
-    "lastSeenAt": "2026-12-25T16:42:35.617Z"
+    "isNew": false,
+    "lastSeenAt": "2026-12-26T15:47:41.611Z"
   },
   {
     "id": "78e1b0e60182e554",
@@ -140,7 +120,7 @@
     "score": 5,
     "firstSeenAt": "2026-11-12",
     "isNew": false,
-    "lastSeenAt": "2026-12-25T16:42:35.617Z"
+    "lastSeenAt": "2026-12-26T15:47:41.611Z"
   },
   {
     "id": "4b080905489ab2b6",
@@ -160,7 +140,7 @@
     "score": 5,
     "firstSeenAt": "2026-12-02",
     "isNew": false,
-    "lastSeenAt": "2026-12-25T16:42:35.617Z"
+    "lastSeenAt": "2026-12-26T15:47:41.611Z"
   },
   {
     "id": "99a5878feb62e5b8",
@@ -182,7 +162,7 @@
     "score": 5,
     "firstSeenAt": "2026-12-18",
     "isNew": false,
-    "lastSeenAt": "2026-12-25T16:42:35.617Z"
+    "lastSeenAt": "2026-12-26T15:47:41.611Z"
   },
   {
     "id": "a1bb02553c6440e4",
@@ -204,7 +184,7 @@
     "score": 5,
     "firstSeenAt": "2026-12-18",
     "isNew": false,
-    "lastSeenAt": "2026-12-25T16:42:35.617Z"
+    "lastSeenAt": "2026-12-26T15:47:41.611Z"
   },
   {
     "id": "23845a353e0650cb",
@@ -225,7 +205,7 @@
     "score": 5,
     "firstSeenAt": "2026-11-09",
     "isNew": false,
-    "lastSeenAt": "2026-12-25T16:42:35.617Z"
+    "lastSeenAt": "2026-12-26T15:47:41.611Z"
   },
   {
     "id": "8dceb3c6672e447d",
@@ -245,7 +225,24 @@
     "score": 5,
     "firstSeenAt": "2026-12-08",
     "isNew": false,
-    "lastSeenAt": "2026-12-25T16:42:35.617Z"
+    "lastSeenAt": "2026-12-26T15:47:41.611Z"
+  },
+  {
+    "id": "63b1b1ad9768f94b",
+    "source": "workday",
+    "vendor": "workday",
+    "title": "Tech Lead/Manager, Software Engineering (Remote)",
+    "company": "Cengage",
+    "location": "2 Locations",
+    "remote": true,
+    "url": "https://cengage.wd5.myworkdayjobs.com/CengageNorthAmericaCareers/job/Massachusetts-USA/Manager--Software-Engineering_R2026-250",
+    "tags": [],
+    "origin": "workday:cengage:cengagenorthamericacareers",
+    "tier": "adjacent",
+    "score": 5,
+    "firstSeenAt": "2026-12-20",
+    "isNew": false,
+    "lastSeenAt": "2026-12-26T15:47:41.611Z"
   },
   {
     "id": "d9f33ed3f845cda0",
@@ -270,7 +267,7 @@
     "repostCount": 2,
     "firstSeenAt": "2026-09-22",
     "isNew": false,
-    "lastSeenAt": "2026-12-25T16:42:35.617Z"
+    "lastSeenAt": "2026-12-26T15:47:41.611Z"
   },
   {
     "id": "15b49c99f10fe06a",
@@ -292,7 +289,7 @@
     "score": 1,
     "firstSeenAt": "2026-12-18",
     "isNew": false,
-    "lastSeenAt": "2026-12-25T16:42:35.617Z"
+    "lastSeenAt": "2026-12-26T15:47:41.611Z"
   },
   {
     "id": "0b2cbbfac9931f36",
@@ -315,7 +312,7 @@
     "score": 1,
     "firstSeenAt": "2026-12-17",
     "isNew": false,
-    "lastSeenAt": "2026-12-25T16:42:35.617Z"
+    "lastSeenAt": "2026-12-26T15:47:41.611Z"
   },
   {
     "id": "3056707fe358f9fa",
@@ -338,7 +335,7 @@
     "score": 1,
     "firstSeenAt": "2026-12-17",
     "isNew": false,
-    "lastSeenAt": "2026-12-25T16:42:35.617Z"
+    "lastSeenAt": "2026-12-26T15:47:41.611Z"
   },
   {
     "id": "3150212399466dc2",
@@ -358,7 +355,7 @@
     "score": 1,
     "firstSeenAt": "2026-12-13",
     "isNew": false,
-    "lastSeenAt": "2026-12-25T16:42:35.617Z"
+    "lastSeenAt": "2026-12-26T15:47:41.611Z"
   },
   {
     "id": "67fc6beb1ea85662",
@@ -381,7 +378,7 @@
     "score": 1,
     "firstSeenAt": "2026-12-11",
     "isNew": false,
-    "lastSeenAt": "2026-12-25T16:42:35.617Z"
+    "lastSeenAt": "2026-12-26T15:47:41.611Z"
   },
   {
     "id": "612951333fa0bcc1",
@@ -402,7 +399,7 @@
     "repostCount": 2,
     "firstSeenAt": "2026-12-07",
     "isNew": false,
-    "lastSeenAt": "2026-12-25T16:42:35.617Z"
+    "lastSeenAt": "2026-12-26T15:47:41.611Z"
   },
   {
     "id": "6e75b7d32e2daba4",
@@ -422,7 +419,7 @@
     "score": 1,
     "firstSeenAt": "2026-12-07",
     "isNew": false,
-    "lastSeenAt": "2026-12-25T16:42:35.617Z"
+    "lastSeenAt": "2026-12-26T15:47:41.611Z"
   },
   {
     "id": "a98e586173c9a2d6",
@@ -444,7 +441,7 @@
     "score": 1,
     "firstSeenAt": "2026-11-25",
     "isNew": false,
-    "lastSeenAt": "2026-12-25T16:42:35.617Z"
+    "lastSeenAt": "2026-12-26T15:47:41.611Z"
   },
   {
     "id": "10b4c01fdb2c8f49",
@@ -466,7 +463,7 @@
     "score": 1,
     "firstSeenAt": "2026-10-09",
     "isNew": false,
-    "lastSeenAt": "2026-12-25T16:42:35.617Z"
+    "lastSeenAt": "2026-12-26T15:47:41.611Z"
   },
   {
     "id": "818fc069c41d9c68",
@@ -489,7 +486,7 @@
     "score": 1,
     "firstSeenAt": "2026-10-16",
     "isNew": false,
-    "lastSeenAt": "2026-12-25T16:42:35.617Z"
+    "lastSeenAt": "2026-12-26T15:47:41.611Z"
   },
   {
     "id": "f01fe9980cb0a9ba",
@@ -510,7 +507,7 @@
     "repostCount": 2,
     "firstSeenAt": "2026-11-26",
     "isNew": false,
-    "lastSeenAt": "2026-12-25T16:42:35.617Z"
+    "lastSeenAt": "2026-12-26T15:47:41.611Z"
   },
   {
     "id": "e7603eb5f4fdaa48",
@@ -527,7 +524,7 @@
     "score": 1,
     "firstSeenAt": "2026-12-11",
     "isNew": false,
-    "lastSeenAt": "2026-12-25T16:42:35.617Z"
+    "lastSeenAt": "2026-12-26T15:47:41.611Z"
   },
   {
     "id": "42fe600a38de5bbe",
@@ -548,6 +545,6 @@
     "score": 0.5,
     "firstSeenAt": "2026-12-23",
     "isNew": false,
-    "lastSeenAt": "2026-12-25T16:42:35.617Z"
+    "lastSeenAt": "2026-12-26T15:47:41.611Z"
   }
 ]
