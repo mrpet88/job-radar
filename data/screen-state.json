@@ -41,10 +41,6 @@
       "reason": "fit",
       "at": "2026-12-17"
     },
-    "03ebd259137769cb": {
-      "reason": "fit",
-      "at": "2026-10-29"
-    },
     "03fb0091d4b57d52": {
       "reason": "location-restricted",
       "at": "2026-12-02"
@@ -329,6 +325,10 @@
       "reason": "off-profile",
       "at": "2026-11-26"
     },
+    "20c7a7300741a805": {
+      "reason": "dutch-required",
+      "at": "2026-12-28"
+    },
     "2108038b3454d798": {
       "reason": "off-profile",
       "at": "2026-11-17"
@@ -392,10 +392,6 @@
     "28b43340308ad424": {
       "reason": "off-profile",
       "at": "2026-11-19"
-    },
-    "28c37ac658f81128": {
-      "reason": "off-profile",
-      "at": "2026-10-29"
     },
     "2a04986ddd1dc474": {
       "reason": "location-restricted",
@@ -509,10 +505,6 @@
       "reason": "off-profile",
       "at": "2026-12-08"
     },
-    "373b845ce7124da4": {
-      "reason": "fit",
-      "at": "2026-10-29"
-    },
     "375fa015bfeceb0d": {
       "reason": "off-profile",
       "at": "2026-11-27"
@@ -552,6 +544,10 @@
     "3ae1d148fe67c299": {
       "reason": "off-profile",
       "at": "2026-12-16"
+    },
+    "3b298d50c206ffd8": {
+      "reason": "location-restricted",
+      "at": "2026-12-28"
     },
     "3bfbc5b39c2f245d": {
       "reason": "off-profile",
@@ -949,10 +945,6 @@
       "reason": "dutch-required",
       "at": "2026-12-13"
     },
-    "696f884a8c5560a0": {
-      "reason": "location-restricted",
-      "at": "2026-10-29"
-    },
     "69795f6ad5665231": {
       "reason": "dutch-required",
       "at": "2026-12-16"
@@ -1012,10 +1004,6 @@
     "70ce5e67ff1ff1b3": {
       "reason": "location-restricted",
       "at": "2026-12-06"
-    },
-    "7119b717326f8db7": {
-      "reason": "fit",
-      "at": "2026-10-29"
     },
     "7248a1581b2eb219": {
       "reason": "dutch-required",
@@ -1176,10 +1164,6 @@
     "82bc894de8b4e324": {
       "reason": "fit",
       "at": "2026-12-03"
-    },
-    "834935360033452f": {
-      "reason": "off-profile",
-      "at": "2026-10-29"
     },
     "84a66cc277e80b19": {
       "reason": "off-profile",
@@ -1501,6 +1485,10 @@
       "reason": "dutch-required",
       "at": "2026-12-13"
     },
+    "ababb2219267b7b2": {
+      "reason": "dutch-required",
+      "at": "2026-12-28"
+    },
     "ac5478ac49966db9": {
       "reason": "off-profile",
       "at": "2026-12-23"
@@ -1700,10 +1688,6 @@
     "cdbc2077903888bd": {
       "reason": "fit",
       "at": "2026-11-17"
-    },
-    "ce39fe0bec31ace6": {
-      "reason": "location-restricted",
-      "at": "2026-10-29"
     },
     "cf25f13ae2688ebf": {
       "reason": "location-restricted",
@@ -1937,10 +1921,6 @@
       "reason": "dutch-required",
       "at": "2026-11-17"
     },
-    "fa02a978370d35c2": {
-      "reason": "off-profile",
-      "at": "2026-10-29"
-    },
     "fa895170c13ae3f9": {
       "reason": "off-profile",
       "at": "2026-12-10"
@@ -1965,9 +1945,9 @@
       "reason": "off-profile",
       "at": "2026-12-04"
     },
-    "fdc3fd29e1aa1523": {
+    "fc8d4ed421a896c5": {
       "reason": "fit",
-      "at": "2026-10-29"
+      "at": "2026-12-28"
     },
     "fe087e13840a5641": {
       "reason": "off-profile",
