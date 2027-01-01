@@ -1,6 +1,10 @@
 {
   "profile": "2953d71383378c2a",
   "verdicts": {
+    "00fde5fd8603e157": {
+      "reason": "off-profile",
+      "at": "2027-01-01"
+    },
     "01af78a254c57761": {
       "reason": "off-profile",
       "at": "2026-11-24"
@@ -104,6 +108,10 @@
     "074d86cf742c00e6": {
       "reason": "dutch-required",
       "at": "2026-12-17"
+    },
+    "077c46619563a660": {
+      "reason": "location-restricted",
+      "at": "2027-01-01"
     },
     "07b227552e6d8a0f": {
       "reason": "off-profile",
@@ -352,6 +360,10 @@
     "2108038b3454d798": {
       "reason": "off-profile",
       "at": "2026-11-17"
+    },
+    "22f015e170d9862e": {
+      "reason": "off-profile",
+      "at": "2027-01-01"
     },
     "233161221a026a52": {
       "reason": "fit",
@@ -944,6 +956,10 @@
     "65ed85b32a0f2949": {
       "reason": "fit",
       "at": "2026-11-26"
+    },
+    "65f53d8ed43fef67": {
+      "reason": "dutch-required",
+      "at": "2027-01-01"
     },
     "6614c0417ddd60d4": {
       "reason": "location-restricted",
